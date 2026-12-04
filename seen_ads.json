@@ -181,8 +181,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/adana-aski-personel-as-6-ozel-guvenlik-gorevlisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/adana-su-ve-kanalizasyon-idaresi-1-senor-alacak": {
-      "attempted_at": 1795511730.51388,
-      "checked_at": 1795511730.51388,
+      "attempted_at": 1796423432.6084368,
+      "checked_at": 1796423432.6084368,
       "feed_body": "Adana Su ve Kanalizasyon İdaresi Personel A.Ş., 1 daimi şenör alımı yapacaktır. Başvurular 13.11.2026-14.11.2026 tarihleri arasında e-posta yoluyla kabul edilecektir. Son başvuru: 14 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -407,11 +407,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/akhisar-belediye-baskanligi-1-muhendis-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/akincilar-sydv-1-buro-iscisi-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1796423371.389223,
+      "checked_at": 1796423371.389223,
       "feed_body": "Akıncılar Sosyal Yardımlaşma ve Dayanışma Vakfı, 9 ay süreyle görevlendirilmek üzere 1 büro işçisi alımı yapacağını duyurdu. Başvurular 11 Aralık 2026 tarihine kadar kabul edilecek. Son başvuru: 11 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Akıncılar SYDV 1 büro işçisi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/akincilar-sydv-1-buro-iscisi-alacak"
     },
@@ -764,11 +767,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/asfat-as-1-uzman-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/avanos-belediyesi-30-beden-iscisi-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1796423372.120733,
+      "checked_at": 1796423372.120733,
       "feed_body": "Avanos Belediyesi Personel Limited Şirketi, 5 ay 29 gün süreyle çalıştırılmak üzere 30 beden işçisi alımı yapacağını duyurdu. Başvurular 4 Aralık 2026 tarihinde şahsen gerçekleştirilecektir. Son başvuru: 4 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Avanos Belediyesi 30 beden işçisi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/avanos-belediyesi-30-beden-iscisi-alacak"
     },
@@ -1789,8 +1795,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/beytas-beykoz-belediyesi-213-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/bezmialem-vakif-universitesi-rektorlugunden": {
-      "attempted_at": 1795505215.228955,
-      "checked_at": 1795505215.228955,
+      "attempted_at": 1796423400.9290543,
+      "checked_at": 1796423400.9290543,
       "feed_body": "Son başvuru: 23 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -2601,8 +2607,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/catsa-1-beden-iscisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/catsa-as-2-beden-iscisi-alacak": {
-      "attempted_at": 1795505211.7658973,
-      "checked_at": 1795505211.7658973,
+      "attempted_at": 1796423396.4029646,
+      "checked_at": 1796423396.4029646,
       "feed_body": "Çatsa İnş. Taah. İnş. Malz. Sos. Tes. Hayv. Ar. Kir. San. ve Tic. A.Ş., Erzurum Çat ilçesinde görevlendirilmek üzere 2 beden işçisi alımı yapacaktır. Son başvuru: 17 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -3105,11 +3111,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/derince-personel-as-3-egitmen-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/derinkuyu-belediyesi-1-beden-iscisi-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1796423373.5614328,
+      "checked_at": 1796423373.5614328,
       "feed_body": "Derinkuyu Belediyesi Personel Limited Şirketi, geçici statüde 1 beden işçisi alımı yapacağını duyurdu. Başvurular 4 Aralık 2026 tarihinde şahsen gerçekleştirilecektir. Son başvuru: 4 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Derinkuyu Belediyesi 1 beden işçisi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/derinkuyu-belediyesi-1-beden-iscisi-alacak"
     },
@@ -3486,11 +3495,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/egesehir-yapi-planlama-12-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/egil-belediyesi-1-beden-iscisi-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1796423375.023474,
+      "checked_at": 1796423375.023474,
       "feed_body": "Eğil Belediyesi Personel Limited Şirketi, daimi statüde 1 beden işçisi alımı yapacak. Başvurular 4-8 Aralık 2026 tarihleri arasında şahsen gerçekleştirilecektir. Son başvuru: 8 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Eğil Belediyesi 1 beden işçisi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/egil-belediyesi-1-beden-iscisi-alacak"
     },
@@ -5401,11 +5413,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/isjet-jeotermal-1-beden-iscisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/isjet-jeotermal-1-beden-iscisi-alacak-2": {
-      "checked_at": 0,
+      "attempted_at": 1796423376.4849064,
+      "checked_at": 1796423376.4849064,
       "feed_body": "İsjet Jeotermal Sanayi Ticaret A.Ş., İscehisar'da görevlendirilmek üzere 1 beden işçisi alımı yapacağını duyurdu. Başvurular 4 Aralık ile 9 Aralık 2026 tarihleri arasında kabul edilecek. Son başvuru: 10 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "İsjet Jeotermal 1 beden işçisi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/isjet-jeotermal-1-beden-iscisi-alacak-2"
     },
@@ -5482,12 +5497,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/isper-42-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/isper-5-personel-alacak": {
-      "attempted_at": 1795511709.4008124,
-      "checked_at": 1795511709.4008124,
+      "attempted_at": 1796423415.1929667,
+      "checked_at": 1796423415.1929667,
       "feed_body": "İSPER A.Ş., İstanbul genelinde görevlendirilmek üzere 2 destek personeli, 2 el sanatları eğitmeni ve 1 özel eğitim öğretmeni alımı yapacak. Başvurular 25-29 Kasım 2026 tarihleri arasında çevrim içi yapılacak. Son başvuru: 29 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "İSPER 5 personel alacak",
@@ -6574,8 +6589,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/izmir-katip-celebi-universitesi-19-ogretim-uyesi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/izmir-yuksek-teknoloji-enstitusu-9-akademik-personel-alacak": {
-      "attempted_at": 1795505217.2833545,
-      "checked_at": 1795505217.2833545,
+      "attempted_at": 1796423402.5048537,
+      "checked_at": 1796423402.5048537,
       "feed_body": "İzmir Yüksek Teknoloji Enstitüsü, 5 araştırma görevlisi, 2 öğretim görevlisi ve 2 öğretim üyesi olmak üzere toplam 9 akademik personel alımı yapacaktır. Başvurular 23 Kasım 2026 tarihine kadar çevrimiçi sistem üzerinden gerçekleştirilecektir. Son başvuru: 23 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -6716,8 +6731,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/kahramanmaras-sutcu-imam-universitesi-4-akademik-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/kahramanmaras-sutcu-imam-universitesi-6-personel-alacak": {
-      "attempted_at": 1795505206.499019,
-      "checked_at": 1795505206.499019,
+      "attempted_at": 1796423391.0370126,
+      "checked_at": 1796423391.0370126,
       "feed_body": "Kahramanmaraş Sütçü İmam Üniversitesi, çeşitli birimlerine 5 öğretim üyesi ve 1 öğretim görevlisi olmak üzere toplam 6 akademik personel alımı yapacaktır. Son başvuru: 23 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -6800,8 +6815,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/kamu-ihale-kurumu-25-uzman-yardimcisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/karadeniz-teknik-universitesi-3-ogretim-gorevlisi-alacak": {
-      "attempted_at": 1795505219.0073195,
-      "checked_at": 1795505219.0073195,
+      "attempted_at": 1796423404.7788863,
+      "checked_at": 1796423404.7788863,
       "feed_body": "Karadeniz Teknik Üniversitesi, 2547 sayılı Kanun ve ilgili yönetmelik uyarınca 3 öğretim görevlisi alımı yapacaktır. Başvurular 23 Kasım 2026 tarihine kadar çevrimiçi sistem üzerinden kabul edilecektir. Son başvuru: 23 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -6812,8 +6827,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/karadeniz-teknik-universitesi-3-ogretim-gorevlisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/karamanoglu-mehmetbey-universitesi-5-ogretim-elemani-alacak": {
-      "attempted_at": 1795505220.7113755,
-      "checked_at": 1795505220.7113755,
+      "attempted_at": 1796423406.848805,
+      "checked_at": 1796423406.848805,
       "feed_body": "Karamanoğlu Mehmetbey Üniversitesi, 2547 sayılı Kanun ve ilgili yönetmelik uyarınca 5 öğretim elemanı alımı yapacaktır. Başvurular 23 Kasım 2026 tarihine kadar elektronik ortamda kabul edilecektir. Son başvuru: 23 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -7076,12 +7091,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/kastamonu-pinarbasi-bel-per-ltd-sti-3-isci-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/kastamonu-sydv-1-personel-alacak": {
-      "attempted_at": 1795511711.1895936,
-      "checked_at": 1795511711.1895936,
+      "attempted_at": 1796423416.7950554,
+      "checked_at": 1796423416.7950554,
       "feed_body": "Kastamonu Sosyal Yardımlaşma ve Dayanışma Vakfı, VEFA programı kapsamında 1 erkek personel alımı yapacağını duyurdu. Başvurular 24.11.2026 ile 01.12.2026 tarihleri arasında şahsen yapılacaktır. Son başvuru: 1 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Kastamonu SYDV 1 personel alacak",
@@ -7316,12 +7331,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/kentim-kent-hizmetleri-as-1-asistan-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/kentim-kent-hizmetleri-as-1-personel-alacak": {
-      "attempted_at": 1795511707.6745622,
-      "checked_at": 1795511707.6745622,
+      "attempted_at": 1796423412.9888825,
+      "checked_at": 1796423412.9888825,
       "feed_body": "Kentim Kent Hizmetleri A.Ş., 1 İdari İşler Genel Müdür Yardımcısı alımı yapacağını duyurdu. Başvurular 24-25 Kasım 2026 tarihleri arasında e-posta yoluyla kabul edilecek. Son başvuru: 25 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Kentim Kent Hizmetleri A.Ş. 1 personel alacak",
@@ -7412,8 +7427,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/kirbel-kent-hizmetleri-as-4-beden-iscisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/kirikkale-universitesi-1-ogretim-gorevlisi-alacak": {
-      "attempted_at": 1795505204.8224325,
-      "checked_at": 1795505204.8224325,
+      "attempted_at": 1796423390.3088992,
+      "checked_at": 1796423390.3088992,
       "feed_body": "Kırıkkale Üniversitesi, Diş Hekimliği Fakültesi bünyesinde görevlendirilmek üzere 1 öğretim görevlisi alımı yapacaktır. Başvurular 23 Kasım 2026 tarihine kadar çevrim içi olarak kabul edilecektir. Son başvuru: 23 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -7708,12 +7723,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/kozan-imar-4-beden-iscisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/kozan-imar-4-beden-iscisi-alacak-2": {
-      "attempted_at": 1795511703.268798,
-      "checked_at": 1795511703.268798,
+      "attempted_at": 1796423408.4689026,
+      "checked_at": 1796423408.4689026,
       "feed_body": "Kozan İmar Ticaret Sanayi Personel Limited Şirketi, 4 beden işçisi alımı yapacağını duyurdu. Başvurular 24-27 Kasım 2026 tarihleri arasında kabul edilecek. Son başvuru: 27 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Kozan İmar 4 beden işçisi alacak",
@@ -7958,20 +7973,26 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/kuzey-anadolu-kalkinma-ajansi-4-uzman-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/lapseki-belediyesi-16-beden-iscisi-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1796423378.104971,
+      "checked_at": 1796423378.104971,
       "feed_body": "Lapseki Belediyesi Personel Limited Şirketi, daimi statüde görevlendirilmek üzere 16 beden işçisi alımı yapacağını duyurdu. Başvurular 4-7 Aralık 2026 tarihleri arasında şahsen yapılacaktır. Son başvuru: 7 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Lapseki Belediyesi 16 beden işçisi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/lapseki-belediyesi-16-beden-iscisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/lapseki-hizmet-gruplari-as-7-servis-elemani-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1796423379.6870031,
+      "checked_at": 1796423379.6870031,
       "feed_body": "Lapseki Hizmet Grupları A.Ş., Lapseki Belediyesi Sosyal Tesisleri ve Plajlarında görevlendirilmek üzere 7 daimi servis elemanı alımı yapacak. Başvurular 4 Aralık 2026 ile 7 Aralık 2026 tarihleri arasında şahsen gerçekleştirilecektir. Son başvuru: 7 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Lapseki Hizmet Grupları A.Ş. 7 servis elemanı alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/lapseki-hizmet-gruplari-as-7-servis-elemani-alacak"
     },
@@ -8198,12 +8219,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/marmaris-sosyal-yardimlasma-ve-dayanisma-vakfi-2-temizlik-gorevlisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/matas-2-personel-alacak": {
-      "attempted_at": 1795511705.9262347,
-      "checked_at": 1795511705.9262347,
+      "attempted_at": 1796423411.5329392,
+      "checked_at": 1796423411.5329392,
       "feed_body": "Son başvuru: 24 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Mataş 2 personel alacak",
@@ -8606,12 +8627,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/mersin-universitesi-125-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/merzifon-tansa-gida-4-personel-alacak": {
-      "attempted_at": 1795511704.217299,
-      "checked_at": 1795511704.217299,
+      "attempted_at": 1796423409.9529123,
+      "checked_at": 1796423409.9529123,
       "feed_body": "Son başvuru: 26 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Merzifon Tansa Gıda 4 personel alacak",
@@ -8654,8 +8675,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/mezitli-tarim-5-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/mihalgazi-belediye-baskanligi-2-sofor-alacak": {
-      "attempted_at": 1795505213.4988928,
-      "checked_at": 1795505213.4988928,
+      "attempted_at": 1796423398.6505632,
+      "checked_at": 1796423398.6505632,
       "feed_body": "Mihalgazi Belediye Başkanlığı Personel Limited Şirketi, daimi statüde çalıştırılmak üzere 2 şoför alımı yapacaktır. Başvurular 16.11.2026 ile 18.11.2026 tarihleri arasında şahsen yapılacaktır. Son başvuru: 19 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -8762,8 +8783,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/mimar-sinan-guzel-sanatlar-universitesi-1-sozlesmeli-canli-model-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/mollakoy-personel-temizlik-1-kepceli-arac-operatoru-alacak": {
-      "attempted_at": 1795505210.043863,
-      "checked_at": 1795505210.043863,
+      "attempted_at": 1796423394.2268925,
+      "checked_at": 1796423394.2268925,
       "feed_body": "Mollaköy Personel Temizlik Taşımacılık Sanayi ve Ticaret Limitet Şirketi, 16-20 Kasım 2026 tarihleri arasında 1 kepçeli araç operatörü alımı yapacaktır. Son başvuru: 20 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -9206,8 +9227,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/nigde-belediyesi-ticaret-as-1-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/nigde-bozkoy-belediyesi-1-itfaiye-eri-alacak": {
-      "attempted_at": 1795511716.4475017,
-      "checked_at": 1795511716.4475017,
+      "attempted_at": 1796423422.904741,
+      "checked_at": 1796423422.904741,
       "feed_body": "Niğde Bozköy Belediye Başkanlığı, 657 sayılı kanuna tabi olarak 1 adet itfaiye eri alımı yapacaktır. Başvurular 21-23 Aralık 2026 tarihleri arasında şahsen yapılacaktır. Son başvuru: 23 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -9526,12 +9547,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/ortahisar-belediyesi-2-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/ortakoy-belediyesi-1-isci-alacak": {
-      "attempted_at": 1795511714.7390635,
-      "checked_at": 1795511714.7390635,
+      "attempted_at": 1796423421.3149817,
+      "checked_at": 1796423421.3149817,
       "feed_body": "Ortaköy Belediyesi Personel Limited Şirketi, 1 daimi öğretmen alımı yapacağını duyurdu. Başvurular 24.11.2026 tarihinde kabul edilecektir. Son başvuru: 24 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Ortaköy Belediyesi 1 işçi alacak",
@@ -9934,8 +9955,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/peras-denizli-buyuksehir-belediyesi-1-endustri-muhendisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/peras-denizli-buyuksehir-belediyesi-13-personel-alacak": {
-      "attempted_at": 1795505208.3381412,
-      "checked_at": 1795505208.3381412,
+      "attempted_at": 1796423392.6249237,
+      "checked_at": 1796423392.6249237,
       "feed_body": "PERAŞ Denizli Büyükşehir Belediyesi, bünyesinde istihdam edilmek üzere 13 daimi kamu işçisi alımı yapacaktır. Başvurular 17.11.2026 ile 19.11.2026 tarihleri arasında e-posta yoluyla kabul edilecektir. Son başvuru: 19 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -10414,11 +10435,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/samsun-asarcik-belediyesi-1-mimar-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/samsun-canik-imar-2-kamyon-soforu-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1796423381.2970781,
+      "checked_at": 1796423381.2970781,
       "feed_body": "Samsun Canik İmar İnş. Tic. Ltd. Şti., 6 ay süreli geçici olarak çalıştırılmak üzere 2 kamyon şoförü alımı yapacağını duyurdu. Başvurular 4 Aralık 2026 tarihinde kabul edilecektir. Son başvuru: 4 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Samsun Canik İmar 2 kamyon şoförü alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/samsun-canik-imar-2-kamyon-soforu-alacak"
     },
@@ -10471,12 +10495,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/samsun-gazi-imar-insaat-2-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/samsun-kultur-turizm-1-isci-alacak": {
-      "attempted_at": 1795511712.8860357,
-      "checked_at": 1795511712.8860357,
+      "attempted_at": 1796423419.0306413,
+      "checked_at": 1796423419.0306413,
       "feed_body": "Samsun Kültür Turizm Ticaret Anonim Şirketi, 1 geçici işçi alımı yapacağını duyurdu. Başvurular 24-25 Kasım 2026 tarihleri arasında e-posta yoluyla kabul edilecektir. Son başvuru: 25 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Samsun Kültür Turizm 1 işçi alacak",
@@ -11919,11 +11943,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/tuz-yap-100-vasifsiz-isci-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/tuzluca-sydv-7-gecici-personel-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1796423382.7605927,
+      "checked_at": 1796423382.7605927,
       "feed_body": "Tuzluca Sosyal Yardımlaşma ve Dayanışma Vakfı, Vefa projesi kapsamında 1 erkek ve 6 kadın olmak üzere toplam 7 geçici personel alımı yapacaktır. Başvurular 4-8 Aralık 2026 tarihleri arasında şahsen yapılacaktır. Son başvuru: 8 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Tuzluca SYDV 7 geçici personel alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/tuzluca-sydv-7-gecici-personel-alacak"
     },
@@ -12180,11 +12207,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/vezir-imar-enerji-1-engelli-buro-elemani-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/vezir-imar-enerji-3-kamyon-soforu-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1796423384.367331,
+      "checked_at": 1796423384.367331,
       "feed_body": "Vezir İmar Enerji Personel Hizmetleri Ltd. Şti, Samsun Vezirköprü'de daimi olarak görevlendirmek üzere 3 kamyon şoförü alımı yapacak. Son başvuru: 4 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Vezir İmar Enerji 3 kamyon şoförü alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/vezir-imar-enerji-3-kamyon-soforu-alacak"
     },
@@ -13889,11 +13919,14 @@
       "url": "https://www.isinolsa.com/dkmp-96-sofor-alimi-sartlar-ve-taban-kpss/"
     },
     "https://www.isinolsa.com/doga-koruma-ve-milli-parklar-12-biyolog-alimi-yapiyor-sartlar-ve-kpss-puani/": {
-      "checked_at": 0,
+      "attempted_at": 1796423385.9145072,
+      "checked_at": 1796423385.9145072,
       "feed_body": "Tarım Bakanlığı DKMP 12 biolog alıyor. Biyoloji ve ilgili 6 bölümün mezunları, KPSSP3 en az 70 puanla başvurabilir. Başvurular 4-13 Aralık 2026 arasında.\nTarım ve Orman Bakanlığı Doğa Koruma ve Millî Parklar Genel Müdürlüğü, taşra teşkilatında görev yapmak üzere 12 biolog alacak. Biyoloji ve ilgili lisans programlarından mezun olan ve KPSSP3 puan türünden en az 70 puan alan adaylar başvurabilecek. Sınav ya da mülakat yapılmayacak. Başvurular 4-13 Aralık 2026 tarihlerinde Kariyer Kapısı üzerinden alınacak.\nGenel Müdürlüğün 406 kişilik\nsözleşmeli personel alımı\nkapsamında 12 biolog kadrosu açıldı. Kadrolar taşra teşkilatında 5 bölge müdürlüğüne dağıtıldı. Bunların neredeyse yarısı, 5 kişiyle Van 14. Bölge Müdürlüğü’nde. Kadroların büyük bölümü Doğu ve Güneydoğu Anadolu’daki birimlerde.\nİşin Olsa ekibi olarak bu haberde biolog kadrolarının il ve birim dağılımını, başvuru şartlarını ve başvuru adımlarını paylaşıyoruz.\nDKMP 12 Biolog Alımı Özeti\nTaban Puan KPSSP3’ten 70\nBiolog adaylarında\n2026 KPSS (B) Lisans KPSSP3 puan türünden en az 70 puan\nisteniyor. Bu puan başvuru için gereken alt sınır. Gerçek taban puan, başvuran adayların puan sıralamasına göre her birimde ayrı ayrı oluşacak.\nAltı Farklı Bölümün Mezunu Başvurabilecek\nBiolog kadrosu yalnızca Biyoloji mezunlarına açık değil.\nMoleküler Biyoloji ve Genetik\n,\nBiyoteknoloji ve Moleküler Biyoloji\nve\nTıbbi Biyolojik Bilimler\ndahil 6 farklı lisans programının mezunları başvurabiliyor. Sağlık kurulu raporu istenmiyor, Sağlık Beyan Formu yeterli.\nMülakat Yok, 5 Kat Yedek Belirlenecek\nYerleştirme yalnızca KPSS puan sırasına göre yapılacak. Her kadro için ilan edilen sayı kadar asıl aday, asıl aday sayısının\n5 katı kadar da yedek aday\nbelirlenecek. Yedek listenin hakkı, sonuçların ilanından itibaren 1 yıl geçerli olacak.\nBiolog Hangi İllere Alınacak?\nVan 14. Bölge (5 kişi)\nVan Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nHakkari Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nBitlis Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nSiirt Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nMuş Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nMalatya 15. Bölge (3 kişi)\nElazığ Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nKahramanmaraş Elbistan Şefliği (Elbistan): 1\nSivas Kangal Şefliği (Kangal): 1\nŞanlıurfa 3. Bölge (2 kişi)\nAdıyaman Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nGaziantep Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nBurdur 6. Bölge (1 kişi)\nAntalya Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nAdana 7. Bölge (1 kişi)\nHatay Kırıkhan Şefliği (Kırıkhan): 1\nDiğer 10 bölge müdürlüğünde biolog kadrosu bulunmuyor. Parantez içinde ilçe adı yazan birimler için tercih, Kariyer Kapısı’nda o ilçe seçilerek yapılmalı. Göreve başlayan personel, yerleştiği ildeki Doğa Koruma ve Millî Parklar Müdürlüğü’ne ve bu müdürlüğün bütün alt birimlerine görevlendirilebilecek.\nBiolog Başvuru Şartları\nGenel şartlar\n657 sayılı Devlet Memurları Kanunu’nun 48/A maddesindeki genel şartları taşımak\nGörevini sürekli yapmasına engel olabilecek bir hastalığı ya da vücut veya akıl hastalığı engeli bulunmamak\nTercih edilen kadronun aradığı nitelikleri taşımak\nHerhangi bir sosyal güvenlik kurumundan emeklilik ya da yaşlılık aylığı almıyor olmak\nHerhangi bir sebeple kamu görevinden çıkarılmamış olmak\nGüvenlik soruşturması ve/veya arşiv araştırması olumlu sonuçlanmak\nİlanda istenen sertifika ve belgelere (sağlık belgeleri hariç) ilan tarihinden önce sahip olmak\nSözleşmeli Personel Çalıştırılmasına İlişkin Esaslar’ın Ek 1’inci maddesinin dördüncü fıkrasındaki şartları taşımak\n2026 Yılı Genel Yatırım ve Finansman Programı Tebliği’nin 7’nci maddesindeki şartları taşımak\nİlandaki kadrolardan ve birimlerden yalnızca birine başvurmak\nÖzel şartlar\nBiyoloji, Tıbbi Biyolojik Bilimler, Biyoloji Bilimleri ve Biyomühendislik, Moleküler Biyoloji, Moleküler Biyoloji ve Genetik, Biyoteknoloji ve Moleküler Biyoloji lisans programlarından birinden ya da bunlara denkliği YÖK tarafından onaylanmış yurt içi veya yurt dışı bir programdan mezun olmak\n2026 KPSS (B) Lisans KPSSP3 puan türünden en az 70 puan almış olmak\nGörevini sürekli yapmasına engel olabilecek hastalık, vücut ve akıl sağlığı sorunu bulunmamak (Sağlık Beyan Formu’nun iletilmesi yeterli)\nHangi Bölümler Başvurabilir?\nBiyoloji\nTıbbi Biyolojik Bilimler\nBiyoloji Bilimleri ve Biyomühendislik\nMoleküler Biyoloji\nMoleküler Biyoloji ve Genetik\nBiyoteknoloji ve Moleküler Biyoloji\nMezuniyet belgesindeki program adı listede bulunmuyor ama bu programlardan birine eş değerse, YÖK onaylı eş değerlik belgesinin başvuru sırasında yüklenmesi gerekiyor.\nBaşvurular Ne Zaman ve Nasıl Yapılacak?\nBaşvuru tarihleri: 4 Aralık 2026 saat 10:00 ile 13 Aralık 2026 saat 23:59 arası\ne-Devlet’te “Tarım ve Orman Bakanlığı – Kariyer Kapısı Kamu İşe Alım” hizmetine ya da kariyerkapisi.gov.tr adresine girin.\nDoğa Koruma ve Millî Parklar Genel Müdürlüğü sözleşmeli personel ilanını açın.\nBiolog kadrosunda başvurmak istediğiniz tek birimi seçin.\nDoldurduğunuz Sağlık Beyan Formu’nu ve gerekiyorsa denklik ya da eş değerlik belgenizi PDF olarak yükleyin.\nBilgilerinizi ve fotoğrafınızı kontrol edip başvurunuzu onaylayın.\nPosta ya da başka yollarla yapılan başvurular kabul edilmeyecek. Birden fazla başvuru yaptığı tespit edilen adayın bütün başvuruları geçersiz sayılacak.\nSonuçlar Nasıl Açıklanacak?\nYerleştirme sonuçları Genel Müdürlüğün resmi internet sitesinde duyurulacak ve Kariyer Kapısı üzerinden de görülebilecek. Adaylara ayrıca tebligat yapılmayacak. Atama için istenecek belgeler ile teslim yeri ve tarihi, son başvuru tarihinden sonraki 30 gün içinde yayımlanacak. Puanların eşit olması halinde mezuniyet tarihi daha eski olan, bu da eşitse yaşça büyük olan aday öne geçecek.\nSözleşmeli Biolog Maaşı Ne Kadar?\n4/B sözleşmeli personel ücretleri unvana, hizmet yılına ve aile durumuna göre değişiyor. 2026’nın ikinci yarısında uygulanan sözleşme ücret tavanı\nbrüt 76.873,55 TL\n.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Teknisyen + alan/eğitim pozitif eşleşmesi bulunamadı",
       "source": "https://www.isinolsa.com/sozlesmeli-personel-alimi/feed/",
-      "status": "pending",
+      "status": "rejected",
       "title": "Doğa Koruma ve Milli Parklar 12 Biyolog Alımı Yapıyor! Şartlar ve KPSS Puanı",
       "url": "https://www.isinolsa.com/doga-koruma-ve-milli-parklar-12-biyolog-alimi-yapiyor-sartlar-ve-kpss-puani/"
     },
@@ -14486,38 +14519,50 @@
       "url": "https://www.isinolsa.com/selcuk-universitesi-18-sozlesmeli-personel-alacak-12-hemsire/"
     },
     "https://www.isinolsa.com/tarim-bakanligi-dkmp-10-avukat-alimi-sartlar-ve-taban-kpss/": {
-      "checked_at": 0,
+      "attempted_at": 1796423386.0890744,
+      "checked_at": 1796423386.0890744,
       "feed_body": "Tarım Bakanlığı DKMP 10 avukat alıyor. Hukuk mezunu, avukatlık ruhsatı ve KPSSP3 en az 70 puan şartı. Başvurular 4-13 Aralık 2026 tarihlerinde.\nTarım ve Orman Bakanlığı Doğa Koruma ve Millî Parklar Genel Müdürlüğü, taşra teşkilatında görev yapmak üzere 10 avukat alacak. Hukuk Fakültesi mezunu olan, avukatlık ruhsatı bulunan ve KPSSP3 puan türünden en az 70 puan alan adaylar başvurabilecek. Sınav ya da mülakat yapılmayacak. Başvurular 4-13 Aralık 2026 tarihlerinde Kariyer Kapısı üzerinden alınacak.\nGenel Müdürlüğün 406 kişilik\nsözleşmeli personel alımı\nkapsamında 10 avukat kadrosu açıldı. Kadrolar taşra teşkilatında 10 farklı il müdürlüğüne birer kişi olarak dağıtıldı. Her birimde tek kadro bulunduğu için tercih edilen ildeki rekabet, sonucu doğrudan belirleyecek.\nİşin Olsa ekibi olarak bu haberde avukat kadrolarının il dağılımını, başvuru şartlarını ve başvuru adımlarını paylaşıyoruz.\nDKMP 10 Avukat Alımı Özeti\nTaban Puan KPSSP3’ten 70\nAvukat adaylarında\n2026 KPSS (B) Lisans KPSSP3 puan türünden en az 70 puan\nisteniyor. Bu puan başvuru için gereken alt sınır. Her ilde tek kadro olduğu için gerçek taban puanı, o ili tercih eden en yüksek puanlı aday belirleyecek.\nAvukatlık Ruhsatı Şart\nHukuk mezunu olmak tek başına yeterli değil. Adayların\nbaşvuru tarihi itibarıyla avukatlık ruhsatına sahip olması\ngerekiyor. Stajını henüz tamamlamamış ya da ruhsatını almamış adaylar bu ilana başvuramıyor.\nMülakat Yok, 5 Kat Yedek Belirlenecek\nYerleştirme yalnızca KPSS puan sırasına göre yapılacak. Her kadro için 1 asıl aday ve\n5 yedek aday\nbelirlenecek. Yedek listenin hakkı, sonuçların ilanından itibaren 1 yıl geçerli olacak.\nAvukat Hangi İllere Alınacak?\nİstanbul\nDoğa Koruma ve Milli Parklar Müdürlüğü: 1 (İstanbul 1. Bölge)\nŞanlıurfa\nDoğa Koruma ve Milli Parklar Müdürlüğü: 1 (Şanlıurfa 3. Bölge)\nMuğla\nDoğa Koruma ve Milli Parklar Müdürlüğü: 1 (Manisa 4. Bölge)\nBurdur\nDoğa Koruma ve Milli Parklar Müdürlüğü: 1 (Burdur 6. Bölge)\nKonya\nDoğa Koruma ve Milli Parklar Müdürlüğü: 1 (Konya 8. Bölge)\nSinop\nDoğa Koruma ve Milli Parklar Müdürlüğü: 1 (Sinop 10. Bölge)\nSamsun\nDoğa Koruma ve Milli Parklar Müdürlüğü: 1 (Samsun 11. Bölge)\nRize\nDoğa Koruma ve Milli Parklar Müdürlüğü: 1 (Rize 12. Bölge)\nErzurum\nDoğa Koruma ve Milli Parklar Müdürlüğü: 1 (Erzurum 13. Bölge)\nMalatya\nDoğa Koruma ve Milli Parklar Müdürlüğü: 1 (Malatya 15. Bölge)\nBursa, Afyonkarahisar, Adana, Ankara ve Van bölge müdürlüklerinde avukat kadrosu bulunmuyor. Göreve başlayan personel, yerleştiği ildeki Doğa Koruma ve Millî Parklar Müdürlüğü’ne ve bu müdürlüğün bütün alt birimlerine görevlendirilebilecek.\nAvukat Başvuru Şartları\nGenel şartlar\n657 sayılı Devlet Memurları Kanunu’nun 48/A maddesindeki genel şartları taşımak\nGörevini sürekli yapmasına engel olabilecek bir hastalığı ya da vücut veya akıl hastalığı engeli bulunmamak\nTercih edilen kadronun aradığı nitelikleri taşımak\nHerhangi bir sosyal güvenlik kurumundan emeklilik ya da yaşlılık aylığı almıyor olmak\nHerhangi bir sebeple kamu görevinden çıkarılmamış olmak\nGüvenlik soruşturması ve/veya arşiv araştırması olumlu sonuçlanmak\nİlanda istenen sertifika ve belgelere (sağlık belgeleri hariç) ilan tarihinden önce sahip olmak\nSözleşmeli Personel Çalıştırılmasına İlişkin Esaslar’ın Ek 1’inci maddesinin dördüncü fıkrasındaki şartları taşımak\n2026 Yılı Genel Yatırım ve Finansman Programı Tebliği’nin 7’nci maddesindeki şartları taşımak\nİlandaki kadrolardan ve birimlerden yalnızca birine başvurmak\nÖzel şartlar\nHukuk lisans programından ya da buna denkliği YÖK tarafından onaylanmış yurt içi veya yurt dışı bir programdan mezun olmak\n2026 KPSS (B) Lisans KPSSP3 puan türünden en az 70 puan almış olmak\nBaşvuru tarihi itibarıyla avukatlık ruhsatına sahip olmak\nGörevini sürekli yapmasına engel olabilecek hastalık, vücut ve akıl sağlığı sorunu bulunmamak (Sağlık Beyan Formu’nun iletilmesi yeterli)\nBaşvurular Ne Zaman ve Nasıl Yapılacak?\nBaşvuru tarihleri: 4 Aralık 2026 saat 10:00 ile 13 Aralık 2026 saat 23:59 arası\ne-Devlet’te “Tarım ve Orman Bakanlığı – Kariyer Kapısı Kamu İşe Alım” hizmetine ya da kariyerkapisi.gov.tr adresine girin.\nDoğa Koruma ve Millî Parklar Genel Müdürlüğü sözleşmeli personel ilanını açın.\nAvukat kadrosunda başvurmak istediğiniz tek ili seçin.\nAvukatlık ruhsatınızı, doldurduğunuz Sağlık Beyan Formu’nu ve yurt dışı mezunuysanız diploma denklik belgenizi PDF olarak yükleyin.\nBilgilerinizi ve fotoğrafınızı kontrol edip başvurunuzu onaylayın.\nPosta ya da başka yollarla yapılan başvurular kabul edilmeyecek. Birden fazla başvuru yaptığı tespit edilen adayın bütün başvuruları geçersiz sayılacak.\nSonuçlar Nasıl Açıklanacak?\nYerleştirme sonuçları Genel Müdürlüğün resmi internet sitesinde duyurulacak ve Kariyer Kapısı üzerinden de görülebilecek. Adaylara ayrıca tebligat yapılmayacak. Atama için istenecek belgeler ile teslim yeri ve tarihi, son başvuru tarihinden sonraki 30 gün içinde yayımlanacak. Puanların eşit olması halinde mezuniyet tarihi daha eski olan, bu da eşitse yaşça büyük olan aday öne geçecek.\nSözleşmeli Avukat Maaşı Ne Kadar?\n4/B sözleşmeli personel ücretleri unvana, hizmet yılına ve aile durumuna göre değişiyor. 2026’nın ikinci yarısında uygulanan sözleşme ücret tavanı\nbrüt 76.873,55 TL\n.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Teknisyen + alan/eğitim pozitif eşleşmesi bulunamadı",
       "source": "https://www.isinolsa.com/sozlesmeli-personel-alimi/feed/",
-      "status": "pending",
+      "status": "rejected",
       "title": "Tarım Bakanlığı DKMP 10 Avukat Alımı: Şartlar ve Taban KPSS",
       "url": "https://www.isinolsa.com/tarim-bakanligi-dkmp-10-avukat-alimi-sartlar-ve-taban-kpss/"
     },
     "https://www.isinolsa.com/tarim-bakanligi-dkmp-24-muhendis-ve-tekniker-alimi-sartlar-ve-taban-kpss/": {
-      "checked_at": 0,
+      "attempted_at": 1796423387.1529307,
+      "checked_at": 1796423387.1529307,
       "feed_body": "Tarım Bakanlığı DKMP 20 mühendis ve 4 tekniker alıyor. Harita, inşaat, bilgisayar, makine dahil 7 mühendislik dalı. Başvurular 4-13 Aralık 2026 tarihlerinde.\nTarım ve Orman Bakanlığı Doğa Koruma ve Millî Parklar Genel Müdürlüğü, taşra teşkilatında görev yapmak üzere 20 mühendis ve 4 tekniker alacak. Alım harita, inşaat, orman endüstri, bilgisayar, elektrik-elektronik, makine ve su ürünleri mühendislerini kapsıyor. Mühendis adaylarında KPSSP3, tekniker adaylarında KPSSP93 puan türünden en az 70 puan isteniyor. Başvurular 4-13 Aralık 2026 tarihlerinde Kariyer Kapısı üzerinden alınacak.\nGenel Müdürlüğün 406 kişilik\nsözleşmeli personel alımı\nkapsamında taşraya toplam 62 mühendis kadrosu ayrıldı. Bu kadroların 42’si orman mühendislerine, kalan 20’si yedi farklı mühendislik dalına verildi. Taşrada ayrıca dört farklı alanda birer tekniker alınacak. Yerleştirme sınav ya da mülakat yapılmadan, KPSS puan sırasına göre yapılacak.\nİşin Olsa ekibi olarak bu haberde mühendis ve tekniker kadrolarının birim dağılımını, kabul edilen bölümleri ve başvuru adımlarını paylaşıyoruz.\nDKMP 24 Mühendis ve Tekniker Alımı Özeti\nMühendislerde KPSSP3, Teknikerlerde KPSSP93 Şartı\nMühendis kadrolarında\n2026 KPSS (B) Lisans KPSSP3\n, tekniker kadrolarında\n2026 KPSS (B) Önlisans KPSSP93\npuan türünden\nen az 70 puan\nisteniyor. Kadroların çoğunda birim başına tek kişi alınacağı için gerçek taban puanı, o birimi tercih eden en yüksek puanlı aday belirleyecek.\nSağlık Kurulu Raporu Yerine Beyan Formu Yeterli\nBu kadrolarda sağlık kurulu raporu istenmiyor. Adayların\nSağlık Beyan Formu’nu\ndoldurup başvuru sırasında yüklemesi yeterli. İlanda cinsiyet, yaş ya da deneyim şartı da yer almıyor.\nMülakat Yok, 5 Kat Yedek Belirlenecek\nHer kadro için ilan edilen sayı kadar asıl aday, asıl aday sayısının\n5 katı kadar da yedek aday\nbelirlenecek. Yedek listenin hakkı, sonuçların ilanından itibaren 1 yıl geçerli olacak.\nMühendis Kadroları ve Dağılımı\nHarita Mühendisi (6 kişi)\nİstanbul Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nMuğla Marmaris Milli Park Müdürlüğü (Marmaris): 1\nBurdur Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nAntalya Beydağları Sahil Milli Park Müdürlüğü (Muratpaşa): 1\nAdana Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nBolu Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nİnşaat Mühendisi (5 kişi)\nŞanlıurfa Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nManisa Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nSinop Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nErzurum Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nMalatya Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nOrman Endüstri Mühendisi (5 kişi)\nIsparta Kovada Gölü Milli Park Şefliği (Eğirdir): 1\nRize Kaçkar Dağları Milli Park Müdürlüğü (Çamlıhemşin): 1\nBayburt Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nSiirt Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nBatman Kozluk Şefliği (Kozluk): 1\nTek kadrolu mühendis dalları\nBilgisayar Mühendisi: Kars-Sarıkamış Allahuekber Dağları Milli Park Müdürlüğü (Sarıkamış)\nElektrik-Elektronik Mühendisi: Erzurum Doğa Koruma ve Milli Parklar Müdürlüğü\nMakine Mühendisi: Şanlıurfa Doğa Koruma ve Milli Parklar Müdürlüğü\nSu Ürünleri Mühendisi: Muş Doğa Koruma ve Milli Parklar Müdürlüğü\nTekniker Kadroları ve Dağılımı\nAv ve Yaban Hayatı Teknikeri:\nAnkara Doğa Koruma ve Milli Parklar Müdürlüğü\nMakine Teknikeri:\nKars-Sarıkamış Allahuekber Dağları Milli Park Müdürlüğü (Sarıkamış)\nElektrik Teknikeri:\nBursa Uludağ Milli Park Müdürlüğü (Osmangazi)\nHarita Teknikeri:\nAntalya Beydağları Sahil Milli Park Müdürlüğü (Muratpaşa)\nParantez içinde ilçe adı yazan birimler için tercih, Kariyer Kapısı’nda o ilçe seçilerek yapılmalı. Göreve başlayan personel, yerleştiği ildeki Doğa Koruma ve Millî Parklar Müdürlüğü’ne ve bu müdürlüğün bütün alt birimlerine görevlendirilebilecek.\nGenel Başvuru Şartları\n657 sayılı Devlet Memurları Kanunu’nun 48/A maddesindeki genel şartları taşımak\nGörevini sürekli yapmasına engel olabilecek bir hastalığı ya da vücut veya akıl hastalığı engeli bulunmamak\nTercih edilen kadronun aradığı nitelikleri taşımak\nHerhangi bir sosyal güvenlik kurumundan emeklilik ya da yaşlılık aylığı almıyor olmak\nHerhangi bir sebeple kamu görevinden çıkarılmamış olmak\nGüvenlik soruşturması ve/veya arşiv araştırması olumlu sonuçlanmak\nİlanda istenen sertifika ve belgelere (sağlık belgeleri hariç) ilan tarihinden önce sahip olmak\nSözleşmeli Personel Çalıştırılmasına İlişkin Esaslar’ın Ek 1’inci maddesinin dördüncü fıkrasındaki şartları taşımak\n2026 Yılı Genel Yatırım ve Finansman Programı Tebliği’nin 7’nci maddesindeki şartları taşımak\nİlandaki kadrolardan ve birimlerden yalnızca birine başvurmak\nMühendis Kadroları İçin Özel Şartlar\nBütün mühendis kadrolarında 2026 KPSS (B) Lisans KPSSP3 puan türünden en az 70 puan almış olmak gerekiyor. Görevini sürekli yapmasına engel olabilecek hastalık, vücut ve akıl sağlığı sorunu bulunmamalı; Sağlık Beyan Formu’nun iletilmesi yeterli. Adayların aşağıdaki lisans programlarından birinden ya da YÖK’ün denkliğini onayladığı yurt içi veya yurt dışı bir programdan mezun olması gerekiyor:\nHarita:\nJeodezi ve Fotogrametri Mühendisliği, Jeodezi ve Haritacılık Mühendisliği, Harita Mühendisliği, Geomatik Mühendisliği\nİnşaat:\nİnşaat Mühendisliği\nOrman Endüstri:\nAğaç İşleri Endüstri Mühendisliği, Ağaç İşleri Endüstrisi Mühendisliği, Orman Endüstrisi Mühendisliği\nBilgisayar:\nBilgisayar Mühendisliği, Bilgisayar Bilimleri Mühendisliği, Bilgisayar Bilimi ve Mühendisliği, Bilişim Sistemleri Mühendisliği, Bilgisayar ve Enformatik Mühendisliği, Kontrol ve Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilgisayar ve Yazılım Mühendisliği\nElektrik-Elektronik:\nElektrik Mühendisliği, Elektrik ve Elektronik Mühendisliği, Elektrik-Elektronik Mühendisliği\nMakine:\nMakine Mühendisliği, Makine ve İmalat Mühendisliği, Makine ve Üretim Mühendisliği, Makine ve Malzeme Mühendisliği\nSu Ürünleri:\nSu Ürünleri, Su Ürünleri Mühendisliği\nTekniker Kadroları İçin Özel Şartlar\nBütün tekniker kadrolarında 2026 KPSS (B) Önlisans KPSSP93 puan türünden en az 70 puan almış olmak gerekiyor. Görevini sürekli yapmasına engel olabilecek hastalık, vücut ve akıl sağlığı sorunu bulunmamalı; Sağlık Beyan Formu’nun iletilmesi yeterli. Adayların aşağıdaki ön lisans programlarından birinden ya da YÖK’ün denkliğini onayladığı yurt içi veya yurt dışı bir programdan mezun olması gerekiyor:\nAv ve Yaban Hayatı:\nAv ve Yaban Hayatı, Avcılık ve Yaban Hayatı\nMakine:\nMakine, İş Makineleri, Makine Yağları ve Yağlama Teknolojisi, Bilgisayar Destekli Makine, Termik Santral Makineleri\nElektrik:\nElektrik, Elektrik Teknolojisi, Elektronik, Elektrik-Elektronik, Endüstriyel Elektronik, Elektronik Teknolojisi, Elektrik ve Elektronik Teknolojisi, Elektrik-Elektronik Teknikerliği, Deniz Elektroniği, Dijital Dönüşüm Elektroniği\nHarita:\nHarita, Harita Kadastro, Harita ve Maden Ölçme, Harita Teknikerliği, Harita ve Kadastro\nMezuniyet belgesindeki program adı listede bulunmuyor ama bu programlardan birine eş değerse, YÖK onaylı eş değerlik belgesinin başvuru sırasında yüklenmesi gerekiyor.\nBaşvurular Ne Zaman ve Nasıl Yapılacak?\nBaşvuru tarihleri: 4 Aralık 2026 saat 10:00 ile 13 Aralık 2026 saat 23:59 arası\ne-Devlet’te “Tarım ve Orman Bakanlığı – Kariyer Kapısı Kamu İşe Alım” hizmetine ya da kariyerkapisi.gov.tr adresine girin.\nDoğa Koruma ve Millî Parklar Genel Müdürlüğü sözleşmeli personel ilanını açın.\nMezun olduğunuz alana uygun mühendis ya da tekniker kadrosunda tek bir birim seçin.\nDoldurduğunuz Sağlık Beyan Formu’nu ve gerekiyorsa denklik ya da eş değerlik belgenizi PDF olarak yükleyin.\nBilgilerinizi ve fotoğrafınızı kontrol edip başvurunuzu onaylayın.\nPosta ya da başka yollarla yapılan başvurular kabul edilmeyecek. Birden fazla başvuru yaptığı tespit edilen adayın bütün başvuruları geçersiz sayılacak.\nSonuçlar Nasıl Açıklanacak?\nYerleştirme sonuçları Genel Müdürlüğün resmi internet sitesinde duyurulacak ve Kariyer Kapısı üzerinden de görülebilecek. Adaylara ayrıca tebligat yapılmayacak. Atama için istenecek belgeler ile teslim yeri ve tarihi, son başvuru tarihinden sonraki 30 gün içinde yayımlanacak. Puanların eşit olması halinde mezuniyet tarihi daha eski olan, bu da eşitse yaşça büyük olan aday öne geçecek.\nSözleşmeli Mühendis ve Tekniker Maaşı Ne Kadar?\n4/B sözleşmeli personel ücretleri unvana, hizmet yılına ve aile durumuna göre değişiyor. 2026’nın ikinci yarısında uygulanan sözleşme ücret tavanı\nbrüt 76.873,55 TL\n.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Teknisyen + alan/eğitim pozitif eşleşmesi bulunamadı",
       "source": "https://www.isinolsa.com/sozlesmeli-personel-alimi/feed/",
-      "status": "pending",
+      "status": "rejected",
       "title": "Tarım Bakanlığı DKMP 24 Mühendis ve Tekniker Alımı: Şartlar ve Taban KPSS",
       "url": "https://www.isinolsa.com/tarim-bakanligi-dkmp-24-muhendis-ve-tekniker-alimi-sartlar-ve-taban-kpss/"
     },
     "https://www.isinolsa.com/tarim-bakanligi-dkmp-25-veteriner-hekim-alimi-sartlar-ve-taban-kpss/": {
-      "checked_at": 0,
+      "attempted_at": 1796423388.1925611,
+      "checked_at": 1796423388.1925611,
       "feed_body": "Tarım Bakanlığı DKMP 25 veteriner hekim alıyor. Veteriner Fakültesi mezunu, KPSSP3 en az 70 puan şartı. Başvurular 4-13 Aralık 2026 tarihlerinde.\nTarım ve Orman Bakanlığı Doğa Koruma ve Millî Parklar Genel Müdürlüğü, taşra teşkilatında görev yapmak üzere 25 veteriner hekim alacak. Veteriner Fakültesi mezunu olan ve KPSSP3 puan türünden en az 70 puan alan adaylar başvurabilecek. Sınav ya da mülakat yapılmayacak. Başvurular 4-13 Aralık 2026 tarihlerinde Kariyer Kapısı üzerinden alınacak.\nGenel Müdürlüğün 406 kişilik\nsözleşmeli personel alımı\nkapsamında 25 veteriner hekim kadrosu açıldı. Kadroların tamamı taşra teşkilatında ve 13 bölge müdürlüğüne bağlı birimlere dağıtıldı. En yüksek kontenjan 4 kişiyle Van 14. Bölge Müdürlüğü’nde. İstanbul 1. Bölge ve Erzurum 13. Bölge 3’er kadroyla onu izliyor.\nİşin Olsa ekibi olarak bu haberde veteriner hekim kadrolarının il ve birim dağılımını, başvuru şartlarını ve başvuru adımlarını paylaşıyoruz.\nDKMP 25 Veteriner Hekim Alımı Özeti\nTaban Puan KPSSP3’ten 70\nVeteriner hekim adaylarında\n2026 KPSS (B) Lisans KPSSP3 puan türünden en az 70 puan\nisteniyor. Bu puan başvuru için gereken alt sınır. Gerçek taban puan, başvuran adayların puan sıralamasına göre her birimde ayrı ayrı oluşacak.\nSağlık Kurulu Raporu Yerine Beyan Formu Yeterli\nVeteriner hekim adaylarından sağlık kurulu raporu istenmiyor. Adayların\nSağlık Beyan Formu’nu\ndoldurup başvuru sırasında yüklemesi yeterli. İlanda bu kadro için cinsiyet, yaş ya da deneyim şartı da yer almıyor.\nMülakat Yok, 5 Kat Yedek Belirlenecek\nYerleştirme yalnızca KPSS puan sırasına göre yapılacak. Her kadro için ilan edilen sayı kadar asıl aday, asıl aday sayısının\n5 katı kadar da yedek aday\nbelirlenecek. Yedek listenin hakkı, sonuçların ilanından itibaren 1 yıl geçerli olacak.\nVeteriner Hekim Hangi İllere Alınacak?\nVan 14. Bölge (4 kişi)\nVan Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nHakkari Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nBitlis Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nSiirt Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nİstanbul 1. Bölge (3 kişi)\nİstanbul Doğa Koruma ve Milli Parklar Müdürlüğü: 2\nEdirne Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nErzurum 13. Bölge (3 kişi)\nErzurum Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nAğrı Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nBayburt Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nŞanlıurfa 3. Bölge (2 kişi)\nGaziantep Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nŞırnak Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nAnkara 9. Bölge (2 kişi)\nKırşehir Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nYozgat Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nSinop 10. Bölge (2 kişi)\nSinop Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nBartın Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nRize 12. Bölge (2 kişi)\nRize Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nGümüşhane Kelkit Şefliği (Kelkit): 1\nMalatya 15. Bölge (2 kişi)\nTunceli Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nSivas Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nBursa 2. Bölge (1 kişi)\nYalova Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nAfyonkarahisar 5. Bölge (1 kişi)\nKütahya Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nAdana 7. Bölge (1 kişi)\nKayseri Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nKonya 8. Bölge (1 kişi)\nKaraman Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nSamsun 11. Bölge (1 kişi)\nOrdu Doğa Koruma ve Milli Parklar Müdürlüğü: 1\nManisa 4. Bölge ve Burdur 6. Bölge’de veteriner hekim kadrosu bulunmuyor. Parantez içinde ilçe adı yazan birimler için tercih, Kariyer Kapısı’nda o ilçe seçilerek yapılmalı. Göreve başlayan personel, yerleştiği ildeki Doğa Koruma ve Millî Parklar Müdürlüğü’ne ve bu müdürlüğün bütün alt birimlerine görevlendirilebilecek.\nVeteriner Hekim Başvuru Şartları\nGenel şartlar\n657 sayılı Devlet Memurları Kanunu’nun 48/A maddesindeki genel şartları taşımak\nGörevini sürekli yapmasına engel olabilecek bir hastalığı ya da vücut veya akıl hastalığı engeli bulunmamak\nTercih edilen kadronun aradığı nitelikleri taşımak\nHerhangi bir sosyal güvenlik kurumundan emeklilik ya da yaşlılık aylığı almıyor olmak\nHerhangi bir sebeple kamu görevinden çıkarılmamış olmak\nGüvenlik soruşturması ve/veya arşiv araştırması olumlu sonuçlanmak\nİlanda istenen sertifika ve belgelere (sağlık belgeleri hariç) ilan tarihinden önce sahip olmak\nSözleşmeli Personel Çalıştırılmasına İlişkin Esaslar’ın Ek 1’inci maddesinin dördüncü fıkrasındaki şartları taşımak\n2026 Yılı Genel Yatırım ve Finansman Programı Tebliği’nin 7’nci maddesindeki şartları taşımak\nİlandaki kadrolardan ve birimlerden yalnızca birine başvurmak\nÖzel şartlar\nVeteriner lisans programından ya da buna denkliği YÖK tarafından onaylanmış yurt içi veya yurt dışı bir programdan mezun olmak\n2026 KPSS (B) Lisans KPSSP3 puan türünden en az 70 puan almış olmak\nGörevini sürekli yapmasına engel olabilecek hastalık, vücut ve akıl sağlığı sorunu bulunmamak (Sağlık Beyan Formu’nun iletilmesi yeterli)\nBaşvurular Ne Zaman ve Nasıl Yapılacak?\nBaşvuru tarihleri: 4 Aralık 2026 saat 10:00 ile 13 Aralık 2026 saat 23:59 arası\ne-Devlet’te “Tarım ve Orman Bakanlığı – Kariyer Kapısı Kamu İşe Alım” hizmetine ya da kariyerkapisi.gov.tr adresine girin.\nDoğa Koruma ve Millî Parklar Genel Müdürlüğü sözleşmeli personel ilanını açın.\nVeteriner Hekim kadrosunda başvurmak istediğiniz tek birimi seçin.\nDoldurduğunuz Sağlık Beyan Formu’nu ve yurt dışı mezunuysanız diploma denklik belgenizi PDF olarak yükleyin.\nBilgilerinizi ve fotoğrafınızı kontrol edip başvurunuzu onaylayın.\nPosta ya da başka yollarla yapılan başvurular kabul edilmeyecek. Birden fazla başvuru yaptığı tespit edilen adayın bütün başvuruları geçersiz sayılacak.\nSonuçlar Nasıl Açıklanacak?\nYerleştirme sonuçları Genel Müdürlüğün resmi internet sitesinde duyurulacak ve Kariyer Kapısı üzerinden de görülebilecek. Adaylara ayrıca tebligat yapılmayacak. Atama için istenecek belgeler ile teslim yeri ve tarihi, son başvuru tarihinden sonraki 30 gün içinde yayımlanacak. Puanların eşit olması halinde mezuniyet tarihi daha eski olan, bu da eşitse yaşça büyük olan aday öne geçecek.\nSözleşmeli Veteriner Hekim Maaşı Ne Kadar?\n4/B sözleşmeli personel ücretleri unvana, hizmet yılına ve aile durumuna göre değişiyor. 2026’nın ikinci yarısında uygulanan sözleşme ücret tavanı\nbrüt 76.873,55 TL\n.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Teknisyen + alan/eğitim pozitif eşleşmesi bulunamadı",
       "source": "https://www.isinolsa.com/sozlesmeli-personel-alimi/feed/",
-      "status": "pending",
+      "status": "rejected",
       "title": "Tarım Bakanlığı DKMP 25 Veteriner Hekim Alımı: Şartlar ve Taban KPSS",
       "url": "https://www.isinolsa.com/tarim-bakanligi-dkmp-25-veteriner-hekim-alimi-sartlar-ve-taban-kpss/"
     },
     "https://www.isinolsa.com/tarim-bakanligi-dkmp-36-guvenlik-gorevlisi-alimi-sartlar-ve-taban-kpss/": {
-      "checked_at": 0,
+      "attempted_at": 1796423389.2389698,
+      "checked_at": 1796423389.2389698,
       "feed_body": "Tarım Bakanlığı DKMP 36 koruma ve güvenlik görevlisi alıyor. Lise mezunu, KPSSP94 en az 50 puan, özel güvenlik kartı şartı. Başvurular 4-13 Aralık 2026 arasında.\nTarım ve Orman Bakanlığı Doğa Koruma ve Millî Parklar Genel Müdürlüğü, taşra teşkilatında görev yapmak üzere 36 koruma ve güvenlik görevlisi alacak. Lise mezunu, KPSS’den en az 50 puan alan ve geçerli özel güvenlik görevlisi kimlik kartı bulunan erkek adaylar başvurabilecek. Sınav ya da mülakat yapılmayacak. Başvurular 4-13 Aralık 2026 tarihlerinde Kariyer Kapısı üzerinden alınacak.\nGenel Müdürlüğün 406 kişilik\nsözleşmeli personel alımı\nkapsamında 36 koruma ve güvenlik görevlisi kadrosu açıldı. Kadroların tamamı taşra teşkilatında, ancak yalnızca 8 birime dağıtıldı. Kadroların yarıdan fazlası iki birimde toplanıyor: 11 kişiyle Adana Doğa Koruma ve Milli Parklar Müdürlüğü ve 10 kişiyle Kars-Sarıkamış Allahuekber Dağları Milli Park Müdürlüğü.\nİşin Olsa ekibi olarak bu haberde koruma ve güvenlik görevlisi kadrolarının il dağılımını, başvuru şartlarını ve başvuru adımlarını paylaşıyoruz.\nDKMP 36 Koruma ve Güvenlik Görevlisi Alımı Özeti\nTaban Puan KPSSP94’ten 50\nKoruma ve güvenlik görevlisi adaylarında\n2026 KPSS (B) Ortaöğretim KPSSP94 puan türünden en az 50 puan\nisteniyor. Bu puan başvuru için gereken alt sınır. Gerçek taban puan, başvuran adayların puan sıralamasına göre her birimde ayrı ayrı oluşacak.\nÖzel Güvenlik Kimlik Kartının En Az 6 Ay Süresi Kalmalı\nAdayların ilk başvuru tarihi olan 4 Aralık 2026’da\ngeçerlilik süresinin bitmesine en az 6 ay kalmış\nözel güvenlik görevlisi kimlik kartına sahip olması gerekiyor. Asıl listeye giren adayların kartı, atama belgelerini teslim ettikleri sırada da geçerli olmalı.\nYalnızca Erkek Adaylar, En Az 160 cm Boy\nBu kadroya\nyalnızca erkek adaylar\nbaşvurabiliyor. Adayların boyunun\n160 cm’den kısa olmaması\ngerekiyor. Atanmaya hak kazananların sunacağı sağlık kurulu raporunda boy bilgisinin de yer alması şart.\nMülakat Yok, 5 Kat Yedek Belirlenecek\nYerleştirme yalnızca KPSS puan sırasına göre yapılacak. Her kadro için ilan edilen sayı kadar asıl aday, asıl aday sayısının\n5 katı kadar da yedek aday\nbelirlenecek. Yedek listenin hakkı, sonuçların ilanından itibaren 1 yıl geçerli olacak.\nKoruma ve Güvenlik Görevlisi Hangi İllere Alınacak?\nAdana Doğa Koruma ve Milli Parklar Müdürlüğü:\n11 kişi (Adana 7. Bölge)\nKars-Sarıkamış Allahuekber Dağları Milli Park Müdürlüğü (Sarıkamış):\n10 kişi (Erzurum 13. Bölge)\nSivas Divriği Şefliği (Divriği):\n4 kişi (Malatya 15. Bölge)\nİstanbul Doğa Koruma ve Milli Parklar Müdürlüğü:\n3 kişi (İstanbul 1. Bölge)\nErzurum Nenehatun Milli Park Şefliği (Yakutiye):\n3 kişi (Erzurum 13. Bölge)\nAnkara Doğa Koruma ve Milli Parklar Müdürlüğü:\n2 kişi (Ankara 9. Bölge)\nMalatya Doğa Koruma ve Milli Parklar Müdürlüğü:\n2 kişi (Malatya 15. Bölge)\nSinop Doğa Koruma ve Milli Parklar Müdürlüğü:\n1 kişi (Sinop 10. Bölge)\nİl bazında en çok kadro 13 kişiyle Erzurum ve Kars’ı kapsayan Erzurum 13. Bölge’de, ardından 11 kişiyle Adana’da. Parantez içinde ilçe adı yazan birimler için tercih, Kariyer Kapısı’nda o ilçe seçilerek yapılmalı. Göreve başlayan personel, yerleştiği ildeki Doğa Koruma ve Millî Parklar Müdürlüğü’ne ve bu müdürlüğün bütün alt birimlerine görevlendirilebilecek.\nKoruma ve Güvenlik Görevlisi Başvuru Şartları\nGenel şartlar\n657 sayılı Devlet Memurları Kanunu’nun 48/A maddesindeki genel şartları taşımak\nGörevini sürekli yapmasına engel olabilecek bir hastalığı ya da vücut veya akıl hastalığı engeli bulunmamak\nTercih edilen kadronun aradığı nitelikleri taşımak\nHerhangi bir sosyal güvenlik kurumundan emeklilik ya da yaşlılık aylığı almıyor olmak\nHerhangi bir sebeple kamu görevinden çıkarılmamış olmak\nGüvenlik soruşturması ve/veya arşiv araştırması olumlu sonuçlanmak\nİlanda istenen sertifika ve belgelere (sağlık belgeleri hariç) ilan tarihinden önce sahip olmak\nSözleşmeli Personel Çalıştırılmasına İlişkin Esaslar’ın Ek 1’inci maddesinin dördüncü fıkrasındaki şartları taşımak\n2026 Yılı Genel Yatırım ve Finansman Programı Tebliği’nin 7’nci maddesindeki şartları taşımak\nİlandaki kadrolardan ve birimlerden yalnızca birine başvurmak\nÖzel şartlar\nOrtaöğretim (lise) kurumlarının herhangi bir alanından mezun olmak\n2026 KPSS (B) Ortaöğretim KPSSP94 puan türünden en az 50 puan almış olmak\nİlk başvuru tarihi itibarıyla geçerlilik süresinin bitmesine en az 6 ay kalmış özel güvenlik görevlisi kimlik kartına sahip olmak (asıl listeye girenlerin kartı, atama belgelerini teslim ettikleri sırada da geçerli olmalı)\n5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun’un 10’uncu maddesindeki şartları taşımak\nÖzel Güvenlik Görevlileri Sağlık Şartları Yönetmeliği’ndeki sağlık şartlarını taşımak\nÖzel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik’in 18’inci maddesindeki şartları taşımak\nBoyu 160 cm’den kısa olmamak\nAtanmaya hak kazanırsa, ilan tarihinden önceki son 6 ay içinde ya da ilan tarihinden sonra yetkili sağlık kuruluşundan alınmış, “Özel Güvenlik Görevlisi Olur” ibareli sağlık kurulu raporunu belge teslim süresi içinde sunmak\n7/24 hizmet gereği gece ve gündüz, iç ve dış mekanlarda vardiyalı çalışmaya engel bir durumu bulunmamak\nErkek olmak\nSağlık Kurulu Raporunda Nelere Bakılacak?\nAtanmaya hak kazanan adayların sunacağı “Özel Güvenlik Görevlisi Olur” ibareli raporda şu alanlarda engel bulunmaması gerekiyor:\nPsikiyatri:\nPsikiyatrik bir hastalık ya da kişilik bozukluğu (psikopati), alkol veya uyuşturucu bağımlılığı olmamak\nNöroloji:\nÖzel güvenlik hizmetini yerine getirmeye engel olabilecek nörolojik bir rahatsızlığı olmamak\nGöz:\nGörme engeli, şaşılık ya da gece körlüğü olmamak\nKulak Burun Boğaz:\nÖzel güvenlik hizmetini yapmaya engel olabilecek işitme kaybı olmamak\nRaporda adayın boy bilgisi de yer almalı.\nBaşvurular Ne Zaman ve Nasıl Yapılacak?\nBaşvuru tarihleri: 4 Aralık 2026 saat 10:00 ile 13 Aralık 2026 saat 23:59 arası\ne-Devlet’te “Tarım ve Orman Bakanlığı – Kariyer Kapısı Kamu İşe Alım” hizmetine ya da kariyerkapisi.gov.tr adresine girin.\nDoğa Koruma ve Millî Parklar Genel Müdürlüğü sözleşmeli personel ilanını açın.\nKoruma ve Güvenlik Görevlisi kadrosunda başvurmak istediğiniz tek birimi seçin.\nÖzel güvenlik görevlisi kimlik kartınızı ve doldurduğunuz Sağlık Beyan Formu’nu PDF olarak yükleyin.\nBilgilerinizi ve fotoğrafınızı kontrol edip başvurunuzu onaylayın.\nPosta ya da başka yollarla yapılan başvurular kabul edilmeyecek. Birden fazla başvuru yaptığı tespit edilen adayın bütün başvuruları geçersiz sayılacak.\nSonuçlar Nasıl Açıklanacak?\nYerleştirme sonuçları Genel Müdürlüğün resmi internet sitesinde duyurulacak ve Kariyer Kapısı üzerinden de görülebilecek. Adaylara ayrıca tebligat yapılmayacak. Atama için istenecek belgeler ile teslim yeri ve tarihi, son başvuru tarihinden sonraki 30 gün içinde yayımlanacak. Puanların eşit olması halinde mezuniyet tarihi daha eski olan, bu da eşitse yaşça büyük olan aday öne geçecek.\nSözleşmeli Güvenlik Görevlisi Maaşı Ne Kadar?\n4/B sözleşmeli personel ücretleri unvana, hizmet yılına ve aile durumuna göre değişiyor. 2026’nın ikinci yarısında uygulanan sözleşme ücret tavanı\nbrüt 76.873,55 TL\n.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Teknisyen + alan/eğitim pozitif eşleşmesi bulunamadı",
       "source": "https://www.isinolsa.com/sozlesmeli-personel-alimi/feed/",
-      "status": "pending",
+      "status": "rejected",
       "title": "Tarım Bakanlığı DKMP 36 Güvenlik Görevlisi Alımı: Şartlar ve Taban KPSS",
       "url": "https://www.isinolsa.com/tarim-bakanligi-dkmp-36-guvenlik-gorevlisi-alimi-sartlar-ve-taban-kpss/"
     },
