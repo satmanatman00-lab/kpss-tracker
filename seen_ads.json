@@ -313,11 +313,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/afyon-saglik-bilimleri-universitesi-22-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/afyonkarahisar-saglik-bilimleri-universitesi-1-isci-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1797353143.1356785,
+      "checked_at": 1797353143.1356785,
       "feed_body": "Afyonkarahisar Sağlık Bilimleri Üniversitesi İktisadi İşletmesi Müdürlüğü, 1 daimi Kantin Görevlisi alacak. Kadın adayların başvurularının değerlendirileceği ilanda son başvuru tarihi 18 Aralık 2026. Son başvuru: 19 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Afyonkarahisar Sağlık Bilimleri Üniversitesi 1 işçi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/afyonkarahisar-saglik-bilimleri-universitesi-1-isci-alacak"
     },
@@ -392,6 +395,15 @@
       "status": "rejected",
       "title": "Ahmetli Belediyesi 2 personel alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/ahmetli-belediyesi-2-personel-alacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/ahmetli-belediyesi-ahbel-1-beden-iscisi-alacak": {
+      "checked_at": 0,
+      "feed_body": "Ahmetli Belediyesi AHBEL Şirketi A.Ş., daimi Beden İşçisi alımı için başvuruları şahsen kabul edecek. İlanda yaş koşulları ve mülakat takvimi de yer alıyor. Son başvuru: 20 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "pending",
+      "title": "Ahmetli Belediyesi AHBEL 1 beden işçisi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/ahmetli-belediyesi-ahbel-1-beden-iscisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/ahmetli-belediyesi-ahbel-1-insaat-muhendisi-alacak": {
       "attempted_at": 1797224540.0214984,
@@ -692,11 +704,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/albel-as-5-beden-iscisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/albel-yapi-as-1-harita-ve-kadastro-teknikeri-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1797353144.0528667,
+      "checked_at": 1797353144.0528667,
       "feed_body": "ALBEL Yapı Anonim Şirketi, Samsun’un Alaçam ilçesinde daimi olarak çalışmak üzere 1 Harita ve Kadastro Teknikeri alacak. Başvurular 14.12.2026 - 16.12.2026 tarihlerinde şahsen yapılacak. Son başvuru: 16 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "ALBEL Yapı A.Ş. 1 Harita ve Kadastro Teknikeri alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/albel-yapi-as-1-harita-ve-kadastro-teknikeri-alacak"
     },
@@ -737,11 +752,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/almus-belediyesi-2-temizlik-gorevlisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/altintas-sydv-2-gecici-isci-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1797353145.6599426,
+      "checked_at": 1797353145.6599426,
       "feed_body": "Altıntaş Sosyal Yardımlaşma ve Dayanışma Vakfı, Aile Destek Merkezi için 1 Proje Koordinatörü ve 1 Temizlik Personeli 9112.06 (Kadın) alacak. Şahsen yapılacak başvurular 17.12.2026 saat 15:00’te sona erecek. Son başvuru: 17 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Altıntaş SYDV 2 geçici işçi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/altintas-sydv-2-gecici-isci-alacak"
     },
@@ -1022,11 +1040,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/asfat-1-insaat-isleri-uzmani-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/asfat-ankarada-1-teknik-ve-idari-personel-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1797353147.2736154,
+      "checked_at": 1797353147.2736154,
       "feed_body": "ASFAT, Ankara’da Teknik ve İdari Personel (TMY KADROSU) için 1 daimi işçi alacak. En az 5 yıl deneyim ve Terörle Mücadelede Malul Sayılmayacak Şekilde Yaralanan Belgesi aranan ilana 14.12.2026 tarihinde e-postayla başvurulacak. Son başvuru: 14 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "ASFAT Ankara’da 1 teknik ve idari personel alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/asfat-ankarada-1-teknik-ve-idari-personel-alacak"
     },
@@ -1628,6 +1649,18 @@
       "title": "Bayırköy Belediyesi 1 beden işçisi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/bayirkoy-belediyesi-1-beden-iscisi-alacak"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/bayirkoy-belediyesi-personel-ltd-sti-1-beden-iscisi-alacak": {
+      "attempted_at": 1797353188.937026,
+      "checked_at": 1797353188.937026,
+      "feed_body": "Gençlik merkezinde görevlendirilecek daimi beden işçisi için en az lise mezuniyeti ve Bilecik’te ikamet şartı aranıyor. İlan kadın adaylara yönelik. Son başvuru: 17 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Bayırköy Belediyesi Personel Ltd. Şti. 1 beden işçisi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/bayirkoy-belediyesi-personel-ltd-sti-1-beden-iscisi-alacak"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/bayramic-belediyesi-1-beden-iscisi-alacak": {
       "attempted_at": 1796783721.3530192,
       "checked_at": 1796783721.3530192,
@@ -2095,11 +2128,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/besot-manisa-as-1-elektrik-teknisyeni-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/beyhan-belediyesi-sirketi-1-idari-destek-personeli-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1797353148.9047532,
+      "checked_at": 1797353148.9047532,
       "feed_body": "Beyhan Belediyesi Personel Hizmetleri Limited Şirketi 1 daimi İdari Destek Personeli alacak. Formda başvuru tarihi 14.12.2026, evrak teslimi için son tarih ve saat 15.12.2026 17:00 olarak yer alıyor. Son başvuru: 14 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Beyhan Belediyesi şirketi 1 İdari Destek Personeli alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/beyhan-belediyesi-sirketi-1-idari-destek-personeli-alacak"
     },
@@ -2415,6 +2451,18 @@
       "title": "Boğaziçi Üniversitesi 4 akademik personel alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/bogazici-universitesi-4-akademik-personel-alacak"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/bogazkale-sydv-3-temizlik-gorevlisi-alacak": {
+      "attempted_at": 1797353192.6325374,
+      "checked_at": 1797353192.6325374,
+      "feed_body": "Boğazkale SYDV'nin belirli süreli Temizlik Görevlisi alımında başvurular şahsen alınacak. İlan, ikamet şartını ve seçimde öncelik tanınacak eğitimleri açıklıyor. Son başvuru: 15 Ocak 2027.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Boğazkale SYDV 3 Temizlik Görevlisi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/bogazkale-sydv-3-temizlik-gorevlisi-alacak"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/bol-tur-1-asci-alacak": {
       "attempted_at": 1796480342.9076107,
       "checked_at": 1796480342.9076107,
@@ -2572,11 +2620,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/bozbel-as-1-engelli-beden-iscisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/bozcaada-mahalli-idare-2-gecici-isci-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1797353150.496752,
+      "checked_at": 1797353150.496752,
       "feed_body": "Bozcaada Mahalli İdare Personel Ltd.Şti., Temizlik Personeli | Beden İşçisi için 2 geçici işçi alacak. Başvurular 18/12/2026 tarihinde mesai bitimine kadar şahsen veya e-postayla yapılabilecek. Son başvuru: 18 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Bozcaada Mahalli İdare 2 geçici işçi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/bozcaada-mahalli-idare-2-gecici-isci-alacak"
     },
@@ -2593,11 +2644,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/bozcaada-mahalli-idare-2-temizlik-personeli-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/boztepe-syd-vakfi-7-temizlik-gorevlisi-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1797353152.296502,
+      "checked_at": 1797353152.296502,
       "feed_body": "Boztepe Sosyal Yardımlaşma ve Dayanışma Vakfı, 2027 Yılı Yaşlı Evde Bakım (Vefa) Projesi kapsamında 7 geçici Temizlik Görevlisi alacak. Başvurular 15.12.2026 - 22.12.2026 tarihleri arasında alınacak. Son başvuru: 22 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Boztepe SYD Vakfı 7 temizlik görevlisi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/boztepe-syd-vakfi-7-temizlik-gorevlisi-alacak"
     },
@@ -2661,6 +2715,15 @@
       "title": "Buca İmar ve İnşaat Sanayi Teknik Hizmetler A.Ş. 1 psikolojik danışman alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/buca-imar-ve-insaat-sanayi-teknik-hizmetler-as-1-psikolojik-danisman-alacak"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/bugsas-200-gecici-yolcu-tasima-soforu-alacak": {
+      "checked_at": 0,
+      "feed_body": "BUGSAŞ’ın Ankara’daki geçici şoför alımı için başvuru koşulları ve istenen belgeler açıklandı. İlanda, sözlü ve uygulama aşamasına ilişkin duyuru tarihi de yer alıyor. Son başvuru: 16 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "pending",
+      "title": "BUGSAŞ 200 geçici yolcu taşıma şoförü alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/bugsas-200-gecici-yolcu-tasima-soforu-alacak"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/bulancak-ogretmenevi-ve-aksam-sanat-okulu-1-daimi-isci-alacak": {
       "attempted_at": 1795906067.782739,
       "checked_at": 1795906067.782739,
@@ -2684,6 +2747,18 @@
       "status": "rejected",
       "title": "bünyan belediyesi halıcılık ve turizm işletmeleri 2 beden işçisi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/bunyan-belediyesi-halicilik-ve-turizm-isletmeleri-2-beden-iscisi-alacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/burdur-akaryakit-2-fizyoterapist-ve-1-ogretmen-alacak": {
+      "attempted_at": 1797353190.7766342,
+      "checked_at": 1797353190.7766342,
+      "feed_body": "Burdur Akaryakıt’ın belirsiz süreli işçi alımında iki meslek için başvuru adresi ortak. Mezuniyet koşulu ve dosyaya eklenecek bazı belgeler mesleğe göre değişiyor. Son başvuru: 19 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Burdur Akaryakıt 2 fizyoterapist ve 1 öğretmen alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/burdur-akaryakit-2-fizyoterapist-ve-1-ogretmen-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/burdur-akaryakit-hiz-ve-paz-tic-as-1-dil-ve-konusma-terapisti-alacak": {
       "attempted_at": 1796833986.264987,
@@ -3246,11 +3321,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/catsa-as-2-beden-iscisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/catsa-as-2-isci-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1797353154.1025686,
+      "checked_at": 1797353154.1025686,
       "feed_body": "Çatsa A.Ş., Erzurum’un Çat ilçesinde YÜKLEYİCİ LODER OPERATÖRÜ ve BEDEN İŞÇİSİ(TEMİZLİK) pozisyonları için birer işçi alacak. Son başvuru tarihi 15.12.2026. Son başvuru: 15 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Çatsa A.Ş. 2 işçi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/catsa-as-2-isci-alacak"
     },
@@ -3361,6 +3439,18 @@
       "status": "rejected",
       "title": "Çayırlı Belediyesi 1 beden işçisi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/cayirli-belediyesi-1-beden-iscisi-alacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/cayirli-belediyesi-sirketi-1-is-makinesi-operatoru-alacak": {
+      "attempted_at": 1797353196.2437613,
+      "checked_at": 1797353196.2437613,
+      "feed_body": "Çayırlı’daki geçici iş makinesi operatörü alımı için adaylar şahsen başvuracak. İlan, başvuruda istenen belgeleri ve görüşme takvimini de açıklıyor. Son başvuru: 18 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Çayırlı Belediyesi şirketi 1 iş makinesi operatörü alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/cayirli-belediyesi-sirketi-1-is-makinesi-operatoru-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/celtik-hizmet-park-1-beden-iscisi-alacak": {
       "attempted_at": 1795701115.222862,
@@ -4023,20 +4113,26 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/dumlupinar-belediyesi-1-sihhi-tesisatci-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/duzce-belka-1-evde-bakim-personeli-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1797353155.7133658,
+      "checked_at": 1797353155.7133658,
       "feed_body": "Düzce Belka İnsan Kaynakları A.Ş., daimi olarak 1 evde bakım personeli alacak. Başvurular 14.12.2026 – 15.12.2026 tarihlerinde Düzce İş Kulübü üzerinden randevuyla yapılacak. Son başvuru: 15 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Düzce Belka 1 evde bakım personeli alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/duzce-belka-1-evde-bakim-personeli-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/duzce-belka-2-buro-personeli-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1797353157.5389087,
+      "checked_at": 1797353157.5389087,
       "feed_body": "Düzce Belka İnsan Kaynakları A.Ş., daimi olarak çalışacak 2 Büro Personeli alacak. Başvurular 14.12.2026 ile 15.12.2026 arasında Düzce İş Kulübüne yapılacak; başvuru ve görüşme için 0536 620 42 83 numaralı hattan randevu alınması gerekiyor. Son başvuru: 15 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Düzce Belka 2 Büro Personeli alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/duzce-belka-2-buro-personeli-alacak"
     },
@@ -4065,29 +4161,38 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/duzce-belka-insan-kaynaklari-as-1-beden-iscisi-alacak-2"
     },
     "https://devlet.tc/tr/kamu-ilanlari/duzce-belka-insan-kaynaklari-as-1-isci-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1797353159.326429,
+      "checked_at": 1797353159.326429,
       "feed_body": "Düzce Belka İnsan Kaynakları A.Ş., daimi olarak çalışacak 1 araç bakım destek personeli alacak. Başvurular 14.12.2026 – 15.12.2026 tarihlerinde Düzce İş Kulübünde randevuyla alınacak. Son başvuru: 15 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Düzce Belka İnsan Kaynakları A.Ş. 1 işçi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/duzce-belka-insan-kaynaklari-as-1-isci-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/duzce-belka-insan-kaynaklari-as-1-kutuphaneci-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1797353161.1360366,
+      "checked_at": 1797353161.1360366,
       "feed_body": "Düzce Belka İnsan Kaynakları A.Ş., daimi olarak 1 Kütüphaneci (Genel) alacak. Başvurular 14.12.2026 – 15.12.2026 tarihlerinde Düzce İş Kulübünde randevuyla yapılacak. Son başvuru: 15 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Düzce Belka İnsan Kaynakları A.Ş. 1 kütüphaneci alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/duzce-belka-insan-kaynaklari-as-1-kutuphaneci-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/duzce-belka-insan-kaynaklari-as-1-mimar-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1797353162.9346812,
+      "checked_at": 1797353162.9346812,
       "feed_body": "Düzce Belka İnsan Kaynakları A.Ş., daimi olarak 1 mimar alacak. 14.12.2026 – 15.12.2026 tarihlerindeki başvurular ve iş görüşmesi için Düzce İş Kulübünün iletişim hattından randevu alınması gerekiyor. Son başvuru: 15 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Düzce Belka İnsan Kaynakları A.Ş. 1 mimar alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/duzce-belka-insan-kaynaklari-as-1-mimar-alacak"
     },
@@ -4116,11 +4221,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/duzce-belka-insan-kaynaklari-as-1-sehir-plancisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/duzce-belka-insan-kaynaklari-as-2-resim-ogretmeni-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1797353164.7556615,
+      "checked_at": 1797353164.7556615,
       "feed_body": "Düzce Belka İnsan Kaynakları A.Ş., 2 daimi resim öğretmeni alacak. Başvurular 14.12.2026 – 15.12.2026 tarihlerinde DÜZCE İŞ KULÜBÜ üzerinden alınacak; başvuru ve görüşme için telefonla randevu alınması gerekiyor. Son başvuru: 15 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Düzce Belka İnsan Kaynakları A.Ş. 2 resim öğretmeni alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/duzce-belka-insan-kaynaklari-as-2-resim-ogretmeni-alacak"
     },
@@ -4508,6 +4616,18 @@
       "title": "ER KONUT A.Ş. 1 inşaat teknikeri alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/er-konut-as-1-insaat-teknikeri-alacak"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/er-tansa-erzurum-buyuksehir-belediyesi-3-personel-alacak": {
+      "attempted_at": 1797353197.8552747,
+      "checked_at": 1797353197.8552747,
+      "feed_body": "ERTANSA A.Ş. Erzurum’da daimi işçi alımı için başvuru açtı. Eğitim şartı göreve göre değişiyor; görüşmeye çağrılacak adaylar özgeçmiş incelemesinin ardından belirlenecek. Son başvuru: 16 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Er Tansa Erzurum Büyükşehir Belediyesi 3 personel alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/er-tansa-erzurum-buyuksehir-belediyesi-3-personel-alacak"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/er-yap-insaat-6-beden-iscisi-alacak": {
       "attempted_at": 1796009129.029341,
       "checked_at": 1796009129.029341,
@@ -4845,20 +4965,26 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/esenyurt-belediyesi-site-yonetim-as-2-engelli-isci-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/esenyurt-sosyal-yardimlasma-vakfi-1-isci-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1797353166.5869524,
+      "checked_at": 1797353166.5869524,
       "feed_body": "Son başvuru: 31 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Esenyurt Sosyal Yardımlaşma Vakfı 1 işçi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/esenyurt-sosyal-yardimlasma-vakfi-1-isci-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/esenyurt-sydv-isci-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1797353168.3754294,
+      "checked_at": 1797353168.3754294,
       "feed_body": "Esenyurt Sosyal Yardımlaşma ve Dayanışma Vakfı işçi alımı için şahsen başvuru kabul edecek. İlanda KPSS’den en az 60 puan şartı yer alıyor; kadro unvanı, alım sayısı ve son başvuru tarihi metinden doğrulanamıyor. Son başvuru: 25 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Esenyurt SYDV işçi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/esenyurt-sydv-isci-alacak"
     },
@@ -5041,6 +5167,18 @@
       "status": "rejected",
       "title": "espark eskişehir 8 personel alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/espark-eskisehir-8-personel-alacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/etim-kultur-sanat-as-oyuncu-ve-sahne-amiri-alacak": {
+      "attempted_at": 1797353183.7024333,
+      "checked_at": 1797353183.7024333,
+      "feed_body": "Kent Tiyatrosundaki daimi kadrolar için en az ön lisans mezuniyeti ve deneyim şartı aranıyor. Başvurular e-postayla alınacak, görüşme tarihleri kadroya göre değişecek. Son başvuru: 16 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Etim Kültür Sanat A.Ş. oyuncu ve sahne amiri alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/etim-kultur-sanat-as-oyuncu-ve-sahne-amiri-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/etimkent-1-engelli-buro-iscisi-alacak": {
       "attempted_at": 1795791638.4758773,
@@ -5450,6 +5588,15 @@
       "title": "Gazi İmar İnşaat 1 garson alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/gazi-imar-insaat-1-garson-alacak"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/gazi-imar-samsunda-1-daimi-zabita-iscisi-alacak": {
+      "checked_at": 0,
+      "feed_body": "İlkadım’daki zabıta alımında Samsun’da ikamet şartı aranıyor. Başvuru ve mülakat aynı gün yapılacak; ilan formunun deneyim alanı ile başvuru koşulları ise farklı. Son başvuru: 15 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "pending",
+      "title": "Gazi İmar Samsun’da 1 daimi zabıta işçisi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/gazi-imar-samsunda-1-daimi-zabita-iscisi-alacak"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/gazi-universitesi-20-sozlesmeli-personel-alacak": {
       "attempted_at": 1797224509.449224,
       "checked_at": 1797224509.449224,
@@ -5701,6 +5848,15 @@
       "status": "rejected",
       "title": "Giresun Üniversitesi 16 öğretim üyesi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/giresun-universitesi-16-ogretim-uyesi-alacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/giresun-universitesi-16-ogretim-uyesi-alacak-2": {
+      "checked_at": 0,
+      "feed_body": "Giresun Üniversitesi, Profesör, Doçent ve Doktor Öğretim Üyesi kadrolarına 16 öğretim üyesi alacak. Şahsen yapılacak başvurular 29.12.2026 tarihinde sona erecek. Son başvuru: 29 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "pending",
+      "title": "Giresun Üniversitesi 16 öğretim üyesi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/giresun-universitesi-16-ogretim-uyesi-alacak-2"
     },
     "https://devlet.tc/tr/kamu-ilanlari/giresun-universitesi-23-ogretim-uyesi-alacak": {
       "attempted_at": 1797061299.3126707,
@@ -5978,6 +6134,15 @@
       "title": "Güroymak Belediyesi 1 veteriner hekim alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/guroymak-belediyesi-1-veteriner-hekim-alacak"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/hacettepe-universitesi-3-bilisim-personeli-alacak": {
+      "checked_at": 0,
+      "feed_body": "Hacettepe Üniversitesi, Bilgi İşlem Dairesi Başkanlığı bünyesinde 3 sözleşmeli bilişim personeli alacak. Başvurular 15.12.2026 - 30.12.2026 tarihleri arasında Kariyer Kapısı üzerinden yapılacak. Son başvuru: 30 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "pending",
+      "title": "Hacettepe Üniversitesi 3 bilişim personeli alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/hacettepe-universitesi-3-bilisim-personeli-alacak"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/haci-bayram-veli-universitesi-7-ogretim-elemani-alacak": {
       "attempted_at": 1796273880.4914947,
       "checked_at": 1796273880.4914947,
@@ -6241,6 +6406,15 @@
       "status": "rejected",
       "title": "HÜTAŞ Gıda 1 elektrikçi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/hutas-gida-1-elektrikci-alacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/ibn-haldun-universitesi-7-akademik-personel-alacak": {
+      "checked_at": 0,
+      "feed_body": "İbn Haldun Üniversitesi, Araştırma Görevlisi, Öğretim Görevlisi ve Doktor Öğretim Üyesi kadroları için başvuru alacak. Şahsen yapılacak başvuruların son tarihi 29.12.2026. Son başvuru: 29 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "pending",
+      "title": "İbn Haldun Üniversitesi 7 akademik personel alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/ibn-haldun-universitesi-7-akademik-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/icisleri-bakanligi-1170-sozlesmeli-personel-alacak": {
       "attempted_at": 1795426264.2385747,
@@ -7296,6 +7470,15 @@
       "title": "İstanbul Halk Ekmek daimi işçi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/istanbul-halk-ekmek-daimi-isci-alacak"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/istanbul-imar-insaat-as-1-makine-muhendisi-alacak": {
+      "checked_at": 0,
+      "feed_body": "Daimi kadro için 5-7 yıl deneyim ve mühendislik yazılımlarında ileri düzey bilgi aranıyor. Mülakat adresi ve saati adaylara ayrıca bildirilecek. Son başvuru: 17 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "pending",
+      "title": "İstanbul İmar İnşaat A.Ş. 1 makine mühendisi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/istanbul-imar-insaat-as-1-makine-muhendisi-alacak"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/istanbul-kalkinma-ajansi-5-uzman-personel-alacak": {
       "attempted_at": 1795733940.766353,
       "checked_at": 1795733940.766353,
@@ -7511,6 +7694,15 @@
       "status": "rejected",
       "title": "İstanbul Spor Etkinlikleri Ve İşletmeciliği Ticaret A.Ş – istanbul spor etkinlikleri ve işletmeciliği ticaret aş",
       "url": "https://devlet.tc/tr/kamu-ilanlari/istanbul-spor-etkinlikleri-ve-isletmeciligi-ticaret-as-istanbul-spor-etkinlikleri-ve-isletmeciligi-ticaret-as"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/istanbul-topkapi-universitesi-akademik-personel-alacak": {
+      "checked_at": 0,
+      "feed_body": "İstanbul Topkapı Üniversitesi, tam zamanlı Profesör, Doçent, Doktor Öğretim Üyesi ve Araştırma Görevlisi alacak. Başvurular 29.12.2026 tarihine kadar posta yoluyla veya şahsen yapılabilecek. Son başvuru: 29 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "pending",
+      "title": "İstanbul Topkapı Üniversitesi akademik personel alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/istanbul-topkapi-universitesi-akademik-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/istanbul-ulasim-as-1-kurumsal-iletisim-personeli-alacak": {
       "attempted_at": 1796052101.7586591,
@@ -8098,6 +8290,15 @@
       "title": "Kamu İhale Kurumu 25 uzman yardımcısı alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/kamu-ihale-kurumu-25-uzman-yardimcisi-alacak"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/kapadokya-universitesi-akademik-personel-alacak": {
+      "checked_at": 0,
+      "feed_body": "Kapadokya Üniversitesi Yazılım Geliştirme ve Hemşirelik için Dr. Öğr. Üyesi, Gastronomi ve Mutfak Sanatları için Arş. Gör., Hemşirelik için Öğr. Gör. alacak. Öğretim üyesi dışındaki kadrolara son başvuru tarihi 29.12.2026; öğretim üyesi başvuruları ilan tarihinden itibaren 15 (onbeş) gün sürecek. Son başvuru: 29 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "pending",
+      "title": "Kapadokya Üniversitesi akademik personel alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/kapadokya-universitesi-akademik-personel-alacak"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/kar-en-enerji-1-greyder-operatoru-alacak": {
       "attempted_at": 1797287397.9323573,
       "checked_at": 1797287397.9323573,
@@ -8171,11 +8372,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/karamanoglu-mehmetbey-universitesi-5-ogretim-elemani-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/karasu-karsas-ins-san-tic-as-1-beden-iscisi-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1797353170.2013464,
+      "checked_at": 1797353170.2013464,
       "feed_body": "Karasu Karsaş İnş. San. Tic. A.Ş., Karasu Belediyesinde tam zamanlı çalışacak 1 daimi Beden İşçisi alacak. Başvurular 14.12.2026-17.12.2026 tarihleri arasında Karasu Belediyesi İnsan Kaynakları ve Eğitim Müdürlüğüne yapılacak. Son başvuru: 17 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Karasu Karsaş İnş. San. Tic. A.Ş. 1 beden işçisi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/karasu-karsas-ins-san-tic-as-1-beden-iscisi-alacak"
     },
@@ -8238,6 +8442,18 @@
       "status": "rejected",
       "title": "KARBEL Gıda 1 beden işçisi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/karbel-gida-1-beden-iscisi-alacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/kardelen-is-gucu-temini-1-buro-iscisi-alacak": {
+      "attempted_at": 1797353187.3217957,
+      "checked_at": 1797353187.3217957,
+      "feed_body": "Akseki’deki daimi büro işçisi alımında Harita ve Kadastro mezuniyeti ve ikamet şartı aranıyor. Başvuru belgeleri, mülakatın ardından kabul edilen adaylara bildirilecek. Son başvuru: 17 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "KARDELEN İŞ GÜCÜ TEMİNİ 1 büro işçisi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/kardelen-is-gucu-temini-1-buro-iscisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/kargin-temizlik-insaat-1-beden-iscisi-alacak": {
       "attempted_at": 1796885409.5509539,
@@ -8718,6 +8934,18 @@
       "status": "rejected",
       "title": "Kemer Belediyesi Personel Ltd. Şti. 1 kepçe operatörü alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/kemer-belediyesi-personel-ltd-sti-1-kepce-operatoru-alacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/kemer-belediyesi-personel-ltd-sti-2-personel-alacak": {
+      "attempted_at": 1797353185.510251,
+      "checked_at": 1797353185.510251,
+      "feed_body": "Kemer’de geçici işçi alımı için başvurular 17.12.2026’ya kadar alınacak. İlanda pozisyona göre değişen mezuniyet şartları ve görüşme takvimi yer alıyor. Son başvuru: 17 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Kemer Belediyesi Personel Ltd. Şti. 2 personel alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/kemer-belediyesi-personel-ltd-sti-2-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/kemer-belediyesi-personel-ltd-sti-5-personel-alacak": {
       "attempted_at": 1796363781.1722045,
@@ -9208,11 +9436,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/kozan-ogretmenevi-ve-aso-iktisadi-isletmesi-1-metal-isleri-teknisyeni-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/kucukcekmece-insaat-1-isyeri-hekimi-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1797353171.8087816,
+      "checked_at": 1797353171.8087816,
       "feed_body": "Küçükçekmece İnşaat Taahhüt Sanayi ve Ticaret Anonim Şirketi, Kısmi Süreli İşyeri Hekimi pozisyonu için 1 kişi alacak. Başvurular 11.01.2027 tarihine kadar yalnızca basvuru@kitas.ist adresine e-postayla yapılacak. Son başvuru: 11 Ocak 2027.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Küçükçekmece İnşaat 1 işyeri hekimi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/kucukcekmece-insaat-1-isyeri-hekimi-alacak"
     },
@@ -9455,13 +9686,28 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/lapseki-hizmet-gruplari-as-7-servis-elemani-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/lice-belediyesi-personel-ltd-sti-2-isci-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1797353173.4246314,
+      "checked_at": 1797353173.4246314,
       "feed_body": "Lice Belediyesi Personel Limited Şirketi, 1 Silindir Operatörü ve 1 Harita Teknikeri alacak. Daimi pozisyonlar için son başvuru tarihi 16.12.2026. Son başvuru: 16 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Lice Belediyesi Personel Ltd. Şti. 2 işçi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/lice-belediyesi-personel-ltd-sti-2-isci-alacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/lice-belediyesi-sirketi-operator-ve-tekniker-alacak": {
+      "attempted_at": 1797353194.4415913,
+      "checked_at": 1797353194.4415913,
+      "feed_body": "Lice’deki daimi işçi alımında başvuru koşulları mesleğe göre değişiyor. Adayların sunacağı belgeler ve görüşme takvimi kamu iş ilanında yer alıyor. Son başvuru: 16 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Lice Belediyesi şirketi operatör ve tekniker alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/lice-belediyesi-sirketi-operator-ve-tekniker-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/lima-as-11-personel-alacak": {
       "attempted_at": 1795755715.5780141,
@@ -9566,6 +9812,15 @@
       "status": "rejected",
       "title": "Manyas Belediyesi 1 Harita Mühendisi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/manyas-belediyesi-1-harita-muhendisi-alacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/mardin-artuklu-universitesi-2-sozlesmeli-personel-alacak": {
+      "checked_at": 0,
+      "feed_body": "Mardin Artuklu Üniversitesi, Telkari Ustası ve Destek Personeli (Tespihçi) alacak. Çevrim içi başvurular 29/12/2026 saat 13:00'te, zorunlu elden belge teslimi ise 05/01/2027 saat 17:00'de sona erecek. Son başvuru: 29 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "pending",
+      "title": "Mardin Artuklu Üniversitesi 2 sözleşmeli personel alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/mardin-artuklu-universitesi-2-sozlesmeli-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/mardin-artuklu-universitesi-40-personel-alacak": {
       "attempted_at": 1795638529.6488774,
@@ -9685,6 +9940,15 @@
       "title": "marmaris belediyesi personel a.ş. 12 farklı branşta işçi alımı yapacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/marmaris-belediyesi-personel-as-12-farkli-bransta-isci-alimi-yapacak"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/marmaris-belediyesi-personel-as-isci-alacak": {
+      "checked_at": 0,
+      "feed_body": "Marmaris’te veteriner hekim ve veteriner sağlık teknikeri alımında mezuniyet şartı kadroya göre değişiyor. Adaylar başvuru belgelerini şahsen teslim edecek. Son başvuru: 18 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "pending",
+      "title": "Marmaris Belediyesi Personel A.Ş. işçi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/marmaris-belediyesi-personel-as-isci-alacak"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/marmaris-sosyal-yardimlasma-ve-dayanisma-vakfi-2-temizlik-gorevlisi-alacak": {
       "attempted_at": 1796885405.9229324,
       "checked_at": 1796885405.9229324,
@@ -9732,6 +9996,15 @@
       "status": "rejected",
       "title": "Mataş A.Ş. 1 Tıbbi Biyokimya Uzmanı alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/matas-as-1-tibbi-biyokimya-uzmani-alacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/matas-as-2-silahsiz-ozel-guvenlik-gorevlisi-alacak": {
+      "checked_at": 0,
+      "feed_body": "MATAŞ A.Ş., daimi ve tam zamanlı güvenlik görevi için deneyimli adaylardan e-postayla özgeçmiş alacak. Başvurular ilanda belirtilen günle sınırlı. Son başvuru: 15 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "pending",
+      "title": "MATAŞ A.Ş. 2 silahsız özel güvenlik görevlisi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/matas-as-2-silahsiz-ozel-guvenlik-gorevlisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/matas-maltepe-17-personel-alacak": {
       "attempted_at": 1795822011.3796139,
@@ -9925,6 +10198,15 @@
       "title": "Menteşe Belediyesi Personel Ltd. Şti. 9 işçi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/mentese-belediyesi-personel-ltd-sti-9-isci-alacak"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/mentese-kent-hizmetleri-turizm-as-1-isci-alacak": {
+      "checked_at": 0,
+      "feed_body": "Menteşe’deki geçici kreş ve gündüz bakımevi görevi için adayların belgelerini şahsen teslim etmesi gerekiyor. İlan, mezuniyette öncelik tanınacak bölümleri de sıralıyor. Son başvuru: 18 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "pending",
+      "title": "Menteşe Kent Hizmetleri Turizm A.Ş. 1 işçi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/mentese-kent-hizmetleri-turizm-as-1-isci-alacak"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/merkezefendi-temizlik-as-11-personel-alacak": {
       "attempted_at": 1797168125.3580277,
       "checked_at": 1797168125.3580277,
@@ -9996,6 +10278,24 @@
       "status": "rejected",
       "title": "Mersin Büyükşehir A.Ş. 2 personel alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/mersin-buyuksehir-as-2-personel-alacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/mersin-buyuksehir-as-5-mekanik-bakim-onarimcisi-alacak": {
+      "checked_at": 0,
+      "feed_body": "Mersin’deki daimi işçi alımına başvurular internetten yapılacak. İlan, eğitim ve ustalık şartlarının yanı sıra adayların ikamet etmesi gereken ilçeleri de belirtiyor. Son başvuru: 18 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "pending",
+      "title": "MERSİN BÜYÜKŞEHİR A.Ş. 5 mekanik bakım onarımcısı alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/mersin-buyuksehir-as-5-mekanik-bakim-onarimcisi-alacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/mersin-buyuksehir-as-5-oto-elektrikcisi-alacak": {
+      "checked_at": 0,
+      "feed_body": "Daimi oto elektrikçisi alımında adaylar özgeçmiş ve ustalık belgesini şirketin internet sitesine yükleyecek. Mülakatın yeri ve zamanı SMS ile bildirilecek. Son başvuru: 18 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "pending",
+      "title": "Mersin Büyükşehir A.Ş. 5 oto elektrikçisi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/mersin-buyuksehir-as-5-oto-elektrikcisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/mersin-buyuksehir-as-9-beden-iscisi-alacak": {
       "attempted_at": 1795733913.9324236,
@@ -10561,6 +10861,15 @@
       "title": "Mutlu Mezitli 1 büro işçisi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/mutlu-mezitli-1-buro-iscisi-alacak-2"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/mutlu-mezitli-1-gecici-buro-iscisi-alacak": {
+      "checked_at": 0,
+      "feed_body": "Mutlu Mezitli’nin büro işçisi ilanında lise mezuniyeti ve yaş şartı bulunuyor. Adaylar özgeçmişlerini yalnızca ilanda belirtilen e-posta adresine gönderebilecek. Son başvuru: 17 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "pending",
+      "title": "Mutlu Mezitli 1 geçici büro işçisi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/mutlu-mezitli-1-gecici-buro-iscisi-alacak"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/mutlu-mezitli-4-isci-alimi-yapacak": {
       "attempted_at": 1796185490.6540318,
       "checked_at": 1796185490.6540318,
@@ -10572,6 +10881,15 @@
       "status": "rejected",
       "title": "Mutlu Mezitli 4 işçi alımı yapacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/mutlu-mezitli-4-isci-alimi-yapacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/mutlu-mezitli-ogretmen-ve-beden-iscisi-alacak": {
+      "checked_at": 0,
+      "feed_body": "Mutlu Mezitli’nin geçici alımında okul öncesi öğretmeni ve beden işçisi için eğitim ve yaş şartları farklı. Başvurular yalnızca e-posta yoluyla alınacak. Son başvuru: 16 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "pending",
+      "title": "Mutlu Mezitli öğretmen ve beden işçisi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/mutlu-mezitli-ogretmen-ve-beden-iscisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/mutlu-mezitli-tarim-1-mimar-alacak": {
       "attempted_at": 1796529337.838084,
@@ -10740,6 +11058,15 @@
       "status": "rejected",
       "title": "Nazbel A.Ş. 3 personel alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/nazbel-as-3-personel-alacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/nazimiye-sydv-3-temizlik-gorevlisi-alacak": {
+      "checked_at": 0,
+      "feed_body": "Vefa Projesi için geçici temizlik görevlisi alımında başvuru evrakı şahsen teslim edilecek. Eğitim şartında öncelikli gruplar ve bir istisna var. Son başvuru: 17 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "pending",
+      "title": "Nazımiye SYDV 3 temizlik görevlisi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/nazimiye-sydv-3-temizlik-gorevlisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/nazimiye-sydv-4-temizlik-gorevlisi-alacak": {
       "attempted_at": 1795638528.0724804,
@@ -11110,13 +11437,25 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/orman-genel-mudurlugu-76-guvenlik-gorevlisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/orman-genel-mudurlugu-76-guvenlik-gorevlisi-alacak-2": {
-      "checked_at": 0,
+      "attempted_at": 1797353175.059335,
+      "checked_at": 1797353175.059335,
       "feed_body": "Orman Genel Müdürlüğü, Ankara’da 70 erkek ve 6 kadın olmak üzere 76 sözleşmeli Koruma ve Güvenlik Görevlisi (Silahlı) alacak. Başvurular 28/12/2026 tarihinde saat 23.59'da sona erecek. Son başvuru: 28 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: Güvenlik ve Asker",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Orman Genel Müdürlüğü 76 güvenlik görevlisi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/orman-genel-mudurlugu-76-guvenlik-gorevlisi-alacak-2"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/orta-dogu-teknik-universitesi-akademik-personel-alacak": {
+      "checked_at": 0,
+      "feed_body": "Orta Doğu Teknik Üniversitesi araştırma görevlisi, uygulamalı birim öğretim görevlisi, Profesör ve Doçent alacak. Son başvuru tarihi 29.12.2026; Profesör ve Doçent başvuruları saat 23:59’a kadar çevrim içi yapılabilecek. Son başvuru: 29 Aralık 2026.",
       "feed_pdf_urls": [],
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "pending",
-      "title": "Orman Genel Müdürlüğü 76 güvenlik görevlisi alacak",
-      "url": "https://devlet.tc/tr/kamu-ilanlari/orman-genel-mudurlugu-76-guvenlik-gorevlisi-alacak-2"
+      "title": "Orta Doğu Teknik Üniversitesi akademik personel alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/orta-dogu-teknik-universitesi-akademik-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/orta-edirne-kati-atik-yonetim-birligi-3-personel-alacak": {
       "attempted_at": 1797061304.0175633,
@@ -11191,11 +11530,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/oski-personel-as-9-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/osmangazi-syd-vakfi-1-temizlik-gorevlisi-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1797353176.8434722,
+      "checked_at": 1797353176.8434722,
       "feed_body": "Osmangazi Sosyal Yardımlaşma ve Dayanışma Vakfı, Aile Destek Merkezi için 1 geçici temizlik görevlisi alacak. Başvuru tarihi 14.12.2026, mülakat tarihi 15.12.2026. Son başvuru: 14 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Osmangazi SYD Vakfı 1 temizlik görevlisi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/osmangazi-syd-vakfi-1-temizlik-gorevlisi-alacak"
     },
@@ -12313,6 +12655,18 @@
       "title": "Sarbel Üretim ve Gıda Limited Şirketi 4 servis elemanı alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/sarbel-uretim-ve-gida-limited-sirketi-4-servis-elemani-alacak"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/saricakaya-sydv-2-gecici-isci-alacak": {
+      "attempted_at": 1797353201.277406,
+      "checked_at": 1797353201.277406,
+      "feed_body": "Sarıcakaya SYDV’nin geçici şoför ve temizlik görevlisi alımında başvurular şahsen yapılacak. Ehliyet şartı ve teslim edilecek belgeler kadroya göre değişiyor. Son başvuru: 22 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Sarıcakaya SYDV 2 geçici işçi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/saricakaya-sydv-2-gecici-isci-alacak"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/saricam-sosyal-yardimlasma-ve-dayanisma-vakfi-1-isci-alacak": {
       "attempted_at": 1795822000.5995786,
       "checked_at": 1795822000.5995786,
@@ -12794,11 +13148,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/sinkar-turizm-3-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/sinop-belediyesi-personel-ltd-sti-daimi-isci-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1797353178.4569483,
+      "checked_at": 1797353178.4569483,
       "feed_body": "Sinop Belediyesi Personel Ltd. Şti., 2 Ağır Vasıta Şoförü, 1 Ziraat Mühendisi, 3 Biyosidal Ürün Uygulayıcı, 1 Avukat ve 13 Destek Personeli alacak. Elden başvurular 17.12.2026 saat 17.00’de sona erecek. Son başvuru: 17 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Sinop Belediyesi Personel Ltd. Şti. daimi işçi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/sinop-belediyesi-personel-ltd-sti-daimi-isci-alacak"
     },
@@ -13330,6 +13687,15 @@
       "title": "Tasarruf Mevduatı Sigorta Fonu 75 personel alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/tasarruf-mevduati-sigorta-fonu-75-personel-alacak"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/taskopru-belediyesi-3-temizlik-iscisi-alacak": {
+      "checked_at": 0,
+      "feed_body": "Kastamonu'nun Taşköprü ilçesindeki daimi Temizlik İşçisi alımında ikamet ve mezuniyet şartları aranıyor. Başvuru ve mülakat farklı günlerde yapılacak. Son başvuru: 15 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "pending",
+      "title": "Taşköprü Belediyesi 3 temizlik işçisi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/taskopru-belediyesi-3-temizlik-iscisi-alacak"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/tasoluk-taspet-ltd-sti-2-daimi-isci-alacak": {
       "attempted_at": 1795663999.4270966,
       "checked_at": 1795663999.4270966,
@@ -13355,11 +13721,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/tatarli-tasimacilik-4-beden-iscisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/tatvan-belediyesi-personel-as-40-genel-isci-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1797353180.2638488,
+      "checked_at": 1797353180.2638488,
       "feed_body": "Tatvan Belediyesi Personel A.Ş., Geçici (5ay 29gün) statüsünde 40 Genel İşçi alacak. Başvurular 14.12.2026 tarihinde Tatvan Belediyesine yapılacak. Son başvuru: 14 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Tatvan Belediyesi Personel A.Ş. 40 Genel İşçi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/tatvan-belediyesi-personel-as-40-genel-isci-alacak"
     },
@@ -13747,6 +14116,15 @@
       "title": "Türkeli Belediyesi 3 temizlik işçisi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/turkeli-belediyesi-3-temizlik-iscisi-alacak"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/turkiye-belediyeler-birligi-1-proje-finans-uzmani-alacak": {
+      "checked_at": 0,
+      "feed_body": "Türkiye Belediyeler Birliği, RE-SEED hibe programının mali süreçleri için işçi alımına çıktı. İlanda mesleki deneyim ve İngilizce koşulları yer alıyor. Son başvuru: 20 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "pending",
+      "title": "Türkiye Belediyeler Birliği 1 proje finans uzmanı alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/turkiye-belediyeler-birligi-1-proje-finans-uzmani-alacak"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/turkiye-belediyeler-birligi-1-proje-yoneticisi-alacak": {
       "attempted_at": 1796185522.8711622,
       "checked_at": 1796185522.8711622,
@@ -13782,6 +14160,15 @@
       "status": "rejected",
       "title": "türkiye kalkınma ve yatırım bankası a.ş. 1 daimi işçi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/turkiye-kalkinma-ve-yatirim-bankasi-as-1-daimi-isci-alacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/turkiye-petrolleri-172-personel-alacak": {
+      "checked_at": 0,
+      "feed_body": "Türkiye Petrolleri, mühendis, uzman yardımcısı ve avukat kadrolarının yanı sıra ön lisans mezunları için de başvuru alıyor. Adaylar yalnızca bir ilana başvurabilecek. Son başvuru: 21 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "pending",
+      "title": "Türkiye Petrolleri 172 personel alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/turkiye-petrolleri-172-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/turkiye-seker-fabrikalari-as-42-sozlesmeli-muhendis-ve-tekniker-alacak": {
       "attempted_at": 1793855061.9361646,
@@ -13973,6 +14360,15 @@
       "title": "Ulusal Staj Programı 2027 başvuruları başladı",
       "url": "https://devlet.tc/tr/kamu-ilanlari/ulusal-staj-programi-2027-basvurulari-basladi"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/ulusal-staj-programi-basvurulari-uzatildi": {
+      "checked_at": 0,
+      "feed_body": "Ulusal Staj Programı’na başvurmak isteyenler için süre uzatıldı. Duyuruda başvuruların hangi internet adresinden yapılacağı ve yeni son tarih yer alıyor. Son başvuru: 11 Ocak 2027.",
+      "feed_pdf_urls": [],
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "pending",
+      "title": "Ulusal Staj Programı başvuruları uzatıldı",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/ulusal-staj-programi-basvurulari-uzatildi"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/ulusal-staj-programina-basvuru-suresi-uzatildi": {
       "attempted_at": 1797224517.0774384,
       "checked_at": 1797224517.0774384,
@@ -14141,6 +14537,18 @@
       "title": "Üsküp Taşımacılık 4 mutfak görevlisi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/uskup-tasimacilik-4-mutfak-gorevlisi-alacak"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/uzundere-belediyesi-sirketi-1-berber-alacak": {
+      "attempted_at": 1797353199.6867986,
+      "checked_at": 1797353199.6867986,
+      "feed_body": "Uzundere’de YADES projesi için açılan geçici berber kadrosuna başvuracakların ilçede ikamet etmesi gerekiyor. İlan, sözlü mülakatın yerini ve saatini de belirtiyor. Son başvuru: 22 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Uzundere Belediyesi şirketi 1 berber alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/uzundere-belediyesi-sirketi-1-berber-alacak"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/van-tusba-kent-hizmetleri-anonim-sirketi-40-personel-alacak": {
       "attempted_at": 1796703717.235969,
       "checked_at": 1796703717.235969,
@@ -14297,6 +14705,15 @@
       "title": "Yeditepe Yapı 3 daimi işçi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/yeditepe-yapi-3-daimi-isci-alacak"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/yeditepe-yapi-3-daimi-isci-alacak-2": {
+      "checked_at": 0,
+      "feed_body": "Çekmeköy’de tam zamanlı çalışacak büro personeli ve şoförler için başvurular yalnızca e-postayla yapılacak. İki pozisyonun alt yaş şartı farklı. Son başvuru: 18 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "pending",
+      "title": "Yeditepe Yapı 3 daimi işçi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/yeditepe-yapi-3-daimi-isci-alacak-2"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/yeditepe-yapi-as-1-bakim-ve-onarim-personeli-alacak": {
       "attempted_at": 1797287377.7997248,
       "checked_at": 1797287377.7997248,
@@ -14308,6 +14725,15 @@
       "status": "rejected",
       "title": "Yeditepe Yapı A.Ş. 1 bakım ve onarım personeli alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/yeditepe-yapi-as-1-bakim-ve-onarim-personeli-alacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/yeni-adana-imar-3-parkomat-gorevlisi-alacak": {
+      "checked_at": 0,
+      "feed_body": "Yeni Adana İmar İnşaat Ticaret A.Ş., Adana’da parkomat görevlisi alımı için e-posta yoluyla başvuru kabul ediyor. İlanda yaş, eğitim ve belge şartları yer alıyor. Son başvuru: 17 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "pending",
+      "title": "Yeni Adana İmar 3 parkomat görevlisi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/yeni-adana-imar-3-parkomat-gorevlisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/yeni-adana-imar-insaat-1-parkomat-gorevlisi-alacak": {
       "attempted_at": 1795663997.416002,
@@ -14358,11 +14784,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/yenicaga-belediyesi-personel-ltd-sti-1-beden-iscisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/yenimahalle-sydv-11-gecici-temizlik-gorevlisi-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1797353181.8973513,
+      "checked_at": 1797353181.8973513,
       "feed_body": "Yenimahalle Sosyal Yardımlaşma ve Dayanışma Vakfı, VEFA Programı kapsamında 11 geçici Temizlik Görevlisi alacak. Başvurular 25/12/2026 günü saat 17.00’ye kadar şahsen yapılacak. Son başvuru: 25 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Yenimahalle SYDV 11 geçici temizlik görevlisi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/yenimahalle-sydv-11-gecici-temizlik-gorevlisi-alacak"
     },
@@ -14546,6 +14975,15 @@
       "title": "Yüksek İhtisas Üniversitesi 15 akademik personel alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/yuksek-ihtisas-universitesi-15-akademik-personel-alacak"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/yuksek-ihtisas-universitesi-6-akademik-personel-alacak": {
+      "checked_at": 0,
+      "feed_body": "Yüksek İhtisas Üniversitesi, Tıp Fakültesi ve Sağlık Bilimleri Fakültesi için 6 akademik personel alacak. Başvurular 15.12.2026 tarihinde başlayacak ve 30.12.2026 tarihinde sona erecek. Son başvuru: 30 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "pending",
+      "title": "Yüksek İhtisas Üniversitesi 6 akademik personel alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/yuksek-ihtisas-universitesi-6-akademik-personel-alacak"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/yuksekogretim-kalite-kurulu-5-uzman-yardimcisi-alacak": {
       "attempted_at": 1796009138.515219,
       "checked_at": 1796009138.515219,
@@ -14699,6 +15137,15 @@
       "status": "rejected",
       "title": "Zirvekent Turizm İnşaat 4 personel alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/zirvekent-turizm-insaat-4-personel-alacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/zirvekent-turizm-insaat-as-daimi-isci-alacak": {
+      "checked_at": 0,
+      "feed_body": "Zirvekent Turizm İnşaat A.Ş., Çiftlikköy Belediyesi için daimi işçi alacak. Başvurular şahsen alınacak; şoför kadrolarında ehliyet şartı unvana göre değişiyor. Son başvuru: 16 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "pending",
+      "title": "Zirvekent Turizm İnşaat A.Ş. daimi işçi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/zirvekent-turizm-insaat-as-daimi-isci-alacak"
     },
     "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2B3qln0xeq6rciWdr%2Bp1dhGsSvqkWaAdQjH68CfNqvAtb9xKi1KrPQrmQzb07XyNz2s92CS%2FAg5z9OQx%2F04%2B%2BvRzqLNzjB5cFcxOZiqPN8KC956FczAkxuH4XTLDrJIWr": {
       "attempted_at": 1796509080.0052278,
@@ -16060,6 +16507,17 @@
       "title": "DEÜ 68 Hemşire Alımı Sürüyor! KPSS Taban Puanı Kaç Olur?",
       "url": "https://www.isinolsa.com/deu-68-hemsire-alimi-suruyor-kpss-taban-puani-kac-olur/"
     },
+    "https://www.isinolsa.com/devlet-universitesi-kpss-sartsiz-ve-60-kpss-ile-sozlesmeli-personel-alacak/": {
+      "checked_at": 0,
+      "feed_body": "Mardin Artuklu Üniversitesi KPSS şartsız ve 60 KPSS ile 2 sözleşmeli personel alacak. Başvuru şartları ve 15-29 Aralık 2026 başvuru takvimi.\nMardin Artuklu Üniversitesi Rektörlüğü sözleşmeli personel alımı ilanı yayımladı. KPSS şartı aranmayan ve lise mezunlarının 60 KPSS puanıyla başvurabileceği iki farklı pozisyon için başvurular 15 Aralık 2026 tarihinde başlıyor.\nÜniversite bünyesindeki personel ihtiyacının karşılanması amacıyla 657 sayılı Devlet Memurları Kanunu’nun 4/B maddesi kapsamında toplam 2 sözleşmeli personel istihdam edilecek. Alımlardan biri KPSS puanı sıralamasıyla, diğeri ise mesleki uygulama sınavıyla gerçekleştirilecek.\nPersonel Alımı Kontenjanları\nPozisyon\nKontenjan\nKPSS Şartı\nAlım Yöntemi\nTelkari Ustası\n1\nKPSS şartı yok\nUygulama sınavı\nDestek Personeli (Tespihçi)\n1\n60 KPSS P94\nSınavsız\nToplam\n2\nBaşvuru İçin Adaylardan Aranan Genel Şartlar\nTürkiye Cumhuriyeti vatandaşı olmak,\nKamu haklarından mahrum bulunmamak,\n657 sayılı Devlet Memurları Kanunu’nun 48. maddesindeki şartları taşımak,\nGörevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak,\nErkek adaylar için askerlikle ilişiği bulunmamak,\nKHK ile kamu görevinden çıkarılmamış olmak,\nHerhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almıyor olmak,\nİlgili pozisyon için belirlenen mesleki nitelikleri taşımak.\nSözleşme yapmaya hak kazanan adaylar hakkında güvenlik soruşturması ve arşiv araştırmasına ilişkin işlemler yürütülecek.\nPozisyonlara Göre Özel Başvuru Şartları\nTelkari Ustası Alımı Şartları (TU)\nAltın ve gümüş işlemeciliği konusunda en az 5 yıl mesleki tecrübeye sahip olmak,\nMesleki tecrübeyi barkodlu SGK hizmet dökümü veya çalışma belgesiyle belgelemek,\nİlgili alanda yükseköğretim kurumlarında eğitmenlik yaptığını belgelemek.\nBu pozisyon için KPSS puanı şartı aranmayacak. Adayların değerlendirilmesi mesleki uygulama sınavı sonucuna göre yapılacak.\nDestek Personeli Tespihçi Alımı Şartları (DP-T)\nHerhangi bir lise veya dengi okuldan mezun olmak,\n2026 yılı KPSS P94 puan türünden en az 60 puan almış olmak,\nTespihçilik Ustalık Yeterlilik Belgesine sahip olmak,\nİlgili alanda yükseköğretim kurumlarında eğitmenlik yaptığını belgelemek,\nTespih imalatı ve işlenmesi alanında en az 3 yıl mesleki tecrübeye sahip olmak,\nMesleki tecrübeyi barkodlu SGK hizmet dökümü veya çalışma belgesiyle belgelemek.\nİstihdam edilecek destek personeli; tespih üretimi, tasarımı, tamiri, bakımı, restorasyonu ve kalite kontrolü gibi görevleri yerine getirecek.\n60 KPSS ile Mülakatsız Personel Alınacak\nDestek personeli pozisyonuna başvuran adaylar herhangi bir yazılı veya sözlü sınava tabi tutulmayacak.\nBaşvuru şartlarını sağlayan adaylar arasında KPSS puanı en yüksek olan adaydan başlanarak 1 asıl ve 3 yedek aday belirlenecek.\nKPSS puanlarının eşit olması durumunda mezuniyet tarihi daha önce olan adaya, eşitliğin devam etmesi halinde yaşı büyük olan adaya öncelik verilecek. Eşitliğin yine bozulmaması durumunda kura çekilecek.\nBaşvurular Ne Zaman Yapılacak?\nMardin Artuklu Üniversitesi personel alımı başvuruları 15-29 Aralık 2026 tarihleri arasında gerçekleştirilecek.\nBaşvuru Takvimi\nTarih ve Saat\nBaşlangıç tarihi\n15 Aralık 2026 – 09.00\nSon başvuru tarihi\n29 Aralık 2026 – 13.00\nŞahsen belge teslimi son günü\n5 Ocak 2027 – 17.00\nAdaylar başvurularını e-Devlet üzerinden Mardin Artuklu Üniversitesi Kariyer Kapısı Kamu İşe Alım hizmeti aracılığıyla gerçekleştirebilecek.\nBaşvuru adresi:\nhttps://kariyerkapisi.gov.tr/isealim\nİnternet Üzerinden Başvuru Yapmak Yeterli Olmayacak\nÜniversitenin yayımladığı ilanda diğer birçok kamu personeli alımından farklı olarak şahsen belge teslimi şartı bulunuyor.\nAdayların Kariyer Kapısı üzerinden başvurularını tamamladıktan sonra Başvurularım bölümündeki Bilgiler butonundan Aday Başvuru Bilgileri dokümanını indirmeleri gerekiyor.\nSöz konusu belge, en geç 5 Ocak 2027 tarihinde saat 17.00’ye kadar Mardin Artuklu Üniversitesi Rektörlüğü Genel Evrak Birimine şahsen teslim edilecek.\nBelgeyi şahsen teslim etmeyen adayların başvuruları geçersiz sayılacak. Posta yoluyla yapılan müracaatlar kabul edilmeyecek.\nBaşvuru İçin Gerekli Belgeler\nMezuniyet, kimlik, KPSS, askerlik, adli sicil ve ikametgah bilgileri sistem üzerinden otomatik olarak temin edilecek.\nAdayların pozisyonlara göre talep edilen mesleki yeterlilik, eğitmenlik ve tecrübe belgelerini ilan hükümlerine uygun olarak sunmaları gerekiyor. Tecrübeyi gösteren barkodlu SGK hizmet dökümü veya işveren tarafından düzenlenmiş ıslak imzalı çalışma belgesi sisteme yüklenecek.\nBaşvuru şartlarında belirtilen belge ve sertifikaların ilanın Resmi Gazete’de yayımlandığı tarihten önce alınmış olması gerekiyor.\nAdayların Dikkat Etmesi Gereken Diğer Hususlar\nAdaylar yalnızca bir pozisyona başvuru yapabilecek.\nBirden fazla pozisyona başvuranların bütün başvuruları geçersiz sayılacak.\nAtanan personelin görev yerinde ikamet etmesi gerekecek.\nAtanan personel dört yıl süreyle kurumlar arası naklen geçiş yapamayacak.\nSözleşmesini mevzuatta belirtilen istisnalar dışında tek taraflı feshedenler için bir yıllık yeniden istihdam kısıtlaması uygulanacak.\nBaşvuru Sonuçları Nereden Açıklanacak?\nPersonel alımı sonuçları Mardin Artuklu Üniversitesinin www.artuklu.edu.tr adresinden ilan edilecek. Adaylar ayrıca Kariyer Kapısı üzerinden sonuçlarını görüntüleyebilecek.\nÜniversite tarafından adaylara ayrıca yazılı tebligat yapılmayacak.\nBaşvurular hakkında bilgi almak isteyen adaylar 0482 213 40 07 numaralı telefondan üniversitenin Personel Daire Başkanlığına ulaşabilecek.\nGüncel kamu personeli alımlarından, KPSS şartsız ilanlardan ve mülakatsız memur alımlarından anında haberdar olmak için İşin Olsa’yı takip edebilir, mobil uygulamamızı indirebilirsiniz.\nİLANIN TAM METNİ BURADA",
+      "feed_pdf_urls": [
+        "https://www.isinolsa.com/wp-content/uploads/2026/12/Mardin-Artuklu-Universitesi-Rektorlugu-2-sozlesmeli-personel-alimi.pdf"
+      ],
+      "source": "https://www.isinolsa.com/sozlesmeli-personel-alimi/feed/",
+      "status": "pending",
+      "title": "Devlet Üniversitesi KPSS Şartsız ve 60 KPSS ile Sözleşmeli Personel Alacak",
+      "url": "https://www.isinolsa.com/devlet-universitesi-kpss-sartsiz-ve-60-kpss-ile-sozlesmeli-personel-alacak/"
+    },
     "https://www.isinolsa.com/dkmp-96-sofor-alimi-sartlar-ve-taban-kpss/": {
       "attempted_at": 1796395558.5381887,
       "checked_at": 1796395558.5381887,
@@ -16245,6 +16703,15 @@
       "status": "rejected",
       "title": "Gelir İdaresi 45 Hizmetli Alacak: Lise Mezunlarına KPSS P94 Puan Şartı",
       "url": "https://www.isinolsa.com/gelir-idaresi-45-hizmetli-alacak-lise-mezunlarina-kpss-p94-puan-sarti/"
+    },
+    "https://www.isinolsa.com/hacettepe-universitesi-kpss-ve-yds-sartsiz-3-sozlesmeli-personel-alacak/": {
+      "checked_at": 0,
+      "feed_body": "Hacettepe Üniversitesi KPSS ve YDS şartsız 3 sözleşmeli bilişim personeli alacak. Kadrolar, başvuru şartları ve 15-30 Aralık 2026 başvuru tarihleri.\nHacettepe Üniversitesi Rektörlüğü yeni personel alımı ilanı yayımladı. Üniversite bünyesindeki bilişim personeli ihtiyacının karşılanması amacıyla üç farklı pozisyonda sözleşmeli personel istihdam edilecek. Başvurularda KPSS ve yabancı dil puanı bulunmayan adaylara da başvuru hakkı tanınacak.\n15 Aralık 2026 tarihinde başlayacak başvurular kapsamında adaylara aylık brüt sözleşme ücret tavanının üç katına kadar ödeme yapılabilecek.\nPersonel Alımı Yapılacak Kadrolar ve Ücretler\nHacettepe Üniversitesi Bilgi İşlem Daire Başkanlığı bünyesinde tam zamanlı olarak görevlendirilmek üzere toplam 3 sözleşmeli bilişim personeli alınacak.\nAlım Yapılacak Pozisyon\nKontenjan\nBrüt Ücret Tavanı\nKıdemli Yazılım Geliştirme Uzmanı (Java)\n1\n3 katına kadar\nFrontend Yazılım Geliştirme Uzmanı\n1\n2 katına kadar\nSistem Uzmanı\n1\n2 katına kadar\nToplam\n3\nPersonelin aylık brüt sözleşme ücreti, 657 sayılı Devlet Memurları Kanunu’nun 4/B maddesi kapsamında uygulanan sözleşme ücret tavanı üzerinden hesaplanacak. Üniversite, belirlenen tavan ücretin altında ödeme yapma yetkisine de sahip olacak.\nKPSS ve YDS Puanı Olmayanlar da Başvurabilecek\nÜniversitenin yayımladığı ilanda KPSS ve yabancı dil puanı bulunmayan adayların da başvurabileceği belirtildi.\nKPSS P3 puanı bulunmayan veya sınav sonuç belgesini ibraz etmeyen adayların KPSS puanı 70 kabul edilecek.\nYabancı dil sınav sonuç belgesi bulunmayan adayların yabancı dil puanı sıfır olarak değerlendirilecek.\nSınava çağrılacak adayların belirlenmesinde KPSS puanının yüzde 70’i ile yabancı dil puanının yüzde 30’u esas alınacak.\nDolayısıyla KPSS ve YDS puanı bulunmayan adaylar da diğer başvuru şartlarını taşımaları halinde personel alımına başvurabilecek.\nBaşvuru İçin Aranan Genel Şartlar Nelerdir?\nAdayların öncelikle 657 sayılı Devlet Memurları Kanunu’nun 48. maddesinde belirtilen genel şartları taşımaları gerekiyor.\nBunun yanı sıra adaylardan şu nitelikler aranacak:\nİlgili lisans programlarından mezun olmak,\nBaşvurulan pozisyona göre en az 3 veya 5 yıl mesleki tecrübeye sahip olmak,\nMesleki deneyimini ilgili belgelerle kanıtlamak,\nErkek adaylar için askerlik görevini yapmış, erteletmiş veya askerlikten muaf olmak ya da askerlik çağına gelmemiş olmak,\nTakım çalışmasına yatkın olmak,\nAnalitik düşünme yeteneğine sahip olmak,\nYenilikçi yaklaşımlara ve öğrenmeye açık olmak,\nSözleşmeli bilişim personeli istihdamına ilişkin yönetmelikte belirtilen özlük haklarını ve çalışma koşullarını kabul etmek.\nHangi Bölüm Mezunları Başvuru Yapabilecek?\nPersonel alımına aşağıdaki dört yıllık lisans bölümlerinden mezun olan adaylar başvurabilecek:\nBilgisayar Mühendisliği,\nYazılım Mühendisliği,\nElektrik Mühendisliği,\nElektronik Mühendisliği,\nElektrik ve Elektronik Mühendisliği,\nEndüstri Mühendisliği.\nAyrıca sözleşme ücret tavanının iki katına kadar ödeme yapılacak pozisyonlar için diğer mühendislik bölümleri ile fen-edebiyat, eğitim ve eğitim bilimleri fakültelerinin bilgisayar ve teknoloji üzerine eğitim veren bölümlerinden mezun olanlar da başvuru yapabilecek.\nMatematik, fizik ve istatistik bölümlerinden mezun olan adaylar da iki kat ücret tavanı uygulanan pozisyonlara başvurabilecek.\nYurt dışındaki üniversitelerden mezun olan adayların diplomalarının Yükseköğretim Kurulu tarafından denkliğinin kabul edilmiş olması gerekecek.\nPozisyonlara Göre Özel Başvuru Şartları\nKıdemli Yazılım Geliştirme Uzmanı (Java) Alımı\nBir kişinin istihdam edileceği pozisyon için adayların ilgili mühendislik bölümlerinden mezun olmaları ve en az 5 yıllık mesleki deneyime sahip olmaları gerekiyor.\nAdaylardan ayrıca şu teknik nitelikler aranacak:\nSpring Framework ve Spring Boot mimarileriyle en az 5 yıl kurumsal yazılım geliştirme deneyimi,\nSpring Core, Spring Data, Spring Security, ORM, JPA, Hibernate, Maven, Apache Tomcat, JSF ve JSP deneyimi,\nKurumsal web uygulamaları geliştirme tecrübesi,\nSOAP ve REST web servisleri konusunda deneyim,\nHTML, CSS, JavaScript ve Angular bilgisi ve deneyimi,\nGit, TFS veya SVN gibi versiyon kontrol sistemlerinden en az birini kullanmış olmak,\nMySQL, PostgreSQL veya Oracle veri tabanlarından en az biriyle uygulama geliştirmiş olmak,\nVeri tabanı tasarımı, optimizasyonu ve performans artırımı konusunda deneyimli olmak,\nMikroservis mimarileri ve SOLID prensipleri hakkında bilgi sahibi olmak,\nDocker, Kubernetes ve OpenShift gibi konteyner teknolojileri hakkında bilgi sahibi olmak,\nRabbitMQ ve Redis teknolojilerini kullanmış veya bu teknolojiler hakkında bilgi sahibi olmak,\nEn az 50 bin kullanıcılı büyük sistemlerde WebLogic, Apache veya IIS gibi ortamların kurulumu ve yönetimine hakim olmak,\nAnalitik düşünme, problem çözme ve iletişim becerilerine sahip olmak.\nDevOps, CI/CD ve ISO 27001 süreçlerinde deneyimli olmak veya en az 50 bin kullanıcılı bir sistemin yazılım geliştirme aşamalarında görev almak tercih sebebi olacak.\nFrontend Yazılım Geliştirme Uzmanı Alımı\nBu pozisyon için adayların genel mezuniyet şartlarını karşılamaları ve en az 3 yıllık mesleki deneyime sahip olmaları gerekecek.\nAdaylardan aranan teknik nitelikler şöyle:\nUI/UX tasarımı hakkında bilgi sahibi olmak,\nHTML, CSS ve JavaScript teknolojilerinde deneyimli olmak,\nTypeScript ve DOM konusunda bilgi sahibi olmak,\nAngular, React veya Vue.js teknolojilerinden en az birinde deneyimli olmak,\nGit ve SVN gibi versiyon kontrol sistemlerini kullanabilmek,\nSASS ve LESS gibi CSS ön işlemcileri hakkında bilgi sahibi olmak,\nMobil uyumlu tasarımlar geliştirebilmek,\nBootstrap ve Material gibi ön uç geliştirme araçlarında deneyimli olmak,\nFarklı internet tarayıcılarıyla uyumlu arayüz geliştirme bilgisine sahip olmak,\nYazılım tasarım şablonları ve SOLID prensiplerini bilmek,\nJIRA, Redmine veya TFS gibi proje yönetim araçlarından en az birini kullanmış olmak,\nKullanıcı gereksinimlerini analiz edebilmek, iş süreçlerini modelleyebilmek ve teknik dokümantasyon hazırlayabilmek,\nYazılım ekipleriyle koordineli çalışabilmek,\nProje, değişiklik, test ve risk yönetimi süreçlerine destek verebilmek,\nUygulamalardaki olay ve problem kayıtlarının giderilmesine katkı sağlayabilmek.\nAngular deneyimi, ISO 27001 bilgisi, en az 10 bin kullanıcılı bir sistemde yazılım geliştirme tecrübesi ve proje yönetimi alanında belge sahibi olmak tercih sebebi olacak.\nSistem Uzmanı Alımı\nSistem uzmanı pozisyonuna başvuracak adayların ağ ve sistem projelerinin tasarımından devreye alınmasına kadar geçen süreçlerde en az 3 yıl görev yapmış olmaları gerekiyor.\nAdaylardan ayrıca aşağıdaki nitelikler aranacak:\nWindows Server 2016, 2019, 2022 ve 2025 işletim sistemlerinin bakım, izleme ve yapılandırılması hakkında bilgi sahibi olmak,\nFiziksel sunucu donanımları, kurulum ve bakım işlemlerinde deneyimli olmak,\nSanallaştırma sistemleri hakkında bilgi sahibi olmak,\nİş sürekliliği ve felaket kurtarma sistemlerini bilmek,\nVeri merkezi elektrik altyapısı, UPS, jeneratör, elektrik panoları ve enerji yönetimi konusunda bilgi sahibi olmak,\nVeri merkezi iklimlendirme ve yangın güvenliği sistemleri hakkında bilgi sahibi olmak,\nYapısal kablolama, kabinet düzeni ve çevresel izleme sistemlerinde deneyimli olmak,\nVeri merkezi bakım, kontrol, muayene ve kapasite planlaması süreçlerini bilmek,\nFiber ve bakır kablo sonlandırma işlemleri ile kamera altyapısı kurulumlarında tecrübeli olmak,\nKablosuz erişim noktası kurulum projelerinde görev almış olmak,\nVeri merkezi elektrik altyapısının periyodik kontrol ve muayenesi konusunda eğitim sertifikasına sahip olmak.\nBaşvurular 15 Aralık’ta Başlıyor\nHacettepe Üniversitesi sözleşmeli bilişim personeli alımı için adaylara 15-30 Aralık 2026 tarihleri arasında başvuru imkanı sunulacak.\nBaşvuru ve Sınav Takvimi\nTarih\nBaşvuru başlangıcı\n15 Aralık 2026\nSon başvuru tarihi\n30 Aralık 2026\nSınava katılacak adayların açıklanması\nEn geç 6 Ocak 2027\nYazılı sınav\n14 Ocak 2027\nSözlü sınav\n29 Ocak 2027\nBaşvurular yalnızca e-Devlet üzerinden Kariyer Kapısı Kamu İşe Alım Platformu aracılığıyla gerçekleştirilecek. Şahsen veya posta yoluyla yapılan başvurular kabul edilmeyecek.\nBaşvuru adresi:\nhttps://kariyerkapisi.gov.tr/isealim\nBaşvuru İçin İstenen Belgeler\nTürkçe hazırlanmış güncel ve fotoğraflı özgeçmiş,\nBarkodlu yükseköğrenim mezuniyet belgesi,\nBarkodlu transkript belgesi,\nBarkodlu SGK tescil ve hizmet dökümü,\nMesleki tecrübeyi gösteren belgeler,\nPozisyona ilişkin sertifika ve deneyim belgeleri,\nVarsa KPSS P3 sınav sonuç belgesi,\nVarsa İngilizce YDS veya YDS’ye denk kabul edilen yabancı dil sınav sonuç belgesi.\nMesleki deneyim sürelerinin hesaplanmasında lisans mezuniyeti sonrasında gerçekleştirilen çalışmalar dikkate alınacak.\nYabancı dil sınav sonuç belgelerinin üzerinde farklı bir geçerlilik süresi belirtilmemişse belgeler 5 yıl süreyle geçerli kabul edilecek.\nHer Pozisyon İçin 10 Aday Sınava Çağrılacak\nBaşvuru şartlarını sağlayan adayların KPSS ve yabancı dil puanları üzerinden yapılacak sıralama sonucunda her pozisyon için en fazla 10 aday yazılı sınava çağrılacak.\nToplamda 30 adayın sınava davet edilmesi planlanıyor. Ancak son sıradaki adayla aynı puana sahip başka adayların bulunması halinde bu adaylar da sınava katılabilecek.\nYazılı ve sözlü sınavlar Hacettepe Üniversitesi Beytepe Kampüsü’nde, Çankaya/Ankara adresinde gerçekleştirilecek.\nYazılı ve Sözlü Sınavda En Az 70 Puan Şartı\nYazılı sınavdan 100 üzerinden en az 70 puan alan adaylar sözlü sınava katılabilecek.\nHer iki sınavdan da ayrı ayrı en az 70 puan alınması gerekecek. Nihai başarı puanı, yazılı ve sözlü sınav puanlarının aritmetik ortalaması üzerinden hesaplanacak.\nBaşarı sıralamasına göre toplam 3 asıl ve 3 yedek aday belirlenecek.\nSınavı kazanan adaylar hakkında güvenlik soruşturması yapılacak. Güvenlik soruşturması uygun sonuçlanmayan adaylarla sözleşme imzalanmayacak.\nPersonel Alımı Sonuçları Nereden Açıklanacak?\nSınava katılmaya hak kazanan adaylar ile yazılı ve sözlü sınav sonuçları üniversitenin resmi internet adreslerinden duyurulacak.\nDuyuru adresleri:\nhttps://bidb.hacettepe.edu.tr\nhttps://hacettepe.edu.tr\nAdaylara ayrıca yazılı bildirim veya tebligat yapılmayacak.\nBaşvuru hakkında bilgi almak isteyen adaylar 0312 297 62 00 numaralı telefondan veya\nbidb@hacettepe.edu.tr\ne-posta adresinden Bilgi İşlem Daire Başkanlığına ulaşabilecek.\nTürkiye genelinde yayımlanan güncel üniversite personel alımları, KPSS şartsız kamu ilanları ve sözleşmeli personel alımlarından anında haberdar olmak için İşin Olsa’yı takip edebilir, mobil uygulamamızı ücretsiz indirebilirsiniz.",
+      "feed_pdf_urls": [],
+      "source": "https://www.isinolsa.com/sozlesmeli-personel-alimi/feed/",
+      "status": "pending",
+      "title": "Hacettepe Üniversitesi KPSS ve YDS Şartsız 3 Sözleşmeli Personel Alacak",
+      "url": "https://www.isinolsa.com/hacettepe-universitesi-kpss-ve-yds-sartsiz-3-sozlesmeli-personel-alacak/"
     },
     "https://www.isinolsa.com/icisleri-bakanligi-1-170-sozlesmeli-personel-alacak-kontenjanlar-aciklandi/": {
       "attempted_at": 1795391398.1868358,
