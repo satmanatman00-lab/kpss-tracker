@@ -1401,12 +1401,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/balikesir-toplu-tasima-as-daimi-isci-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/balikesir-universitesi-34-personel-alacak": {
-      "attempted_at": 1795638546.6483717,
-      "checked_at": 1795638546.6483717,
+      "attempted_at": 1797468932.2967155,
+      "checked_at": 1797468932.2967155,
       "feed_body": "Son başvuru: 4 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: Akademik Personel",
+      "rejection_reason": "Hedef dışı ilan türü: Akademik Personel; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Balıkesir Üniversitesi 34 personel alacak",
@@ -1473,12 +1473,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/bandirma-universitesi-7-sozlesmeli-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/bartin-universitesi-25-personel-alacak": {
-      "attempted_at": 1795638544.5368805,
-      "checked_at": 1795638544.5368805,
+      "attempted_at": 1797468931.3870416,
+      "checked_at": 1797468931.3870416,
       "feed_body": "Son başvuru: 5 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Teknisyen + alan/eğitim pozitif eşleşmesi bulunamadı",
+      "rejection_reason": "Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Bartın Üniversitesi 25 personel alacak",
@@ -1509,8 +1509,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/basak-kentsel-donusum-projeleri-gelistirme-as-2-insaat-muhendisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/basiskele-kentsel-donusum-1-is-makinasi-operatoru-alacak": {
-      "attempted_at": 1795663962.8876953,
-      "checked_at": 1795663962.8876953,
+      "attempted_at": 1797468977.4968235,
+      "checked_at": 1797468977.4968235,
       "feed_body": "Başiskele Kentsel Dönüşüm İnş. San. Tic. A.Ş., daimi statüde çalışacak 1 iş makinası operatörü alımı yapacağını duyurdu. Başvurular 6-10 Kasım 2026 tarihleri arasında e-posta yoluyla kabul edilecektir. Son başvuru: 10 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -1521,8 +1521,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/basiskele-kentsel-donusum-1-is-makinasi-operatoru-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/basiskele-kentsel-donusum-1-isci-alacak": {
-      "attempted_at": 1795663969.608534,
-      "checked_at": 1795663969.608534,
+      "attempted_at": 1797468985.3918998,
+      "checked_at": 1797468985.3918998,
       "feed_body": "Başiskele Kentsel Dönüşüm İnş. San. Tic. A.Ş., 1 adet H.P toplayıcı pozisyonu için daimi statüde personel alımı yapacaktır. Başvurular 9-11 Kasım 2026 tarihleri arasında e-posta yoluyla kabul edilecektir. Son başvuru: 12 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -1737,8 +1737,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/bayramoren-belediyesi-2-temizlik-personeli-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/bekas-bilisim-15-agir-vasita-soforu-alacak": {
-      "attempted_at": 1795638571.2665884,
-      "checked_at": 1795638571.2665884,
+      "attempted_at": 1797468959.0221772,
+      "checked_at": 1797468959.0221772,
       "feed_body": "Bekaş Bilişim, İzmit ilçesinde görevlendirilmek üzere 15 daimi ağır vasıta şoförü alımı yapacaktır. Başvurular 10-15 Kasım 2026 tarihleri arasında kariyer.izmit.bel.tr adresi üzerinden online olarak gerçekleştirilecektir. Son başvuru: 16 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -2107,8 +2107,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/besot-manisa-2-beden-iscisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/besot-manisa-2-personel-alacak": {
-      "attempted_at": 1795663971.378537,
-      "checked_at": 1795663971.378537,
+      "attempted_at": 1797468987.8288555,
+      "checked_at": 1797468987.8288555,
       "feed_body": "BESOT Manisa, Kula ve Soma ilçelerinde görevlendirilmek üzere 1 Biyoloji Öğretmeni ve 1 Rehber Öğretmeni olmak üzere toplam 2 daimi işçi alımı yapacaktır. Başvurular 09.11.2026-11.11.2026 tarihleri arasında CV Bankası üzerinden gerçekleştirilecektir. Son başvuru: 11 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -2887,8 +2887,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/burdur-akaryakit-hizmetleri-2-isci-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/burdur-cavdir-temizlik-hizmetleri-7-personel-alacak": {
-      "attempted_at": 1795638576.842547,
-      "checked_at": 1795638576.842547,
+      "attempted_at": 1797468966.0236795,
+      "checked_at": 1797468966.0236795,
       "feed_body": "Burdur Çavdır Temizlik Hizmetleri İnş. San. ve Tic. Ltd. Şti., 6 ay süreyle çalıştırılmak üzere toplam 7 geçici işçi alımı yapacaktır. Başvurular 11 Kasım 2026 tarihine kadar şahsen dilekçe ile kuruma yapılacaktır. Son başvuru: 11 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -3115,8 +3115,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/bursa-yenisehir-belediyesi-personel-hizmetleri-ltd-sti-3-beden-iscisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/byndr-as-1-beden-iscisi-alacak": {
-      "attempted_at": 1795638569.5405924,
-      "checked_at": 1795638569.5405924,
+      "attempted_at": 1797468956.6348007,
+      "checked_at": 1797468956.6348007,
       "feed_body": "BYNDR Tur. Enerji Org. İns. Kaynk. Eğitim Gıda Tar. Temizlik Güv. Taş. İnş. Sanayii Ve Tic. A.Ş., Bayındır'da görevlendirilmek üzere 1 daimi beden işçisi alımı yapacaktır. Son başvuru: 12 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -3639,8 +3639,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/cepni-kasabasi-ltd-sti-1-buro-personeli-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/cepni-kasabasi-turizm-4-personel-alacak": {
-      "attempted_at": 1795638572.9972625,
-      "checked_at": 1795638572.9972625,
+      "attempted_at": 1797468961.375858,
+      "checked_at": 1797468961.375858,
       "feed_body": "Çepni Kasabası Turizm İthalat İhracat San ve Tic Ltd Şti., 1 beden işçisi, 2 aşçı yardımcısı ve 1 sekreter olmak üzere toplam 4 daimi işçi alımı yapacaktır. Başvurular 09.11.2026-13.11.2026 tarihleri arasında şahsen Çepni Belediyesi Hizmet Binası'na yapılacaktır. Son başvuru: 13 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -3651,8 +3651,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/cepni-kasabasi-turizm-4-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/cerikli-belediyesi-1-kepce-operatoru-alacak": {
-      "attempted_at": 1795663963.9731011,
-      "checked_at": 1795663963.9731011,
+      "attempted_at": 1797468978.8896646,
+      "checked_at": 1797468978.8896646,
       "feed_body": "Çerikli Belediyesi Personel Ltd. Şti., 1 kepçe operatörü alımı yapacaktır. Başvurular 05.11.2026 ile 08.11.2026 tarihleri arasında şahsen yapılacaktır. Son başvuru: 8 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -4767,8 +4767,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/emin-personel-hizmeti-as-1-marangoz-ustasi-alacak-2"
     },
     "https://devlet.tc/tr/kamu-ilanlari/enez-belediyesi-personel-ltd-sti-10-beden-iscisi-alacak": {
-      "attempted_at": 1795663982.19952,
-      "checked_at": 1795663982.19952,
+      "attempted_at": 1797469002.2383678,
+      "checked_at": 1797469002.2383678,
       "feed_body": "Enez Belediyesi Personel Ltd. Şti., daimi statüde 10 beden işçisi alımı yapacaktır. Başvurular 03.11.2026 ile 09.11.2026 tarihleri arasında şahsen yapılacaktır. Son başvuru: 9 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -5319,8 +5319,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/espark-eskisehir-1-ekonomist-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/espark-eskisehir-3-personel-alacak": {
-      "attempted_at": 1795638558.1180267,
-      "checked_at": 1795638558.1180267,
+      "attempted_at": 1797468944.00026,
+      "checked_at": 1797468944.00026,
       "feed_body": "ESPARK Eskişehir Park Bahçe Peyzaj Temizlik A.Ş., 2 halkla ilişkiler görevlisi ve 1 eğitmen olmak üzere toplam 3 daimi işçi alımı yapacaktır. Başvurular 10-12 Kasım 2026 tarihleri arasında e-posta yoluyla kabul edilecektir. Son başvuru: 13 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -5439,8 +5439,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/etimkent-as-3-daimi-isci-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/etimkent-as-4-personel-alacak": {
-      "attempted_at": 1795638574.7337332,
-      "checked_at": 1795638574.7337332,
+      "attempted_at": 1797468963.8104947,
+      "checked_at": 1797468963.8104947,
       "feed_body": "ETİMKENT YAPI MADEN SAN. VE TİC. A.Ş., daimi statüde 2 süpürgeci ve 2 avukat olmak üzere toplam 4 personel alımı yapacağını duyurdu. Başvurular 6-7 Kasım 2026 tarihleri arasında e-posta yoluyla kabul edilecektir. Son başvuru: 7 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -6567,8 +6567,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/hisarcik-hisarbel-1-asci-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/honaz-belediyesi-1-asci-alacak": {
-      "attempted_at": 1795638553.8197987,
-      "checked_at": 1795638553.8197987,
+      "attempted_at": 1797468939.7555285,
+      "checked_at": 1797468939.7555285,
       "feed_body": "T.C. Honaz Belediyesi İktisadi ve Sosyal Tesis İşletmesi, 1 aşçı alımı yapacaktır. Başvurular 10/11/2026 ile 16/11/2026 tarihleri arasında şahsen yapılacaktır. Son başvuru: 16 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -7129,8 +7129,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/isper-as-1-restoran-sorumlusu-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/isper-as-1-sayac-okuma-personeli-alacak": {
-      "attempted_at": 1795638565.778011,
-      "checked_at": 1795638565.778011,
+      "attempted_at": 1797468952.5144584,
+      "checked_at": 1797468952.5144584,
       "feed_body": "İSPER A.Ş., İstanbul'da görevlendirilmek üzere 1 daimi sayaç okuma personeli alımı yapacaktır. Başvurular 10-12 Kasım 2026 tarihleri arasında kariyer.ibb.istanbul adresi üzerinden gerçekleştirilecektir. Son başvuru: 12 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -7465,8 +7465,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/isper-istanbul-personel-yonetim-as-isperr"
     },
     "https://devlet.tc/tr/kamu-ilanlari/istac-2-personel-alacak": {
-      "attempted_at": 1795638578.5864296,
-      "checked_at": 1795638578.5864296,
+      "attempted_at": 1797468967.8007662,
+      "checked_at": 1797468967.8007662,
       "feed_body": "İSTAÇ İstanbul Çevre Yönetimi San. ve Tic. A.Ş., 1 Makine Bakım Ustası ve 1 Formen olmak üzere toplam 2 daimi işçi alımı yapacaktır. Başvurular 05.11.2026 ile 12.11.2026 tarihleri arasında kabul edilecektir. Son başvuru: 12 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -7957,12 +7957,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/istanbul-ulasim-as-2-otobus-soforu-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/istanbul-universitesi-cerrahpasa-17-personel-alacak": {
-      "attempted_at": 1795638548.173137,
-      "checked_at": 1795638548.173137,
+      "attempted_at": 1797468934.7250035,
+      "checked_at": 1797468934.7250035,
       "feed_body": "İstanbul Üniversitesi-Cerrahpaşa, çeşitli birimlerine 3 öğretim elemanı ve 14 öğretim üyesi olmak üzere toplam 17 akademik personel alımı yapacaktır. Son başvuru: 4 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: Akademik Personel",
+      "rejection_reason": "Hedef dışı ilan türü: Akademik Personel; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "İstanbul Üniversitesi-Cerrahpaşa 17 personel alacak",
@@ -8999,8 +8999,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/kay-tur-4-hamurkar-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/kayapinar-belediyesi-17-personel-alacak": {
-      "attempted_at": 1795638555.924042,
-      "checked_at": 1795638555.924042,
+      "attempted_at": 1797468941.5600512,
+      "checked_at": 1797468941.5600512,
       "feed_body": "Kayapınar Belediyesi Personel A.Ş., farklı branşlarda toplam 17 geçici işçi alımı yapacaktır. Başvurular 09.11.2026 ile 11.11.2026 tarihleri arasında şahsen Kayapınar Belediyesi Evrak Kayıt Birimine yapılacaktır. Son başvuru: 11 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -9287,8 +9287,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/kilimli-belediyesi-personel-alim-sirketi-1-temizlik-iscisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/kiraz-kalesi-ltd-sti-1-beden-iscisi-alacak": {
-      "attempted_at": 1795663978.5260882,
-      "checked_at": 1795663978.5260882,
+      "attempted_at": 1797468998.640331,
+      "checked_at": 1797468998.640331,
       "feed_body": "Kiraz Kalesi Ltd. Şti., İzmir Kiraz ilçesinde görevlendirilmek üzere 1 geçici beden işçisi alımı yapacaktır. Başvurular 04/11/2026 ile 06/11/2026 tarihleri arasında şahsen yapılacaktır. Son başvuru: 6 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -9595,8 +9595,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/koseli-belediyesi-1-beden-iscisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/koseli-belediyesi-2-beden-iscisi-alacak": {
-      "attempted_at": 1795663967.612754,
-      "checked_at": 1795663967.612754,
+      "attempted_at": 1797468982.9172068,
+      "checked_at": 1797468982.9172068,
       "feed_body": "Köseli Belediyesi Personel Limited Şirketi, daimi statüde çalıştırılmak üzere 2 beden işçisi alımı yapacaktır. Başvurular 09/11/2026 tarihinde şahsen yapılacaktır. Son başvuru: 9 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -10013,8 +10013,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/malatya-buyuksehir-belediyesi-25-garson-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/maltepe-sosyal-yardimlasma-ve-dayanisma-vakfi-2-personel-alacak": {
-      "attempted_at": 1795638564.0483897,
-      "checked_at": 1795638564.0483897,
+      "attempted_at": 1797468950.7083347,
+      "checked_at": 1797468950.7083347,
       "feed_body": "Maltepe Sosyal Yardımlaşma ve Dayanışma Vakfı, Yalnız Değilsiniz Projesi kapsamında 2 geçici personel alımı yapacaktır. Başvurular 09/11/2026 tarihinde şahsen yapılacaktır. Son başvuru: 9 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -10535,8 +10535,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/mersin-akdeniz-sosyal-yardimlasma-ve-dayanisma-vakfi-2-beden-iscisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/mersin-buyuksehir-as-2-elektrikci-alacak": {
-      "attempted_at": 1795638562.3372939,
-      "checked_at": 1795638562.3372939,
+      "attempted_at": 1797468948.147633,
+      "checked_at": 1797468948.147633,
       "feed_body": "Mersin Büyükşehir Kültür Sanat Bilim Ulaştırma Ticaret ve Sanayi Anonim Şirketi, daimi statüde 2 elektrikçi alımı yapacaktır. Başvurular 10.11.2026 ile 12.11.2026 tarihleri arasında kurumun web sitesi üzerinden online olarak gerçekleştirilecektir. Son başvuru: 12 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -12091,8 +12091,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/palandoken-yatirim-insaat-1-makine-operatoru-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/palandoken-yatirim-insaat-1-makine-teknikeri-alacak": {
-      "attempted_at": 1795663976.8523006,
-      "checked_at": 1795663976.8523006,
+      "attempted_at": 1797468996.0301847,
+      "checked_at": 1797468996.0301847,
       "feed_body": "Palandöken Yatırım İnşaat, Erzurum'da görevlendirilmek üzere 1 daimi makine teknikeri/parke taşı üretim makine operatörü alımı yapacaktır. Son başvuru: 22 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -12151,8 +12151,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/pamukkale-personel-as-2-beden-iscisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/pamukkale-personel-as-4-temizlik-gorevlisi-alacak": {
-      "attempted_at": 1795663965.9463532,
-      "checked_at": 1795663965.9463532,
+      "attempted_at": 1797468981.1175578,
+      "checked_at": 1797468981.1175578,
       "feed_body": "Pamukkale Personel A.Ş., daimi statüde çalıştırılmak üzere 4 temizlik görevlisi alımı yapacaktır. Başvurular 06.11.2026-08.11.2026 tarihleri arasında e-posta yoluyla kabul edilecektir. Son başvuru: 9 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -12235,8 +12235,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/peras-denizli-buyuksehir-belediyesi-1-beden-iscisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/peras-denizli-buyuksehir-belediyesi-1-beden-iscisi-alacak-2": {
-      "attempted_at": 1795638552.1205204,
-      "checked_at": 1795638552.1205204,
+      "attempted_at": 1797468938.1677368,
+      "checked_at": 1797468938.1677368,
       "feed_body": "PERAŞ Denizli Büyükşehir Belediyesi, 1 daimi beden işçisi (süpürgeci) alımı yapacaktır. Başvurular 10.11.2026 ile 12.11.2026 tarihleri arasında e-posta yoluyla kabul edilecektir. Son başvuru: 13 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -13445,8 +13445,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/silifke-belediyesi-4-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/silifke-ogretmenevi-1-gida-muhendisi-alacak": {
-      "attempted_at": 1795638560.2359245,
-      "checked_at": 1795638560.2359245,
+      "attempted_at": 1797468945.6358612,
+      "checked_at": 1797468945.6358612,
       "feed_body": "Silifke Öğretmenevi Akşam Sanat Okulu İktisadi İşletme Müdürlüğü, 6 aylık geçici süreyle çalıştırılmak üzere 1 gıda mühendisi alımı yapacaktır. Son başvuru: 12 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -13877,8 +13877,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/sulkon-insaat-1-mimar-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/sultangazi-belediyesi-personel-as-2-personel-alacak": {
-      "attempted_at": 1795638567.565635,
-      "checked_at": 1795638567.565635,
+      "attempted_at": 1797468954.1255465,
+      "checked_at": 1797468954.1255465,
       "feed_body": "Sultangazi Belediyesi Personel A.Ş., 1 Loder ve Bekoloder İş Makinesi Operatörü ile 1 Oto Elektrik ve Elektronik Ustası olmak üzere toplam 2 daimi işçi alımı yapacaktır. Başvurular 09.11.2026-13.11.2026 tarihleri arasında şahsen yapılacaktır. Son başvuru: 13 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -13949,8 +13949,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/sunbeton-ins-san-ve-tic-ltd-sti-1-gida-muhendisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/sunbeton-ins-san-ve-tic-ltd-sti-2-isci-alacak": {
-      "attempted_at": 1795638550.0320034,
-      "checked_at": 1795638550.0320034,
+      "attempted_at": 1797468936.5314283,
+      "checked_at": 1797468936.5314283,
       "feed_body": "Sunbeton İnş. San. ve Tic. Ltd. Şti., Çorum Sungurlu'da görevlendirilmek üzere 1 garson ve 1 beden işçisi olmak üzere toplam 2 daimi işçi alımı yapacaktır. Başvurular 12 Kasım 2026 tarihine kadar şahsen yapılmalıdır. Son başvuru: 12 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -14141,8 +14141,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/tatvan-belediyesi-personel-as-40-genel-isci-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/tavsanli-belediyesi-personel-ltd-sti-1-ic-mimar-iscisi-alacak": {
-      "attempted_at": 1795663980.1608484,
-      "checked_at": 1795663980.1608484,
+      "attempted_at": 1797469000.4351492,
+      "checked_at": 1797469000.4351492,
       "feed_body": "Tavşanlı Belediyesi Personel Limited Şirketi, daimi statüde 1 iç mimar işçisi alımı yapacaktır. Başvurular 4-5 Kasım 2026 tarihleri arasında şahsen yapılacaktır. Son başvuru: 5 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -14883,8 +14883,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/unbel-danismanlik-1-muhasebe-uzmani-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/unbel-danismanlik-3-personel-alacak": {
-      "attempted_at": 1795663973.0987926,
-      "checked_at": 1795663973.0987926,
+      "attempted_at": 1797468989.6327538,
+      "checked_at": 1797468989.6327538,
       "feed_body": "ÜNBEL Danışmanlık, 2 beton pompa operatörü ve 1 maden mühendisi olmak üzere toplam 3 personel alımı yapacaktır. Başvurular 07.11.2026-11.11.2026 tarihleri arasında şahsen veya mail yoluyla gerçekleştirilecektir. Son başvuru: 11 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -14895,8 +14895,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/unbel-danismanlik-3-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/unbel-danismanlik-6-daimi-isci-alacak": {
-      "attempted_at": 1795663975.0912662,
-      "checked_at": 1795663975.0912662,
+      "attempted_at": 1797468994.2172859,
+      "checked_at": 1797468994.2172859,
       "feed_body": "Ünbel Danışmanlık A.Ş., Ünye'de görevlendirilmek üzere 6 daimi işçi alımı yapacaktır. Başvurular 7-15 Kasım 2026 tarihleri arasında şahsen veya e-posta yoluyla kabul edilecektir. Son başvuru: 15 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -17223,8 +17223,8 @@
       "url": "https://www.isinolsa.com/icisleri-bakanligi-1170-personel-aliminda-basvurular-yarin-basliyor-son-gun-11-aralik/"
     },
     "https://www.isinolsa.com/icisleri-bakanligi-138-destek-personeli-alacak-103-temizlik-gorevlisi-ve-11-sofor/": {
-      "attempted_at": 1795663961.8344176,
-      "checked_at": 1795663961.8344176,
+      "attempted_at": 1797468974.7215066,
+      "checked_at": 1797468974.7215066,
       "feed_body": "İçişleri Bakanlığı 138 destek personeli alacak. 55 ilin temizlik kontenjanları, 11 şoför için ehliyet şartı, KPSS 60 ve 7-11 Aralık başvuru bilgileri.\nİçişleri Bakanlığı, 4/B kapsamında lise ve dengi okul mezunları arasından 138 destek personeli alacak. Temizlik görevlisi alımı 55 ili kapsıyor. Şoförler Bakanlık merkezinde ve Ankara Valiliğinde görev yapacak. En az 60 KPSSP94 puanı aranan alımın başvuruları 7-11 Aralık 2026’da e-Devlet’ten yapılacak.\n23 Kasım 2026 tarihli Resmi Gazete’de yayımlanan 1.170 kişilik alım ilanında destek personeline\n59 merkez ve 79 taşra kontenjanı\nayrıldı. Temizlik görevlisi ve şoförün yanı sıra aşçı, bulaşıkçı, bahçıvan ve kaloriferci dahil 12 farklı görev için de başvuru alınacak.\n138 destek personeli kontenjanı nasıl dağılıyor?\nGörev\nMerkez\nValilik\nİlçe\nToplam\nTemizlik görevlisi\n25\n21\n57\n103\nŞoför\n10\n1\n0\n11\nAşçı\n5\n0\n0\n5\nBulaşıkçı\n5\n0\n0\n5\nBahçıvan\n3\n0\n0\n3\nBoyacı-badanacı\n2\n0\n0\n2\nKaloriferci\n2\n0\n0\n2\nAşçı yardımcısı\n1\n0\n0\n1\nAşçı (tatlı ustası)\n1\n0\n0\n1\nAşçı (pide ustası)\n1\n0\n0\n1\nAşçı (kebap ustası)\n1\n0\n0\n1\nAşçı (kasap)\n1\n0\n0\n1\nGarson\n1\n0\n0\n1\nTaş ustası\n1\n0\n0\n1\nGenel toplam\n59\n22\n57\n138\nMerkezdeki 59 pozisyonun 42’si Destek Hizmetleri Dairesi Başkanlığına, 15’i Nüfus ve Vatandaşlık İşleri Genel Müdürlüğüne, 2’si Sivil Toplumla İlişkiler Genel Müdürlüğüne ayrıldı.\n10 merkez şoförü\nDestek Hizmetleri Dairesi Başkanlığında, taşradaki\n1 şoför\nise Ankara İl Sivil Toplumla İlişkiler Müdürlüğünde görev yapacak.\nTemizlik görevlisi alınacak 55 il ve ilçeler\nTemizlik görevlisi alımının\n25’i merkezde, 78’i taşrada\nyapılacak. Tablo, 21 valilik kontenjanını ve 57 ilçe kontenjanını gösteriyor. Adı yazan her ilçenin yazı işleri müdürlüğüne\nbirer temizlik görevlisi\nalınacak.\nİl\nValilik\nGörev yapılacak ilçeler\nToplam\nAdana\n1\n–\n1\nAdıyaman\n0\nGerger\n1\nAfyonkarahisar\n1\nDinar\n2\nAğrı\n1\nPatnos\n2\nAksaray\n0\nEskil\n1\nAmasya\n0\nSuluova\n1\nAnkara\n3\nÇubuk\n4\nAydın\n0\nSöke\n1\nBalıkesir\n0\nSusurluk\n1\nBartın\n0\nAmasra\n1\nBatman\n1\n–\n1\nBilecik\n0\nGölpazarı\n1\nBolu\n0\nMudurnu\n1\nBurdur\n0\nYeşilova\n1\nBursa\n0\nYenişehir\n1\nÇanakkale\n1\nBiga\n2\nÇankırı\n1\nKurşunlu\n2\nÇorum\n0\nOrtaköy\n1\nDenizli\n0\nHonaz\n1\nDüzce\n0\nAkçakoca\n1\nEdirne\n0\nİpsala\n1\nElazığ\n0\nAğın\n1\nErzincan\n1\n–\n1\nErzurum\n0\nYakutiye\n1\nGiresun\n0\nEspiye\n1\nHatay\n1\nArsuz\n2\nIsparta\n0\nKeçiborlu\n1\nİstanbul\n5\nAdalar, Avcılar, Beylikdüzü, Beyoğlu, Büyükçekmece, Sultangazi, Şile\n12\nİzmir\n1\nAliağa, Çeşme\n3\nKahramanmaraş\n0\nAfşin\n1\nKarabük\n0\nEskipazar\n1\nKaraman\n0\nKazımkarabekir\n1\nKars\n0\nSelim\n1\nKastamonu\n1\nCide\n2\nKayseri\n0\nTalas\n1\nKırıkkale\n1\n–\n1\nKırklareli\n0\nPınarhisar\n1\nKırşehir\n0\nBoztepe\n1\nKonya\n0\nÇumra\n1\nKütahya\n0\nAslanapa\n1\nMalatya\n0\nYeşilyurt\n1\nManisa\n1\nSarıgöl\n2\nMersin\n1\n–\n1\nNiğde\n0\nÇiftlik\n1\nOrdu\n0\nGölköy\n1\nRize\n0\nArdeşen\n1\nSamsun\n0\n19 Mayıs\n1\nSivas\n0\nŞarkışla\n1\nŞanlıurfa\n0\nViranşehir\n1\nTokat\n0\nZile\n1\nTrabzon\n0\nAkçaabat\n1\nTunceli\n0\nÇemişgezek\n1\nUşak\n0\nUlubey\n1\nYalova\n0\nArmutlu\n1\nZonguldak\n0\nAlaplı\n1\nTaşra toplamı\n21\n57 ilçe\n78\nTaşrada en fazla temizlik görevlisi İstanbul’a alınacak. Ankara’nın taşra destek personeli toplamı,\n4 temizlik görevlisi ve 1 şoförle 5\nolacak.\nDestek personeli başvuru şartları\nGenel şartlar\nTürkiye Cumhuriyeti vatandaşı olmak, kamu haklarından mahrum bulunmamak ve 657 sayılı Kanun’un 48. maddesindeki koşulları karşılamak.\nSon başvuru tarihinde 18 yaşını doldurmuş olmak veya mahkeme kararıyla ergin kılınmış olmak.\nİlanda sayılan mahkumiyetler yönünden başvuru engeli bulunmamak ve erkek adaylar için askerlik şartını taşımak.\n657 sayılı Kanun’un 53. maddesi saklı kalmak üzere görevi sürekli yapmaya engel olabilecek bir akıl hastalığı bulunmamak.\n2026 KPSSP94 puan türünden en az 60 puan\nalmak ve tercih edilen görevin özel şartlarını karşılamak.\nAdayların kamuda\nhalen 4/B sözleşmeli personel olarak çalışmaması\ngerekiyor. Önceki 4/B sözleşmesi feshedilen veya sözleşmesini yenilemeyen adaylar, fesih ya da sözleşme bitiş tarihinden itibaren bir yıllık süreyi 11 Aralık 2026’ya kadar doldurmalı. Sözleşmeli Personel Çalıştırılmasına İlişkin Esasların Ek 1. maddesinin dördüncü fıkrasındaki (a), (b) ve (c) bentleri kapsamındaki fesihler için ilanda istisna yer alıyor.\nTemizlik görevlisi ve şoför için özel şartlar\nTemizlik görevlisi ve bulaşıkçı\npozisyonlarına lise veya dengi okul mezunları başvurabilecek.\nŞoför\nadaylarında lise veya dengi okul mezuniyetinin yanında\nen az B sınıfı sürücü belgesi\naranacak. Adaylar ehliyetin ön ve arka yüzünü sisteme yükleyecek ve kartın arkasındaki altı haneli seri numarasını girecek.\nAşçı, garson, bahçıvan ve ustalar için mezuniyet ve deneyim\nAşağıdaki görevler için belirtilen alan veya daldan mezun olanlar başvurabilecek. Başka bir lise programından mezun olanlar ise başvurdukları meslekte\nen az 3 yıl (1.080 gün)\nçalıştıklarını belgeleyerek başvurabilecek.\nGörev\nİlanda kabul edilen mezuniyet\nAşçı, kebap ustası ve kasap\nYiyecek İçecek Hizmetleri alanında Mutfak, Aşçılık veya Yiyecek İçecek Hizmetleri dalı\nAşçı yardımcısı\nYiyecek İçecek Hizmetleri alanının Yiyecek İçecek Hizmetleri dalı\nTatlı ustası ve pide ustası\nYiyecek İçecek Hizmetleri alanında Pasta ve Tatlı Yapımı veya Yiyecek İçecek Hizmetleri dalı\nGarson\nYiyecek İçecek Hizmetleri alanında Servis veya Yiyecek İçecek Hizmetleri dalı\nBahçıvan\nBahçecilik alanı ve dalları veya Süs Bitkileri, Tarım, Tarım/Ziraat, Genel Ziraat, Ziraat, Tarım Teknolojileri, Makine-Tarım Teknolojisi, Tarım Teknolojisi ve Peyzaj bölümleri\nBoyacı-badanacı\nİnşaat Teknolojisi alanında Yapı İç Mekan Dekorasyonu, Yapı Dekorasyonculuğu, Yapı Yüzey Kaplama ve Yalıtım, Yapı Yüzey Kaplama, Kagir Yapı (Sıva Badana ve Boyacılık), Üst Yapı veya Üst Yapı-İnşaat\nTaş ustası\nİnşaat Teknolojisi alanında Yapı Dekorasyonculuğu, Yapı Yüzey Kaplama ve Yalıtım, Yapı Yüzey Kaplama, Cephe Sistemleri ve PVC Doğrama veya Üst Yapı-İnşaat\nDeneyimle başvuran adaylar, e-Devlet’ten alınan\ndoğrulanabilir barkodlu SGK hizmet dökümü ve işe giriş bildirgesini\nPDF veya JPEG olarak sisteme yükleyecek.\nKaloriferci adaylarından hangi belgeler isteniyor?\nKalorifercilik için Tesisat Teknolojisi ve İklimlendirme alanındaki Tesisat ve Enerji ile Yapı Tesisat Sistemleri dalları kabul ediliyor. Sıhhi Tesisat alanındaki Isıtma, Kalorifercilik-Isıtma ve Isıtma ve Havalandırma dalları da listede. Tesisat Teknolojisi bölümünde ise Isıtma-Doğalgaz İç Tesisatçılığı, Isıtma-Doğalgaz Yakıcı Cihazları Bakım ve Onarımı, Isıtma-Doğalgaz Şebeke Tesisatçılığı ile Isıtma ve Tesisat dalları kabul ediliyor.\nBaşka bir lise programından mezun olan adaylar, kamu kurum ve kuruluşları, belediyeler veya üniversitelerce onaylı\ndoğalgaz yakıtlı kalorifer ateşçisi sertifikası\nya da ustalık veya kalfalık belgesiyle başvurabilecek.\nDestek personeli KPSS taban puanları belli oldu mu?\n60 puan başvuru alt sınırı.\nBu alımın sözlü sınava çağrı taban puanları, 11 Aralık’tan sonra yer ve görev bazında yapılacak KPSS sıralamasıyla oluşacak. Bakanlık, tercih sırasını da dikkate alarak her kontenjanın dört katına kadar adayı ön değerlendirmeye alacak. Son sıradaki adayla aynı KPSS puanına sahip kişiler de değerlendirmeye girecek.\nBakanlığın\n2021 merkez şoför alımında\nsözlü sınava çağrılan son adayın KPSS puanı\n89,73237\noldu. O yıl 2020 KPSS puanı kullanıldı ve kontenjanın beş katı aday esas alındı.\n2024 alımının kamuya açık başvuru değerlendirme duyurusunda adaylar kişisel sonuçları için e-Devlet’e yönlendirildi. Duyuruda temizlik görevlisi için il bazında bir puan tablosu yer almadı.\nBaşvurular ne zaman ve nasıl yapılacak?\nBaşvurular\n7 Aralık 2026’da\ne-Devlet’te açılacak ve\n11 Aralık 2026 Cuma günü saat 16.00’da\nkapanacak. Adaylar lise diplomasını PDF veya JPEG formatında yükleyecek ve şartlarını karşıladıkları yer ve unvanlar için en fazla\n30 tercih\nyapabilecek. İlçe kontenjanı için il, ilçe ve görevlendirilecek birim seçilecek. Kaydın tamamlanması için\n“Başvurumu Tamamla”\ndüğmesine basmak gerekiyor.\nŞoför adaylarının sınavında direksiyon uygulaması da var\nDestek personeli için sözlü sınav konuları genel kültür, Atatürk İlkeleri ve İnkılap Tarihi.\nŞoför adayları\nayrıca sürüş teknikleri, direksiyon kullanımı ve trafik kurallarını kapsayan uygulamaya katılacak. Sınavda başarı için 100 üzerinden en az\n70 puan\ngerekiyor. Nihai sıralama sözlü sınav puanına göre yapılacak. Eşitlikte KPSS puanı yüksek adaya öncelik verilecek. Tarih, yer ve saat bilgileri e-Devlet’teki\nBaşvurularım\nsekmesinden takip edilebilecek.\nDestek personeli ve şoför maaşı ne kadar?\nİçişleri Bakanlığı bu alım için net ücret açıklamadı. İşin Olsa’nın 2026 örnek maaş hesaplarında\ndestek personeli için 61.893 TL\n,\nşoför için 56.019 TL\naylık net tutar çıkıyor. Her iki örnekte de bireysel emeklilik kesintisi var. Eş ve çocuk yardımı 0 TL kabul edildi.\nGöreve 2027’de başlayanların ücreti o tarihte geçerli katsayılara, sözleşme ücretine ve kişisel bordro kalemlerine göre belirlenecek.\nDestek personeli maaş hesabı\n·\nŞoför maaş hesabı\nBaşvuru ve sınav duyurularını İşin Olsa’dan takip edebilirsiniz. Yeni kamu ilanları için bildirim almak üzere\nİşin Olsa mobil uygulamasını indirin\n.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -17247,8 +17247,8 @@
       "url": "https://www.isinolsa.com/icisleri-bakanligi-17-teknisyen-alacak-il-il-kontenjan-sartlar-ve-gecmis-taban-puanlar/"
     },
     "https://www.isinolsa.com/icisleri-bakanligi-2026-yili-guvenlik-gorevlisi-alacak-yas-sarti-kpss-ve-kontenjanlar/": {
-      "attempted_at": 1795663958.7816164,
-      "checked_at": 1795663958.7816164,
+      "attempted_at": 1797468969.9559817,
+      "checked_at": 1797468969.9559817,
       "feed_body": "İçişleri Bakanlığı Ankara ve İstanbul’a 7 silahlı güvenlik görevlisi alacak. Yaş sınırı, 60 KPSS P94 şartı, geçmiş puan, maaş ve 7-11 Aralık başvuru takvimi.\nİçişleri Bakanlığı, Ankara’ya 5 ve İstanbul’a 2 olmak üzere 7 silahlı koruma ve güvenlik görevlisi alacak. Lise ve dengi okul mezunları için geçerli silahlı özel güvenlik kimlik kartı ve en az 60 KPSS P94 puanı aranıyor. Başvurular 7-11 Aralık 2026’da e-Devlet üzerinden yapılacak.\n23 Kasım 2026 tarihli Resmi Gazete’de yayımlanan ilana göre güvenlik görevlileri\n657 sayılı Kanun’un 4/B maddesi kapsamında sözleşmeli\nolarak istihdam edilecek. Ankara’daki pozisyonlar Bakanlık merkez teşkilatında, İstanbul’daki pozisyonlar ise valilik biriminde açıldı.\nİçişleri Bakanlığının 1.170 kişilik alım ilanı\n7 güvenlik görevlisi hangi il ve birimlere alınacak?\nİl\nGörev yapılacak birim\nKontenjan\nAnkara\nNüfus ve Vatandaşlık İşleri Genel Müdürlüğü (merkez teşkilatı)\n5\nİstanbul\nİl Sivil Toplumla İlişkiler Müdürlüğü (valilik)\n2\nToplam\n7\nSilahlı güvenlik görevlisi alımı başvuru şartları\nGenel şartlar\nTürkiye Cumhuriyeti vatandaşı olmak, kamu haklarından mahrum bulunmamak ve 18 yaşını doldurmuş olmak.\n657 sayılı Devlet Memurları Kanunu’nun 48. maddesi ile sözleşmeli personel çalıştırılmasına ilişkin esaslarda yer alan koşulları karşılamak.\nİlandaki adli sicil ve sağlık şartlarını, erkek adaylar için de askerlik koşulunu taşımak.\n2026 KPSS Ortaöğretim sınavından P94 puan türünde en az 60\nalmış olmak.\nÖzel şartlar ve yaş sınırı\nLise veya dengi okul mezunu\nolmak.\nSon başvuru tarihi\n11 Aralık 2026\nitibarıyla geçerli, üzerinde\n“Silahlı”\nibaresi bulunan özel güvenlik görevlisi kimlik kartına sahip olmak.\nSözlü sınavın yapıldığı yılın 1 Ocak günü itibarıyla\n35 yaşını doldurmamış\nolmak. İlanda doğum tarihi sınırı\n1 Ocak 1992’den sonrası\nolarak belirtiliyor.\n5188 sayılı Kanun’un 10. maddesindeki özel güvenlik şartlarını karşılamak. Bu şartlar arasında temel eğitimi başarıyla tamamlama, olumlu güvenlik soruşturması ve kanunda belirtilen adli koşullar bulunuyor.\nÖzel güvenlik uygulama yönetmeliğinin 18. maddesinde belirtilen sağlık koşullarını karşılamak.\nKamu kurum ve kuruluşlarında herhangi bir unvanda\nhalen 4/B sözleşmeli personel\nolarak çalışmamak.\nDaha önce kamuda 4/B kapsamında çalışırken sözleşmesi feshedilen veya sözleşmesini yenilemeyen adayların, fesih ya da sözleşme bitiş tarihinden başlayan\nbir yıllık bekleme süresini\nson başvuru tarihine kadar tamamlaması gerekiyor. Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslar’ın Ek 1. maddesinin dördüncü fıkrasındaki (a), (b) ve (c) bentlerinde düzenlenen fesih istisnaları geçerli.\nBakanlık, sınavı kazanan adaylardan sözleşme aşamasında Sağlık Bakanlığına bağlı tam teşekküllü devlet hastanesinden alınmış\n“özel güvenlik görevlisi olur”\nibareli sağlık raporu ve özel güvenlik kimlik kartının\naslı gibidir onaylı fotokopisini\nisteyecek.\nKPSS taban puanı nasıl oluşacak?\nBakanlık, başvuru süresi bittikten sonra KPSS sıralamasına göre her yer ve unvan için kontenjanın\ndört katı\nkadar adayın belgelerini inceleyecek. Ankara merkez için\n20\n, İstanbul Valiliği için\n8\nadaylık sıralama esas alınacak. Son sıradaki adayla aynı KPSS puanını alanlar da değerlendirmeye dahil edilecek. Her aday, tercih sırasına göre listeye girebildiği tek bir yer ve unvan için değerlendirilecek.\nSözlü sınav konuları\ngenel kültür ile Atatürk İlkeleri ve İnkılap Tarihi\n. Sınavda en az\n70 puan\nalan adaylar başarılı sayılacak. Asıl ve yedek listeler sözlü sınav puanına göre belirlenecek. Sözlü puanları eşitse KPSS puanı yüksek adaya öncelik verilecek.\nGeçmiş P94 taban puanı örneği\nİçişleri Bakanlığının 2024 alımında adaylar başvuru değerlendirme durumlarını e-Devlet’teki kişisel ekranlarından takip etti. Aynı unvan ve KPSS puan türünde yayımlanmış bir örnek, MEB’in Ankara’daki\n5 kişilik silahlı güvenlik görevlisi\nalımı.\nKurum ve yer\nDönem\nKontenjan\nTaban puan\nTavan puan\nMEB – Ankara merkez\nKPSS-2024/6\n5\n82,31091\n85,57686\nBu puanlar ÖSYM’nin 2024 merkezi yerleştirme sonuçlarına ait. İçişleri Bakanlığının 2026 sözlü sınavına çağrı eşiği başvuruların ardından belli olacak.\nSilahlı güvenlik görevlisi maaşı ne kadar?\nİçişleri Bakanlığı alım ilanında pozisyona özel ücret tutarına yer vermedi. Temmuz-Aralık 2026 için yayımlanan 4/B örnek hesabında,\nyükseköğrenim mezunu\nve hizmet yılı bulunmayan silahlı güvenlik görevlisi için\naylık net 69.912,72 TL\nhesaplanıyor. Örnek, bekar, çocuksuz ve sendikasız personel için BES kesintisi olmadan hazırlandı. İlandaki lise düzeyi pozisyonların net ücreti, göreve başlangıç dönemindeki sözleşme, ek ödemeler ve kişisel kesintilerle belirlenecek.\nGüvenlik görevlisi alımına nasıl başvurulur?\nBaşvuru ekranı\n7 Aralık 2026’da\naçılacak ve\n11 Aralık Cuma günü saat 16.00’da\nkapanacak. Adaylar, ilanın genelinde şartlarına uyan yer ve unvanlar için en fazla 30 tercih yapabilecek.\nProfilinizde\n“Lise Mezuniyet Bilgisi Ekle”\nseçeneğiyle öğrenim bilgilerinizi girin ve lise diplomanızı\nPDF veya JPEG\nolarak yükleyin. Ardından\n“Lise Bilgisini Kaydet”\nseçeneğini kullanın.\nGeçerliliği devam eden\nsilahlı özel güvenlik kimlik kartınızı PDF veya JPEG\nolarak sisteme ekleyin.\n“Koruma ve Güvenlik Görevlisi (Silahlı)”\nunvanını seçin. Ankara için merkez teşkilatı ve ilgili genel müdürlüğü, İstanbul için taşra teşkilatı ve ilgili valilik birimini işaretleyin.\nSaat 16.00’dan önce\n“Başvurumu Tamamla”\nseçeneğini kullanın. Başvuru durumunu ve sözlü sınav bilgilerini\n“Başvurularım”\nbölümünden takip edin.\nProfil fotoğrafı otomatik gelmeyen adaylar ilandaki ölçülere uygun bir fotoğrafı, bekleme süresini belgelemekle yükümlü adaylar ise eski kurumlarından aldıkları onaylı hizmet belgesini sisteme ekleyecek.\nKamu personeli alımlarını ve sınav duyurularını İşin Olsa’dan takip edin. İlanlardan bildirim almak için\nİşin Olsa mobil uygulamasını indirin\n.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -17259,8 +17259,8 @@
       "url": "https://www.isinolsa.com/icisleri-bakanligi-2026-yili-guvenlik-gorevlisi-alacak-yas-sarti-kpss-ve-kontenjanlar/"
     },
     "https://www.isinolsa.com/icisleri-bakanligi-61-muhendis-alacak-il-il-kontenjan-sartlar-ve-gecmis-taban-puanlar/": {
-      "attempted_at": 1795663961.1084435,
-      "checked_at": 1795663961.1084435,
+      "attempted_at": 1797468971.8512342,
+      "checked_at": 1797468971.8512342,
       "feed_body": "İçişleri Bakanlığı 61 mühendis alacak. 36 ilin kontenjanı, mezuniyet şartları, 60 KPSS P3 sınırı, geçmiş taban puanlar, maaş ve 7-11 Aralık başvuru takvimi.\nİçişleri Bakanlığı, merkez teşkilatı ve 36 ildeki valilik birimleri için 61 sözleşmeli mühendis alacak. Altı branşta açılan kontenjanların 27’si inşaat mühendisliğine ayrıldı. En az 60 KPSS P3 puanı aranan alımın başvuruları 7-11 Aralık 2026’da e-Devlet üzerinden yapılacak.\n23 Kasım 2026 tarihli Resmi Gazete’de yayımlanan\n1.170 kişilik 4/B sözleşmeli personel alımında\nmühendisler için Bakanlık merkezinde 4, valiliklerde 57 pozisyon açıldı. Taşrada en fazla mühendis alımı beşer kontenjanla\nHatay ve İstanbul’da\nyapılacak.\n61 mühendis kontenjanı branşlara göre nasıl dağılıyor?\nBranş\nMerkez\nYİKOB\n112 il birimi\nToplam\nİnşaat\n1\n26\n0\n27\nElektrik-elektronik\n1\n5\n7\n13\nMakine\n1\n11\n0\n12\nMaden\n0\n6\n0\n6\nBilgisayar\n0\n0\n2\n2\nÇevre\n1\n0\n0\n1\nToplam\n4\n48\n9\n61\nMerkez teşkilatındaki\nDestek Hizmetleri Dairesi Başkanlığına\nbir inşaat ve bir makine mühendisi alınacak.\nNüfus ve Vatandaşlık İşleri Genel Müdürlüğüne\nbir elektrik-elektronik mühendisi,\nİller İdaresi Genel Müdürlüğüne\nise bir çevre mühendisi alınacak.\nMühendis alımı yapılacak 36 il ve kontenjanları\nValilik birimlerindeki 57 pozisyonun 48’i Yatırım İzleme ve Koordinasyon Başkanlıklarına (YİKOB), 9’u İl 112 Acil Çağrı ve Koordinasyon Müdürlüklerine ayrıldı. Bilgisayar mühendisleri için\nMersin ve Van’ın 112 il birimlerinde\nbirer kontenjan bulunuyor.\nİl\nYİKOB\n112 il birimi\nToplam\nAdana\n1 inşaat\n–\n1\nAnkara\n2 inşaat\n–\n2\nAntalya\n1 inşaat\n1 elektrik-elektronik\n2\nArdahan\n–\n1 elektrik-elektronik\n1\nArtvin\n–\n1 elektrik-elektronik\n1\nAydın\n1 inşaat, 1 makine\n–\n2\nBalıkesir\n1 inşaat, 1 maden\n–\n2\nBatman\n–\n1 elektrik-elektronik\n1\nBayburt\n–\n1 elektrik-elektronik\n1\nBursa\n1 inşaat\n–\n1\nDenizli\n1 maden\n–\n1\nDiyarbakır\n1 inşaat, 1 makine\n–\n2\nErzurum\n1 elektrik-elektronik\n–\n1\nEskişehir\n1 inşaat\n–\n1\nGaziantep\n1 inşaat, 1 makine\n–\n2\nHatay\n2 inşaat, 1 elektrik-elektronik, 1 makine, 1 maden\n–\n5\nİstanbul\n3 inşaat, 1 elektrik-elektronik, 1 makine\n–\n5\nİzmir\n1 inşaat, 1 maden\n–\n2\nKahramanmaraş\n1 inşaat, 1 maden\n–\n2\nKayseri\n1 inşaat, 1 maden\n–\n2\nKilis\n–\n1 elektrik-elektronik\n1\nKocaeli\n1 inşaat\n–\n1\nKonya\n1 inşaat\n–\n1\nMalatya\n1 inşaat, 1 elektrik-elektronik\n–\n2\nManisa\n1 makine\n–\n1\nMardin\n1 inşaat, 1 makine\n–\n2\nMersin\n1 inşaat\n1 bilgisayar\n2\nMuğla\n1 inşaat\n–\n1\nOrdu\n1 inşaat\n–\n1\nSakarya\n1 makine\n–\n1\nSamsun\n1 inşaat\n–\n1\nŞanlıurfa\n1 makine\n–\n1\nTekirdağ\n1 elektrik-elektronik\n–\n1\nTrabzon\n1 makine\n–\n1\nUşak\n–\n1 elektrik-elektronik\n1\nVan\n1 makine\n1 bilgisayar\n2\nTaşra toplamı\n48\n9\n57\nİçişleri Bakanlığı mühendis alımı başvuru şartları\nGenel şartlar\nTürkiye Cumhuriyeti vatandaşı olmak ve kamu haklarından mahrum bulunmamak.\n11 Aralık 2026 itibarıyla 18 yaşını doldurmuş olmak veya Türk Medeni Kanunu’na göre mahkeme kararıyla ergin kılınmış olmak.\n657 sayılı Devlet Memurları Kanunu’nun 48. maddesindeki mahkumiyet şartlarını ve Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslar’daki koşulları karşılamak.\nErkek adaylar için ilandaki askerlik koşulunu karşılamak.\n657 sayılı Kanun’un 53. maddesi saklı kalmak üzere görevi sürekli yapmaya engel bir akıl hastalığı bulunmamak.\n2026 KPSS Lisans P3\npuan türünden en az\n60\nalmış olmak.\nMühendis pozisyonlarına özel şartlar\nAdayların kamu kurum ve kuruluşlarında halen mühendis pozisyonunda görev yapmaması gerekiyor. Bu şart altı branşın tamamı için geçerli. Daha önce kamu kurumunda mühendis olarak çalışırken sözleşmesi feshedilen veya sözleşmesini yenilemeyen adayların, fesih ya da sözleşme bitiş tarihinden başlayan\nbir yıllık bekleme süresini 11 Aralık 2026’ya kadar\ntamamlaması gerekiyor. Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslar’ın Ek 1. maddesinin dördüncü fıkrasındaki (a), (b) ve (c) bentlerinde düzenlenen fesih istisnaları geçerli.\nAdayların aşağıdaki lisans programlarından birini veya YÖK’ün denkliğini kabul ettiği yurt içi ya da yurt dışındaki bir programı bitirmiş olması gerekiyor.\nBranş\nKabul edilen lisans programları\nİnşaat\nİnşaat Mühendisliği\nElektrik-elektronik\nElektrik Mühendisliği, Elektronik Mühendisliği, Mikroelektronik Mühendisliği, Elektrik-Elektronik Mühendisliği, Elektrik ve Elektronik Mühendisliği, Elektrik Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği, Telekomünikasyon Mühendisliği\nMakine\nMakine Mühendisliği, Makine ve İmalat Mühendisliği, Makine ve Malzeme Mühendisliği\nMaden\nMaden Mühendisliği, Maden ve Cevher Hazırlama Mühendisliği\nBilgisayar\nBilgisayar Mühendisliği, Bilgisayar Bilimi ve Mühendisliği, Bilgisayar Bilimleri ve Mühendisliği\nÇevre\nÇevre Mühendisliği\nKPSS taban puanı nasıl oluşacak?\n60 puan başvuru alt sınırı.\nBakanlık, tercihlere göre her yer ve unvan için adayları KPSS puanına göre sıralayacak. Kontenjanın dört katı adayın başvurusu değerlendirilecek. Son sıradaki adayla aynı KPSS puanına sahip olanlar da değerlendirmeye alınacak. Her aday, tercih sırasına göre dört katlık listeye girebildiği tek bir yer ve unvan için değerlendirilecek.\nBaşvuru şartlarını karşılayan adaylar sözlü sınava çağrılacak. Başarı sıralaması en az\n70 puan\nalan adayların sözlü sınav puanına göre yapılacak. Sözlü puanlar eşitse KPSS puanı yüksek adaya öncelik verilecek.\n2021’de sözlü sınava çağrılan son adayların KPSS puanları\nBakanlığın 2021’deki 1.772 kişilik alımında kontenjanın beş katı aday sözlü sınav aşamasına alındı. Aşağıdaki örnekler, o dönemde il ve branş bazında çağrı listesinin son sırasındaki KPSS puanlarını gösteriyor.\n2026 alımının sözlü sınava çağrı tabanları\nbaşvuru ve değerlendirme sürecinin ardından belli olacak.\nBranş\nYer\n2021 çağrı taban puanı\nBilgisayar\nAnkara\n89,21964\nBilgisayar\nArtvin\n87,3823\nBilgisayar\nİstanbul\n84,65252\nElektrik-elektronik\nİstanbul\n90,23112\nElektrik-elektronik\nKırklareli\n88,41253\nElektrik-elektronik\nKocaeli\n89,73241\nMakine\nBakanlık merkezi\n90,35299\n4/B sözleşmeli mühendis maaşı ne kadar?\nİşin Olsa’nın 2026 için yayımladığı örnek bordroda 4/B sözleşmeli mühendisin\naylık net maaşı 87.517 TL\nolarak hesaplanıyor. Brüt ödeme toplamı 104.242 TL, kesinti toplamı 16.725 TL. Hesaba bireysel emeklilik kesintisi dahil, eş ve çocuk yardımı eklenmiyor. Bakanlıkta göreve başlayacak mühendislerin fiili net ücreti, başlangıç dönemindeki katsayılara, sözleşme ücretine ve kişisel kesintilere göre belirlenecek.\nBaşvurular ne zaman ve nereden yapılacak?\nBaşvurular\n7-11 Aralık 2026\narasında e-Devlet’te alınacak. Adaylar koşullarını karşıladıkları yer ve unvanlar için\nen fazla 30 tercih\nyapabilecek. Son başvuru günü olan\n11 Aralık Cuma saat 16.00’dan önce\ntercihleri kaydedip\n“Başvurumu Tamamla”\nseçeneğini kullanmak gerekiyor.\nAdaylar başvuru durumunu ve sözlü sınavın yer, tarih ve saatini aynı hizmetteki\n“Başvurularım”\nbölümünden takip edebilecek.\nKamu personeli alımlarını ve sınav duyurularını İşin Olsa’dan takip edin. Yeni ilanlardan bildirim almak için\nİşin Olsa mobil uygulamasını indirin\n.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -17685,6 +17685,18 @@
       "status": "notified",
       "title": "Sağlık Bakanlığı Personel Alımı 2026: Hemşire, Ebe ve Sağlık Branşlarında Şartlar",
       "url": "https://www.isinolsa.com/saglik-bakanligi-hemsire-ebe-tekniker-teknisyen-alimlari/"
+    },
+    "https://www.isinolsa.com/saglik-bakanligi-kpss-sartsiz-personel-alacak-3-katina-kadar-ucret-odenecek/": {
+      "attempted_at": 1797468928.48857,
+      "checked_at": 1797468928.48857,
+      "feed_body": "Sağlık Bakanlığı KPSS şartsız 9 personel alacak. 5 farklı pozisyonda ücret tavanının 3 katına kadar ödeme yapılabilecek. Son başvuru 4 Ocak 2027.\nSağlık Bakanlığı KPSS puanı olmadan başvuru yapılabilecek yeni personel alımı ilanı yayımladı. 5 farklı pozisyonda gerçekleştirilecek alımda sözleşme ücret tavanının 3 katına kadar ödeme yapılabilecek. Başvuru süreci 17 Aralık’ta başlıyor.\nSağlık Bakanlığı tarafından 17 Aralık 2026 tarihli Resmi Gazete’de yayımlanan ilana göre Sağlık Bilgi Sistemleri Genel Müdürlüğü bünyesinde istihdam edilmek üzere 9 sözleşmeli bilişim personeli alınacak.\nYazılım, yapay zeka, siber güvenlik ve sistem yönetimi alanlarında gerçekleştirilecek personel alımına KPSS ve yabancı dil puanı bulunmayan adaylar da başvuru yapabilecek.\nAdayların belirlenmesinde sözlü mülakatın yanı sıra bilgisayar başında gerçekleştirilecek uygulamalı sınav da etkili olacak.\nSağlık Bakanlığı Personel Alımı Kontenjan Dağılımı\nSağlık Bakanlığı tarafından yayımlanan sözleşmeli bilişim personeli alımı ilanında en fazla kontenjan kıdemli yazılım uzmanlığına ayrıldı.\nPozisyon\nKontenjan\nBrüt ücret tavanı\nKıdemli Yazılım Uzmanı\n4\n3 katına kadar\nKıdemli Yapay Zeka Uzmanı\n1\n3 katına kadar\nKıdemli Sızma Testi Uzmanı\n1\n3 katına kadar\nKıdemli Windows Sistem Uzmanı\n1\n3 katına kadar\nLinux Sistem Uzmanı\n2\n2 katına kadar\nToplam\n9\nAlınacak personelin tamamı tam zamanlı olarak görev yapacak.\nKPSS’ye Girmeyen Adaylar da Başvuru Yapabilecek\nSağlık Bakanlığı personel alımında 2025 veya 2026 yıllarında gerçekleştirilen KPSS sonuçları kullanılacak.\nAncak KPSS sınavına katılmamış olmak başvuruya engel teşkil etmeyecek.\nİlanda yer alan değerlendirme esaslarına göre,\nKPSS puanı bulunmayan adayların puanı 70,\nYabancı dil puanı bulunmayan adayların puanı 0\nolarak kabul edilecek.\nMülakata çağrılacak adayların belirlenmesinde KPSS P3 puanının yüzde 70’i ile İngilizce YDS veya kabul edilen eş değer yabancı dil puanının yüzde 30’u esas alınacak.\nKPSS ve YDS Puanı Olmayanların Başvuru Puanı Kaç Olacak?\nHer iki sınava da katılmamış adayların ön değerlendirme puanı 49 olarak hesaplanacak.\nKPSS P3\nYDS\nÖn değerlendirme puanı\nYok\nYok\n49\nYok\n60\n67\nYok\n80\n73\n80\nYok\n56\n80\n60\n74\n90\n80\n87\nBu hesaplamaya göre KPSS puanı bulunmayan ancak yabancı dil puanı yüksek olan bir aday, sıralamada bazı KPSS puanlı adayların önüne geçebilecek.\nMülakata katılma hakkı ise her pozisyon için oluşacak puan sıralamasına göre belirlenecek.\nHangi Bölüm Mezunları Başvuru Yapabilecek?\nSağlık Bakanlığı sözleşmeli bilişim personeli alımında adayların en az dört yıllık lisans mezunu olmaları gerekiyor.\nAşağıdaki mühendislik bölümlerinden mezun olan adaylar, ilgili pozisyonların özel şartlarını da sağlamaları halinde beş farklı pozisyona başvuru hakkına sahip olacak.\nBilgisayar Mühendisliği\nYazılım Mühendisliği\nElektrik Mühendisliği\nElektronik Mühendisliği\nElektrik ve Elektronik Mühendisliği\nEndüstri Mühendisliği\nMatematik, Fizik ve İstatistik Mezunlarına da Başvuru Hakkı\nBakanlık, diğer mühendislik bölümleri ile bazı farklı lisans programlarından mezun olan adaylara da başvuru imkanı tanıdı.\nBu kapsamda;\nDiğer mühendislik bölümleri,\nMatematik,\nFizik,\nİstatistik,\nFen-edebiyat, eğitim ve eğitim bilimleri fakültelerinin bilgisayar ve teknoloji üzerine eğitim veren bölümleri\nmezunları, ücret tavanının iki katına kadar ödeme yapılacak\nLinux Sistem Uzmanı\npozisyonuna başvuru yapabilecek.\nYurt dışında eğitim alan adayların ise gerekli durumlarda YÖK tarafından kabul edilen denklik belgesine sahip olmaları gerekiyor.\nBaşvuru İçin Hangi Şartlar Aranacak?\nSağlık Bakanlığı tarafından yayımlanan ilana göre adaylardan 657 sayılı Devlet Memurları Kanunu’nun 48. maddesindeki genel şartların yanı sıra mesleki yeterliliklerini belgelemeleri istenecek.\nAdayların,\nİlanda belirtilen lisans programlarından mezun olması,\nYazılım, yazılım geliştirme, yazılım süreçlerinin yönetimi veya büyük ölçekli ağ sistemlerinin kurulumu ve yönetimi alanlarında en az 5 yıllık mesleki tecrübeye sahip olması,\nGüncel programlama dillerinden en az ikisini bildiğini belgelemesi,\nBilgisayar donanımı ve ağ güvenliği konusunda bilgi sahibi olması,\nErkek adayların askerlik şartlarını taşıması,\nBaşvuru yapılacak pozisyonun özel şartlarını sağlaması\ngerekecek.\nMesleki tecrübe hesaplanırken yalnızca lisans mezuniyetinden sonraki hizmet süreleri dikkate alınacak. Özel sektörde sigortalı olarak bilişim personeli statüsünde geçirilen ve belgelendirilen çalışma süreleri de kabul edilecek.\nSağlık Bakanlığı Yapay Zeka Uzmanı da Alacak\nİlanda yer alan pozisyonlardan biri de Kıdemli Yapay Zeka Uzmanı oldu.\nBu pozisyona başvuru yapacak adaylardan Python programlama diliyle kurumsal yazılım geliştirme, makine öğrenmesi ve derin öğrenme alanlarında deneyim sahibi olmaları istenecek.\nAyrıca adayların aşağıdaki alanlardan en az birinde proje geliştirmiş olması gerekiyor.\nDoğal dil işleme (NLP)\nBüyük dil modelleri (LLM)\nBilgi erişimiyle desteklenen üretim (RAG)\nBilgisayarlı görü (Computer Vision)\nYapay zeka modellerinin kullanıma alınması, veri analizi, veri tabanı yönetimi ve yazılım geliştirme süreçlerinde de teknik yeterlilik aranacak.\nDiğer Pozisyonlarda Aranan Özel Şartlar\nKıdemli Yazılım Uzmanı:\nMicrosoft .NET, .NET Core, mikroservis mimarisi, JavaScript, veri tabanları ve kurumsal yazılım geliştirme alanlarında tecrübe aranacak.\nKıdemli Sızma Testi Uzmanı:\nSiber güvenlik alanında en az 5 yıl çalışmış olmak ve kurumsal bilgi güvenliği, güvenlik testleri ve raporlama konularında deneyim sahibi olmak gerekecek.\nKıdemli Windows Sistem Uzmanı:\nWindows Server, Active Directory ve kurumsal sistem yönetimi alanlarında uzmanlık, en az 50 bin aktif kullanıcı yönetmiş olmak ve ilanda belirtilen sertifikalardan en az birine sahip olmak şartı aranacak.\nLinux Sistem Uzmanı:\nGenel şartlardaki 5 yıllık mesleki tecrübenin yanında Linux işletim sistemleri, kurumsal yedekleme ve veri merkezi süreçlerinde belirtilen alanlarda en az 3 yıllık deneyim istenecek.\nPersonel Maaşları Ne Kadar Olacak?\nSağlık Bakanlığı tarafından yayımlanan ilana göre 7 personel için aylık brüt sözleşme ücret tavanının 3 katına, 2 personel için ise 2 katına kadar ödeme yapılabilecek.\nÜcret katsayısı\nAlınacak personel\n3 katına kadar\n7\n2 katına kadar\n2\nToplam\n9\nBelirlenen katsayılar ödenebilecek en yüksek brüt sözleşme ücretini gösteriyor. Bakanlık, bu tutarların altında da sözleşme düzenleyebilecek.\nSözleşme ücreti dışında ek ödeme, fon veya fazla mesai ücreti gibi ilave ödemeler yapılmayacak.\nSağlık Bakanlığı Personel Alımı Başvuruları Ne Zaman?\nBaşvurular 17 Aralık 2026 tarihinde başlayacak ve\n4 Ocak 2027 Pazartesi günü saat 15.00’te\nsona erecek.\nAdaylar başvurularını e-Devlet üzerinden Kariyer Kapısı Kamu İşe Alım Platformu aracılığıyla gerçekleştirecek.\nŞahsen veya posta yoluyla yapılacak başvurular kabul edilmeyecek. Her aday yalnızca bir pozisyon için başvuru yapabilecek.\nSağlık Bakanlığı personel alımı başvuru ekranı için tıklayınız.\nBaşvuruda Hangi Belgeler İstenecek?\nBaşvuru sırasında adayların aşağıdaki belgeleri Kariyer Kapısı üzerinden sisteme yüklemeleri gerekecek.\nFotoğraflı özgeçmiş,\nVarsa 2025 veya 2026 KPSS sonuç belgesi,\nVarsa 17 Aralık 2021 ve sonrasında alınmış geçerli İngilizce YDS veya eş değer yabancı dil belgesi,\nMezuniyet belgesi,\nGerekiyorsa YÖK denklik belgesi,\nMesleki tecrübeyi gösteren barkodlu SGK hizmet dökümü,\nEn az iki programlama dili bilindiğini gösteren transkript veya sertifikalar,\nPozisyona göre istenilen mesleki sertifikalar,\nErkek adaylar için askerlik durum belgesi.\nBelgelerin sistemde ilgili başlıkların altına yüklenmesi gerekiyor. Yanlış belge alanına yükleme yapan adayların başvuruları geçersiz sayılacak.\nSağlık Bakanlığı fotoğraflı özgeçmiş formunu indirmek için tıklayınız.\nMülakata 45 Aday Çağrılacak\nBaşvuruların tamamlanmasının ardından her pozisyon için kontenjan sayısının beş katı kadar aday sözlü ve uygulamalı mülakata çağrılacak.\nPozisyon\nMülakat kontenjanı\nKıdemli Yazılım Uzmanı\n20\nKıdemli Yapay Zeka Uzmanı\n5\nKıdemli Sızma Testi Uzmanı\n5\nKıdemli Windows Sistem Uzmanı\n5\nLinux Sistem Uzmanı\n10\nToplam\n45\nSon sıradaki adayla eşit puana sahip olanların da mülakata kabul edilmesi nedeniyle bu sayı artabilecek.\nMülakata katılmaya hak kazanan adaylar 12 Ocak 2027 tarihinde Kariyer Kapısı üzerinden açıklanacak.\nİşe Alımda Uygulamalı Sınav Yüzde 70 Etkili Olacak\nSağlık Bakanlığı tarafından gerçekleştirilecek sözlü ve uygulamalı mülakatlar 20-29 Ocak 2027 tarihleri arasında Ankara Bilkent’teki Sağlık Bakanlığı Merkez Binasında yapılacak.\nAdaylar aynı gün içerisinde hem sözlü mülakata hem de bilgisayar başında uygulamalı sınava katılacak.\nNihai değerlendirmede;\nSözlü mülakat puanının yüzde 30’u,\nUygulamalı mülakat puanının yüzde 70’i\nesas alınacak.\nBaşarılı sayılmak için değerlendirme puanının en az 70 olması gerekecek. İşe alınacak adaylar mülakat başarı sıralamasına göre belirlenecek.\nSağlık Bakanlığı Personel Alımı Takvimi\nİşlem\nTarih\nBaşvuru başlangıcı\n17 Aralık 2026\nSon başvuru\n4 Ocak 2027\nSon başvuru saati\n15.00\nBaşvuruya itiraz için son tarih\n6 Ocak 2027\nMülakat listesinin açıklanması\n12 Ocak 2027\nSözlü ve uygulamalı mülakat\n20-29 Ocak 2027\nSağlık Bakanlığı personel alımlarından, yeni yayımlanan KPSS şartsız kamu ilanlarından ve başvuru sonuçlarından anında haberdar olmak için İşin Olsa’yı takip edebilir,\nmobil uygulamamızı ücretsiz indirebilirsiniz.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Teknisyen + alan/eğitim pozitif eşleşmesi bulunamadı",
+      "source": "https://www.isinolsa.com/sozlesmeli-personel-alimi/feed/",
+      "status": "rejected",
+      "title": "Sağlık Bakanlığı KPSS Şartsız Personel Alacak! 3 Katına Kadar Ücret Ödenecek",
+      "url": "https://www.isinolsa.com/saglik-bakanligi-kpss-sartsiz-personel-alacak-3-katina-kadar-ucret-odenecek/"
     },
     "https://www.isinolsa.com/saglik-bakanligi-kpss-tercih-nitelik-kodlari/": {
       "attempted_at": 1793289554.5874674,
