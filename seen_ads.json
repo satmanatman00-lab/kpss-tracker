@@ -565,12 +565,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/akdeniz-universitesi-3-surekli-isci-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/akharim-tasimacilik-1-temizlik-gorevlisi-alacak": {
-      "attempted_at": 1795791663.8342295,
-      "checked_at": 1795791663.8342295,
+      "attempted_at": 1797592812.477206,
+      "checked_at": 1797592812.477206,
       "feed_body": "Akharım Taşımacılık San. Tic. Ltd. Şti., 1 daimi temizlik görevlisi alımı yapacağını duyurdu. Başvurular 27 Kasım 2026 ile 2 Aralık 2026 tarihleri arasında kabul edilecektir. Son başvuru: 3 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Akharım Taşımacılık 1 temizlik görevlisi alacak",
@@ -1007,12 +1007,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/aralik-sydv-1-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/ardahan-il-ozel-idaresi-8-personel-alacak": {
-      "attempted_at": 1795791662.3419087,
-      "checked_at": 1795791662.3419087,
+      "attempted_at": 1797592809.9447389,
+      "checked_at": 1797592809.9447389,
       "feed_body": "Ardahan İl Özel İdaresi Personel Anonim Şirketi, 1 güvenlik görevlisi, 2 iş makinesi operatörü ve 5 beden işçisi olmak üzere toplam 8 geçici işçi alımı yapacaktır. Başvurular 27.11.2026 ile 03.12.2026 tarihleri arasında şahsen kabul edilecektir. Son başvuru: 3 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Ardahan İl Özel İdaresi 8 personel alacak",
@@ -1821,12 +1821,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/bel-pa-1-ozel-egitim-personeli-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/bel-pa-1-temizlik-personeli-alacak": {
-      "attempted_at": 1795791665.2294319,
-      "checked_at": 1795791665.2294319,
+      "attempted_at": 1797592814.7061944,
+      "checked_at": 1797592814.7061944,
       "feed_body": "BEL-PA Ankara A.Ş., 1 daimi temizlik personeli alımı yapacağını duyurdu. Başvurular 28 Kasım 2026 ile 29 Kasım 2026 tarihleri arasında e-posta yoluyla kabul edilecektir. Son başvuru: 29 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "BEL-PA 1 temizlik personeli alacak",
@@ -1903,6 +1903,18 @@
       "status": "rejected",
       "title": "BEL-PA ANKARA EĞİT.SAĞ.HİZ.İNŞ.ENERJİ GIDA TEM.İTH.İHR.TİC.A.Ş – son belpa",
       "url": "https://devlet.tc/tr/kamu-ilanlari/bel-pa-ankara-egitsaghizinsenerji-gida-temithihrticas-son-belpa"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/bel-pa-sofor-ve-veteriner-hekim-alacak": {
+      "attempted_at": 1797592769.5442839,
+      "checked_at": 1797592769.5442839,
+      "feed_body": "BEL-PA’nın daimi şoför ve veteriner hekim kadroları için başvurular yalnızca e-postayla alınıyor. İki kadronun eğitim ve yaş koşulları farklı. Son başvuru: 19 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "BEL-PA şoför ve veteriner hekim alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/bel-pa-sofor-ve-veteriner-hekim-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/belbim-1-hukuk-isleri-uzmani-alacak": {
       "attempted_at": 1796185514.5824738,
@@ -2275,8 +2287,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/beykoz-universitesi-akademik-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/beylikduzu-belediyesi-10-beden-iscisi-alacak": {
-      "attempted_at": 1795791658.1033394,
-      "checked_at": 1795791658.1033394,
+      "attempted_at": 1797592803.6619422,
+      "checked_at": 1797592803.6619422,
       "feed_body": "Beylikdüzü Belediyesi Personel A.Ş., daimi statüde görevlendirilmek üzere 10 beden işçisi alımı yapacağını duyurdu. Başvurular 1-31 Aralık 2026 tarihleri arasında e-posta yoluyla kabul edilecek. Son başvuru: 31 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -3282,6 +3294,18 @@
       "title": "Çameli Belediyesi 1 büro personeli alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/cameli-belediyesi-1-buro-personeli-alacak"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/camlidere-sydv-3-gecici-temizlik-iscisi-alacak": {
+      "attempted_at": 1797592773.1190345,
+      "checked_at": 1797592773.1190345,
+      "feed_body": "Çamlıdere’de yaşlı ve engelli vatandaşların evlerinde çalışacak temizlik işçileri için başvuru koşulları arasında ilçede ikamet ve Yaşlı Bakım Sertifikası bulunuyor. Son başvuru: 28 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Çamlıdere SYDV 3 geçici temizlik işçisi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/camlidere-sydv-3-gecici-temizlik-iscisi-alacak"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/canakkale-can-koylere-hizmet-goturme-birligi-1-personel-alacak": {
       "attempted_at": 1795884738.3735127,
       "checked_at": 1795884738.3735127,
@@ -3448,6 +3472,18 @@
       "title": "Çankaya Belediyesi Personel A.Ş. (ÇANPAŞ) 15 personel alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/cankaya-belediyesi-personel-as-canpas-15-personel-alacak"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/cankaya-sydv-14-gecici-temizlik-gorevlisi-alacak": {
+      "attempted_at": 1797592771.3140514,
+      "checked_at": 1797592771.3140514,
+      "feed_body": "Vefa- Yaşlı Evde Bakım Programı için başvurular şahsen alınacak. Form, Çankaya’da ikameti tercih olarak belirtirken başvuru belgeleri arasında ilçede ikamet belgesini de sayıyor. Son başvuru: 25 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Çankaya SYDV 14 geçici temizlik görevlisi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/cankaya-sydv-14-gecici-temizlik-gorevlisi-alacak"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/cankiri-karatekin-universitesi-40-ogretim-uyesi-alacak": {
       "attempted_at": 1795884767.7997453,
       "checked_at": 1795884767.7997453,
@@ -3469,6 +3505,30 @@
       "status": "rejected",
       "title": "Çankırı Karatekin Üniversitesi Rektörlüğünden",
       "url": "https://devlet.tc/tr/kamu-ilanlari/cankiri-karatekin-universitesi-rektorlugunden"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/cankiri-merkez-sydv-1-bakim-ve-temizlik-iscisi-alacak": {
+      "attempted_at": 1797592764.3769107,
+      "checked_at": 1797592764.3769107,
+      "feed_body": "Çankırı Merkez SYDV, evde bakım ve temizlik hizmetleri için geçici işçi alımı açtı. Evraklar şahsen teslim edilecek, aday noter kurasıyla belirlenecek. Son başvuru: 25 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Çankırı Merkez SYDV 1 bakım ve temizlik işçisi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/cankiri-merkez-sydv-1-bakim-ve-temizlik-iscisi-alacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/cankiri-merkez-sydv-2-gecici-isci-alimi-icin-ilan-acti": {
+      "attempted_at": 1797592762.2458782,
+      "checked_at": 1797592762.2458782,
+      "feed_body": "Çankırı Merkez SYDV, ev temizliği ve kişisel bakım görevleri için başvuruları şahsen alacak. Başvuru şartlarını taşıyan adaylar noter kurasına katılacak. Son başvuru: 25 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Çankırı Merkez SYDV 2 geçici işçi alımı için ilan açtı",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/cankiri-merkez-sydv-2-gecici-isci-alimi-icin-ilan-acti"
     },
     "https://devlet.tc/tr/kamu-ilanlari/cantur-1-operator-alacak": {
       "attempted_at": 1795923859.423038,
@@ -3709,6 +3769,18 @@
       "status": "rejected",
       "title": "Çemişgezek Belediyesi 2 beden işçisi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/cemisgezek-belediyesi-2-beden-iscisi-alacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/cemisgezek-belediyesi-2-feribot-kaptani-alacak": {
+      "attempted_at": 1797592787.3302138,
+      "checked_at": 1797592787.3302138,
+      "feed_body": "Çemişgezek Feribotu'nda daimi çalışmak isteyen kaptanlar için başvuru ve görüşme takvimi açıklandı. İlanda ikamet ve mesleki belge şartları yer alıyor. Son başvuru: 23 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Çemişgezek Belediyesi 2 feribot kaptanı alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/cemisgezek-belediyesi-2-feribot-kaptani-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/cepni-kasabasi-ltd-sti-1-buro-personeli-alacak": {
       "attempted_at": 1796563488.2868943,
@@ -4814,6 +4886,18 @@
       "title": "Ejder Kayak Merkezleri A.Ş. geçici işçi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/ejder-kayak-merkezleri-as-gecici-isci-alacak"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/ejder-kayak-merkezleri-as-gecici-isci-alacak-2": {
+      "attempted_at": 1797592780.2269855,
+      "checked_at": 1797592780.2269855,
+      "feed_body": "Palandöken’deki geçici işçi alımında eğitim, deneyim ve askerlik şartları göreve göre değişiyor. Temizlik Görevlisi mülakatı diğer görevlerden farklı saatte. Son başvuru: 19 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Ejder Kayak Merkezleri A.Ş. geçici işçi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/ejder-kayak-merkezleri-as-gecici-isci-alacak-2"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/elazig-il-ozel-idaresi-3-sozlesmeli-personel-alacak": {
       "attempted_at": 1797001163.9711776,
       "checked_at": 1797001163.9711776,
@@ -5245,6 +5329,18 @@
       "status": "rejected",
       "title": "Erzurum Teknik Üniversitesi 7 öğretim elemanı alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/erzurum-teknik-universitesi-7-ogretim-elemani-alacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/esbey-insaat-1-kepce-operatoru-alacak": {
+      "attempted_at": 1797592776.649011,
+      "checked_at": 1797592776.649011,
+      "feed_body": "Denizli’nin Beyağaç ilçesindeki daimi Kepçe Operatörü alımında deneyim şartı aranmıyor. İlan formunda mezuniyet koşulu, istenen belgeler ve görüşme saatleri yer alıyor. Son başvuru: 23 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Esbey İnşaat 1 Kepçe Operatörü alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/esbey-insaat-1-kepce-operatoru-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/esbey-insaat-maden-4-personel-alacak": {
       "attempted_at": 1795958421.7724574,
@@ -5786,6 +5882,30 @@
       "title": "ezine 22 eylül destek turizm 2 daimi işçi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/ezine-22-eylul-destek-turizm-2-daimi-isci-alacak"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/ezine-22-eylul-destek-turizm-daimi-isci-alacak": {
+      "attempted_at": 1797592760.4746325,
+      "checked_at": 1797592760.4746325,
+      "feed_body": "Ezine 22 Eylül Destek Turizm, bilgi işlem ve engelli temizlik işçisi kadroları için başvuruları e-postayla alacak. Görüşme saatleri kadroya göre değişiyor. Son başvuru: 30 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Ezine 22 Eylül Destek Turizm daimi işçi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/ezine-22-eylul-destek-turizm-daimi-isci-alacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/ezine-22-eylul-destek-turizm-daimi-isci-alacak-2": {
+      "attempted_at": 1797592758.5883143,
+      "checked_at": 1797592758.5883143,
+      "feed_body": "Ezine’de temizlik görevlisi ve çöp kamyonu sürücüsü alımı için başvurular e-postayla alınacak. Adayların ilçede ikamet etmesi ve en az lise mezunu olması gerekiyor. Son başvuru: 20 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Ezine 22 Eylül Destek Turizm daimi işçi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/ezine-22-eylul-destek-turizm-daimi-isci-alacak-2"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/fatsa-ogretmenevi-ve-aksam-sanat-okulu-mudurlugu-1-cay-ocagi-elemani-alacak": {
       "attempted_at": 1795791682.6148148,
       "checked_at": 1795791682.6148148,
@@ -6218,6 +6338,18 @@
       "title": "gölaş gölcük 4 personel alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/golas-golcuk-4-personel-alacak"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/golbelde-imar-insaat-egirdirde-isci-alacak": {
+      "attempted_at": 1797592781.9984908,
+      "checked_at": 1797592781.9984908,
+      "feed_body": "Son başvuru: 21 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Gölbelde İmar İnşaat Eğirdir’de işçi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/golbelde-imar-insaat-egirdirde-isci-alacak"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/golebel-insaat-1-temizlik-iscisi-alacak": {
       "attempted_at": 1797120136.4113543,
       "checked_at": 1797120136.4113543,
@@ -6289,6 +6421,18 @@
       "status": "rejected",
       "title": "Gölova Belediyesi 1 Harita Teknikeri alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/golova-belediyesi-1-harita-teknikeri-alacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/golova-sosyal-yardimlasma-vakfi-2-isci-alacak": {
+      "attempted_at": 1797592767.735844,
+      "checked_at": 1797592767.735844,
+      "feed_body": "Gölova’da evde yaşlı bakım hizmetleri ve temizlik için geçici işçi alınacak. İlanda ikamet ve yaş şartları, başvuru belgeleri ve görüşme bildirimi yer alıyor. Son başvuru: 25 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Gölova Sosyal Yardımlaşma Vakfı 2 işçi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/golova-sosyal-yardimlasma-vakfi-2-isci-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/gomec-belediyesi-1-beden-iscisi-alacak": {
       "attempted_at": 1796480355.3963816,
@@ -6457,6 +6601,18 @@
       "status": "rejected",
       "title": "Güroymak Belediyesi 1 veteriner hekim alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/guroymak-belediyesi-1-veteriner-hekim-alacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/guroymak-belediyesi-sirketi-1-veteriner-hekim-alacak": {
+      "attempted_at": 1797592757.7067187,
+      "checked_at": 1797592757.7067187,
+      "feed_body": "Güroymak Belediyesi şirketinin geçici Veteriner Hekim ilanında ilçe ikameti şartı aranıyor. Başvurular Güroymak Belediye Başkanlığına yapılacak. Son başvuru: 18 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Güroymak Belediyesi şirketi 1 veteriner hekim alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/guroymak-belediyesi-sirketi-1-veteriner-hekim-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/hacettepe-universitesi-3-bilisim-personeli-alacak": {
       "attempted_at": 1797408098.955112,
@@ -7500,6 +7656,18 @@
       "title": "İSPER A.Ş. 8 personel alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/isper-as-8-personel-alacak"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/isper-as-uzman-ve-kidemli-uzman-alacak": {
+      "attempted_at": 1797592783.7657518,
+      "checked_at": 1797592783.7657518,
+      "feed_body": "İstanbul genelindeki daimi uzman ve kıdemli uzman pozisyonları için eğitim şartı aynı. İlan formları, iki pozisyonun görevlerini ayrı ayrı açıklıyor. Son başvuru: 20 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "İSPER A.Ş. uzman ve kıdemli uzman alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/isper-as-uzman-ve-kidemli-uzman-alacak"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/isper-istanbul-personel-yonetim-as-1-organizasyonel-gelisim-uzmani-alacak": {
       "attempted_at": 1797536615.8445494,
       "checked_at": 1797536615.8445494,
@@ -8460,6 +8628,18 @@
       "title": "İzmir Kâtip Çelebi Üniversitesi 19 öğretim üyesi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/izmir-katip-celebi-universitesi-19-ogretim-uyesi-alacak"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/izmir-metro-as-daimi-isci-alacak": {
+      "attempted_at": 1797592785.5234518,
+      "checked_at": 1797592785.5234518,
+      "feed_body": "İzmir Metro A.Ş., mühendislik, bakım onarım ve tren sürücülüğü için başvuruları e-postayla alacak. Deneyim ve mezuniyet koşulları kadroya göre değişiyor. Son başvuru: 24 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "İzmir Metro A.Ş. daimi işçi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/izmir-metro-as-daimi-isci-alacak"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/izmir-yuksek-teknoloji-enstitusu-9-akademik-personel-alacak": {
       "attempted_at": 1796423402.5048537,
       "checked_at": 1796423402.5048537,
@@ -9190,6 +9370,18 @@
       "title": "Kavak İmar Turizm 2 temizlik personeli alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/kavak-imar-turizm-2-temizlik-personeli-alacak"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/kavak-ogretmenevi-ve-aso-mudurlugu-2-isci-alacak": {
+      "attempted_at": 1797592765.996193,
+      "checked_at": 1797592765.996193,
+      "feed_body": "Kavak Öğretmenevi ve ASO Müdürlüğünün işçi alımında pozisyonların çalışma niteliği, yaş aralığı ve adaylardan istenen mesleki belge farklılık gösteriyor. Son başvuru: 18 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Kavak Öğretmenevi ve ASO Müdürlüğü 2 işçi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/kavak-ogretmenevi-ve-aso-mudurlugu-2-isci-alacak"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/kavaklidere-belediyesi-7-personel-alacak": {
       "attempted_at": 1796185507.748437,
       "checked_at": 1796185507.748437,
@@ -9287,12 +9479,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/kaytazdere-belde-turizm-1-beden-iscisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/kaytazdere-belde-turizm-1-beden-iscisi-alacak-2": {
-      "attempted_at": 1795791660.9093835,
-      "checked_at": 1795791660.9093835,
+      "attempted_at": 1797592807.7795517,
+      "checked_at": 1797592807.7795517,
       "feed_body": "Kaytazdere Belde Turizm ve İnşaat Sanayi Ticaret Ltd.Şti., 1 beden işçisi alımı yapacaktır. Başvurular 30 Kasım 2026 ile 1 Aralık 2026 tarihleri arasında kabul edilecektir. Son başvuru: 1 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Kaytazdere Belde Turizm 1 beden işçisi alacak",
@@ -9835,12 +10027,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/konyaalti-sosyal-yardimlasma-ve-dayanisma-vakfi-2-isci-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/konyaalti-sydv-1-gecici-sofor-alacak": {
-      "attempted_at": 1795791666.6343555,
-      "checked_at": 1795791666.6343555,
+      "attempted_at": 1797592817.203936,
+      "checked_at": 1797592817.203936,
       "feed_body": "Konyaaltı Kaymakamlığı Sosyal Yardımlaşma ve Dayanışma Vakfı, 9 ay süreyle görevlendirilmek üzere 1 şoför alımı yapacaktır. Başvurular 27-29 Kasım 2026 tarihleri arasında şahsen yapılacaktır. Son başvuru: 29 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Konyaaltı SYDV 1 geçici şoför alacak",
@@ -10786,6 +10978,18 @@
       "title": "Merkezefendi Temizlik A.Ş 11 personel alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/merkezefendi-temizlik-as-11-personel-alacak"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/merkezefendi-temizlik-as-isci-alacak": {
+      "attempted_at": 1797592774.8688202,
+      "checked_at": 1797592774.8688202,
+      "feed_body": "Merkezefendi’de beden işçisi ve çöp kamyonu şoförü alımı için başvurular e-postayla alınacak. İlanda ikamet, deneyim ve sahada çalışma şartları yer alıyor. Son başvuru: 23 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Merkezefendi Temizlik A.Ş. işçi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/merkezefendi-temizlik-as-isci-alacak"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/merkezefendi-temulasticas-1-ozel-guvenlik-alacak": {
       "attempted_at": 1796656308.192319,
       "checked_at": 1796656308.192319,
@@ -11087,12 +11291,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/metropol-imar-as-3-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/mezitli-tarim-4-personel-alacak": {
-      "attempted_at": 1795791655.0500917,
-      "checked_at": 1795791655.0500917,
+      "attempted_at": 1797592798.7053165,
+      "checked_at": 1797592798.7053165,
       "feed_body": "Son başvuru: 29 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Mezitli Tarım 4 personel alacak",
@@ -11999,12 +12203,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/ordu-universitesi-37-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/oren-ordu-2-bekci-alacak": {
-      "attempted_at": 1795791669.6247826,
-      "checked_at": 1795791669.6247826,
+      "attempted_at": 1797592821.6290765,
+      "checked_at": 1797592821.6290765,
       "feed_body": "Oren Ordu Çevre Enerji San. ve Tic. A.Ş., daimi statüde görevlendirilmek üzere 2 bekçi alımı yapacağını duyurdu. Başvurular 29 Kasım 2026 tarihine kadar e-posta yoluyla kabul edilecek. Son başvuru: 29 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Oren Ordu 2 bekçi alacak",
@@ -12379,12 +12583,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/palandoken-as-1-sekreter-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/palandoken-belediyesi-31-beden-iscisi-alacak": {
-      "attempted_at": 1795791668.0505893,
-      "checked_at": 1795791668.0505893,
+      "attempted_at": 1797592818.9218621,
+      "checked_at": 1797592818.9218621,
       "feed_body": "Palandöken Belediyesi Personel AŞ, Erzurum'da görevlendirilmek üzere 31 geçici beden işçisi alımı yapacaktır. Başvurular 27.11.2026-30.11.2026 tarihleri arasında şahsen kabul edilecektir. Son başvuru: 30 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Palandöken Belediyesi 31 beden işçisi alacak",
@@ -13648,6 +13852,18 @@
       "title": "Selçuk SYDV 1 yardımcı hizmetli alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/selcuk-sydv-1-yardimci-hizmetli-alacak"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/selcuklu-sydv-1-evde-bakim-elemani-alacak": {
+      "attempted_at": 1797592790.9077168,
+      "checked_at": 1797592790.9077168,
+      "feed_body": "Selçuklu SYDV, VEFA için geçici personel alacak. İlanda hizmet bölgesinde ikamet tercih sebebi olarak yer alırken, başvurular vakıf bürosunda şahsen alınacak. Son başvuru: 18 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Selçuklu SYDV 1 evde bakım elemanı alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/selcuklu-sydv-1-evde-bakim-elemani-alacak"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/selinus-insaat-1-idari-buro-gorevlisi-alacak": {
       "attempted_at": 1796834010.1834197,
       "checked_at": 1796834010.1834197,
@@ -13685,12 +13901,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/seltas-ins-3-temizlik-beden-iscisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/senkayam-tarim-1-kamyon-soforu-alacak": {
-      "attempted_at": 1795791670.997026,
-      "checked_at": 1795791670.997026,
+      "attempted_at": 1797592823.3813424,
+      "checked_at": 1797592823.3813424,
       "feed_body": "Şenkayam Tarım Turizm İnş.Taah. San.Tic.Ltd.Şti., Erzurum Şenkaya'da görevlendirmek üzere 1 geçici kamyon şoförü alımı yapacağını duyurdu. Son başvuru: 1 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Şenkayam Tarım 1 kamyon şoförü alacak",
@@ -14584,6 +14800,18 @@
       "title": "TCDD İşletmesi Genel Müdürlüğü 67 işçi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/tcdd-isletmesi-genel-mudurlugu-67-isci-alacak"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/tcdd-isletmesi-genel-mudurlugu-77-surekli-isci-alacak": {
+      "attempted_at": 1797592778.4319866,
+      "checked_at": 1797592778.4319866,
+      "feed_body": "Tren teşkil işçisi ve istasyon operasyon işçisi kadroları için başvurular İŞKUR üzerinden alınacak. Özel şartlar ve istenen belgeler kurumun sitesinde yayımlanacak. Son başvuru: 25 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "TCDD İşletmesi Genel Müdürlüğü 77 sürekli işçi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/tcdd-isletmesi-genel-mudurlugu-77-surekli-isci-alacak"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/ted-universitesi-2-doktor-ogretim-uyesi-alacak": {
       "attempted_at": 1796185545.7886,
       "checked_at": 1796185545.7886,
@@ -15065,12 +15293,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/turkiye-turizm-tanitim-ve-gelistirme-ajansi-13-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/turkiye-ulusal-gozlemevleri-1-arastirmaci-alacak": {
-      "attempted_at": 1795791653.5380917,
-      "checked_at": 1795791653.5380917,
+      "attempted_at": 1797592796.9812787,
+      "checked_at": 1797592796.9812787,
       "feed_body": "Türkiye Ulusal Gözlemevleri, Erzurum'da görevlendirilmek üzere 1 araştırmacı (astronom) alımı yapacaktır. Başvurular 27.11.2026 ile 11.12.2026 tarihleri arasında kabul edilecektir. Son başvuru: 11 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Türkiye Ulusal Gözlemevleri 1 araştırmacı alacak",
@@ -15089,12 +15317,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/turkiye-ulusal-gozlemevleri-1-insaat-muhendisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/turkiye-ulusal-gozlemevleri-1-makine-teknikeri-alacak": {
-      "attempted_at": 1795791651.9899087,
-      "checked_at": 1795791651.9899087,
+      "attempted_at": 1797592794.4697087,
+      "checked_at": 1797592794.4697087,
       "feed_body": "Türkiye Ulusal Gözlemevleri, Erzurum'da görevlendirmek üzere 1 daimi makine teknikeri alımı yapacaktır. Başvurular 27.11.2026 ile 11.12.2026 tarihleri arasında kabul edilecektir. Son başvuru: 11 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Türkiye Ulusal Gözlemevleri 1 makine teknikeri alacak",
@@ -15253,6 +15481,18 @@
       "status": "rejected",
       "title": "Ulusal Staj Programı’na başvuru süresi uzatıldı",
       "url": "https://devlet.tc/tr/kamu-ilanlari/ulusal-staj-programina-basvuru-suresi-uzatildi"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/ulusal-staj-programinda-basvuru-suresi-uzatildi": {
+      "attempted_at": 1797592789.1566846,
+      "checked_at": 1797592789.1566846,
+      "feed_body": "Yükseköğretim öğrencilerine yönelik Ulusal Staj Programı'nın 2027 yılı başvuru takvimi değişti. Duyuruda son başvuru günü ve saati belirtildi. Son başvuru: 11 Ocak 2027.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: Staj ve Burs",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Ulusal Staj Programı'nda başvuru süresi uzatıldı",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/ulusal-staj-programinda-basvuru-suresi-uzatildi"
     },
     "https://devlet.tc/tr/kamu-ilanlari/umraniye-belediyesi-personel-as-4-buro-elemani-alacak": {
       "attempted_at": 1795884710.3978357,
@@ -15471,12 +15711,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/vergi-denetim-kurulu-100-mufettis-yardimcisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/vezir-imar-enerji-1-engelli-buro-elemani-alacak": {
-      "attempted_at": 1795791659.5068262,
-      "checked_at": 1795791659.5068262,
+      "attempted_at": 1797592805.4141707,
+      "checked_at": 1797592805.4141707,
       "feed_body": "Vezir İmar Enerji Personel Hizmetleri Ltd. Şti, Vezirköprü'de görevlendirilmek üzere 1 engelli büro elemanı alımı yapacağını duyurdu. Son başvuru: 27 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Vezir İmar Enerji 1 engelli büro elemanı alacak",
@@ -15579,12 +15819,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/yeditepe-universitesi-8-ogretim-uyesi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/yeditepe-yapi-1-buro-personeli-alacak": {
-      "attempted_at": 1795791656.5755656,
-      "checked_at": 1795791656.5755656,
+      "attempted_at": 1797592800.9781766,
+      "checked_at": 1797592800.9781766,
       "feed_body": "Yeditepe Yapı Danışmanlık İnş. San. Tic. A.Ş., Çekmeköy'de görevlendirilmek üzere 1 daimi büro personeli alımı yapacağını duyurdu. Başvurular 27.11.2026 ile 29.11.2026 tarihleri arasında e-posta yoluyla kabul edilecektir. Son başvuru: 29 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Yeditepe Yapı 1 büro personeli alacak",
@@ -15973,6 +16213,18 @@
       "status": "rejected",
       "title": "Yumurtalık Belediyesi 5 beden işçisi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/yumurtalik-belediyesi-5-beden-iscisi-alacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/yunak-belediyesi-personel-hizmetleri-isci-alacak": {
+      "attempted_at": 1797592792.6868615,
+      "checked_at": 1797592792.6868615,
+      "feed_body": "Yunak Belediyesi Personel Hizmetleri, daimi işçi alımı için şahsen başvuru kabul ediyor. Yaş şartı ve ortak listeye eklenen belgeler kadroya göre değişiyor. Son başvuru: 19 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Yunak Belediyesi Personel Hizmetleri işçi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/yunak-belediyesi-personel-hizmetleri-isci-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/yuntas-akaryakit-27-personel-alacak": {
       "attempted_at": 1795906047.2552013,
