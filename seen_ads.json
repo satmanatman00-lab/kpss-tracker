@@ -995,14 +995,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/ankara-haci-bayram-veli-universitesi-7-ogretim-elemani-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/ankara-kalkinma-ajansi-2-personel-alacak": {
-      "attempted_at": 1796480312.7322319,
-      "checked_at": 1796480312.7322319,
+      "attempted_at": 1798005349.602107,
+      "checked_at": 1798005349.602107,
       "feed_body": "Ankara Kalkınma Ajansı, 1 Uzman ve 1 Destek Personeli (Büro Görevlisi) alımı yapacaktır. Başvurular 25.12.2026-11.01.2027 tarihleri arasında Kariyer Kapısı üzerinden elektronik ortamda gerçekleştirilecektir. Son başvuru: 11 Ocak 2027.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Teknisyen + alan/eğitim pozitif eşleşmesi bulunamadı",
+      "rejection_reason": "Eksik PDF/RSS içeriği; sonraki tur yeniden denenecek",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "rejected",
+      "status": "pending",
       "title": "Ankara Kalkınma Ajansı 2 personel alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/ankara-kalkinma-ajansi-2-personel-alacak"
     },
@@ -1628,6 +1628,18 @@
       "title": "Balıkesir Toplu Taşıma A.Ş. daimi işçi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/balikesir-toplu-tasima-as-daimi-isci-alacak"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/balikesir-universitesi-2-guvenlik-gorevlisi-alacak": {
+      "attempted_at": 1798005336.283352,
+      "checked_at": 1798005336.283352,
+      "feed_body": "Üniversite hastanesindeki sözleşmeli kadro için önlisans mezunları başvurabilecek. Yerleştirmede yazılı veya sözlü sınav yerine KPSS puan sıralaması kullanılacak. Son başvuru: 6 Ocak 2027.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Teknisyen + alan/eğitim pozitif eşleşmesi bulunamadı",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Balıkesir Üniversitesi 2 güvenlik görevlisi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/balikesir-universitesi-2-guvenlik-gorevlisi-alacak"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/balikesir-universitesi-34-personel-alacak": {
       "attempted_at": 1797468932.2967155,
       "checked_at": 1797468932.2967155,
@@ -2061,8 +2073,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/bel-pa-10-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/bel-pa-3-personel-alimi-yapacak": {
-      "attempted_at": 1796480324.0887318,
-      "checked_at": 1796480324.0887318,
+      "attempted_at": 1798005370.7639127,
+      "checked_at": 1798005370.7639127,
       "feed_body": "BEL-PA, daimi statüde 2 temizlik personeli ve 1 usta (aşçı yardımcısı) olmak üzere toplam 3 personel alımı yapacaktır. Başvurular 18.11.2026-19.11.2026 tarihleri arasında e-posta yoluyla kabul edilecektir. Son başvuru: 19 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -2145,8 +2157,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/belde-as-1-buro-personeli-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/belde-as-1-muhendis-alacak": {
-      "attempted_at": 1796480350.7961955,
-      "checked_at": 1796480350.7961955,
+      "attempted_at": 1798005396.620883,
+      "checked_at": 1798005396.620883,
       "feed_body": "BELDE A.Ş., Kocaeli il sınırlarında görevlendirilmek üzere 1 daimi mühendis alımı yapacaktır. Başvurular 16.11.2026 ile 18.11.2026 tarihleri arasında www.beldeas.com adresi üzerinden çevrim içi olarak gerçekleştirilecektir. Son başvuru: 19 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -2347,8 +2359,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/besot-manisa-1-dil-ve-konusma-terapisti-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/besot-manisa-1-ic-mekan-temizlik-iscisi-alacak": {
-      "attempted_at": 1796480333.65721,
-      "checked_at": 1796480333.65721,
+      "attempted_at": 1798005380.6884236,
+      "checked_at": 1798005380.6884236,
       "feed_body": "BESOT Manisa A.Ş., daimi statüde 1 iç mekan temizlik işçisi alımı yapacağını duyurdu. Başvurular 18.11.2026 tarihinde e-posta yoluyla kabul edilecektir. Son başvuru: 18 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -2563,8 +2575,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/beytas-1-vidanjor-personeli-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/beytas-4-personel-alacak": {
-      "attempted_at": 1796480331.9703088,
-      "checked_at": 1796480331.9703088,
+      "attempted_at": 1798005378.9544697,
+      "checked_at": 1798005378.9544697,
       "feed_body": "Beytaş Beykoz Belediyesi Halk Pazarı İşletmeleri San. ve Tic. A.Ş., 1 harita teknikeri, 2 vidanjör personeli ve 1 grafiker olmak üzere toplam 4 daimi işçi alımı yapacaktır. Son başvuru: 17 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -2839,8 +2851,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/bogazkale-sydv-3-temizlik-gorevlisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/bol-tur-1-asci-alacak": {
-      "attempted_at": 1796480342.9076107,
-      "checked_at": 1796480342.9076107,
+      "attempted_at": 1798005388.3090649,
+      "checked_at": 1798005388.3090649,
       "feed_body": "BOL TUR TURİZM ORGANİZASYON TİC. VE SAN. A.Ş., Bolu'da görevlendirmek üzere 1 daimi aşçı alımı yapacağını duyurdu. Başvurular 16-23 Kasım 2026 tarihleri arasında kabul edilecektir. Son başvuru: 23 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -2959,8 +2971,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/bolu-solmaz-ahmet-baysal-ogretmenevi-1-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/boluyu-seviyorum-personel-as-1-insaat-teknikeri-alacak": {
-      "attempted_at": 1796480340.5904467,
-      "checked_at": 1796480340.5904467,
+      "attempted_at": 1798005386.726298,
+      "checked_at": 1798005386.726298,
       "feed_body": "Boluyu Seviyorum Personel A.Ş., 1 inşaat teknikeri alımı yapacaktır. Başvurular 16.11.2026 ile 18.11.2026 tarihleri arasında Bolu Belediye Başkanlığına şahsen yapılacaktır. Son başvuru: 18 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -3223,8 +3235,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/burdur-cavdir-temizlik-hizmetleri-7-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/burdur-mehmet-akif-ersoy-ogretmenevi-2-isci-alacak": {
-      "attempted_at": 1796480325.5849123,
-      "checked_at": 1796480325.5849123,
+      "attempted_at": 1798005372.6297984,
+      "checked_at": 1798005372.6297984,
       "feed_body": "Burdur Mehmet Akif Ersoy Öğretmenevi ve ASO İktisadi İşletmesi, bulaşıkhane görevlisi pozisyonunda 2 geçici personel alımı yapacak. Başvurular 22 Kasım 2026 tarihine kadar şahsen kabul edilecektir. Son başvuru: 22 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -3367,8 +3379,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/bursa-yenisehir-belediyesi-1-beden-iscisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/bursa-yenisehir-belediyesi-1-beden-iscisi-alacak-2": {
-      "attempted_at": 1796480344.571788,
-      "checked_at": 1796480344.571788,
+      "attempted_at": 1798005390.6354237,
+      "checked_at": 1798005390.6354237,
       "feed_body": "Bursa Yenişehir Belediyesi Personel Hizmetleri Ltd. Şti., 1 beden işçisi alımı yapacaktır. Başvurular 16.11.2026 ile 18.11.2026 tarihleri arasında şahsen yapılacaktır. Son başvuru: 18 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -3963,8 +3975,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/caybel-imar-insaat-1-ambardepo-gorevlisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/caycuma-koylere-hizmet-goturme-birligi-2-isci-alacak": {
-      "attempted_at": 1796444414.271018,
-      "checked_at": 1796444414.271018,
+      "attempted_at": 1798005347.3550127,
+      "checked_at": 1798005347.3550127,
       "feed_body": "Zonguldak Çaycuma Köylere Hizmet Götürme Birliği, KÖYDES projelerinde görevlendirmek üzere 1 Ekskavatör+Kanal Kazıcı Operatörü ve 1 Greyder Operatörü olmak üzere toplam 2 geçici işçi alımı yapacak. Son başvuru: 23 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -6039,8 +6051,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/espark-eskisehir-1-beden-iscisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/espark-eskisehir-1-beden-iscisi-alacak-2": {
-      "attempted_at": 1796480346.9184968,
-      "checked_at": 1796480346.9184968,
+      "attempted_at": 1798005392.7393305,
+      "checked_at": 1798005392.7393305,
       "feed_body": "ESPARK Eskişehir Park Bahçe Peyzaj Temizlik A.Ş., 1 daimi beden işçisi alımı yapacaktır. Başvurular 17.11.2026 ile 19.11.2026 tarihleri arasında e-posta yoluyla kabul edilecektir. Son başvuru: 20 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -6051,8 +6063,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/espark-eskisehir-1-beden-iscisi-alacak-2"
     },
     "https://devlet.tc/tr/kamu-ilanlari/espark-eskisehir-1-beden-iscisi-alacak-3": {
-      "attempted_at": 1796480329.6437187,
-      "checked_at": 1796480329.6437187,
+      "attempted_at": 1798005377.1845741,
+      "checked_at": 1798005377.1845741,
       "feed_body": "Espark Eskişehir Park Bahçe Peyzaj Temizlik A.Ş., 1 daimi beden işçisi alımı yapacağını duyurdu. Başvurular 18-20 Kasım 2026 tarihleri arasında e-posta yoluyla kabul edilecektir. Son başvuru: 21 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -6219,8 +6231,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/etimkent-as-4-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/etimkent-as-6-personel-alacak": {
-      "attempted_at": 1796480353.4123096,
-      "checked_at": 1796480353.4123096,
+      "attempted_at": 1798005399.1199858,
+      "checked_at": 1798005399.1199858,
       "feed_body": "Son başvuru: 26 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -6555,8 +6567,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/gazi-imar-insaat-1-buro-personeli-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/gazi-imar-insaat-1-garson-alacak": {
-      "attempted_at": 1796444412.2602708,
-      "checked_at": 1796444412.2602708,
+      "attempted_at": 1798005345.1220098,
+      "checked_at": 1798005345.1220098,
       "feed_body": "Gazi İmar İnşaat Özel Eğitim ve Sağlık Hizmetleri Unlu Mamüller Taah. San. Tic. Ltd. Şti., Samsun'da görevlendirilmek üzere 1 geçici garson alımı yapacağını duyurdu. Son başvuru: 18 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -6771,8 +6783,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/genc-bel-personel-as-2-sofor-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/gerede-belediyesi-1-zabita-memuru-alacak": {
-      "attempted_at": 1796480317.9477072,
-      "checked_at": 1796480317.9477072,
+      "attempted_at": 1798005367.5023801,
+      "checked_at": 1798005367.5023801,
       "feed_body": "Gerede Belediye Başkanlığı, ortaöğretim mezunu 1 zabıta memuru alımı yapacaktır. Başvurular 06/01/2027 ile 08/01/2027 tarihleri arasında şahsen yapılacaktır. Son başvuru: 8 Ocak 2027.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -6999,8 +7011,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/golpazari-sydv-1-temizlik-gorevlisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/gomec-belediyesi-1-beden-iscisi-alacak": {
-      "attempted_at": 1796480355.3963816,
-      "checked_at": 1796480355.3963816,
+      "attempted_at": 1798005400.8730803,
+      "checked_at": 1798005400.8730803,
       "feed_body": "Gömeç Belediyesi Personel Limited Şirketi, 1 beden işçisi alımı yapacağını duyurdu. Başvurular 27 Kasım 2026 tarihine kadar kabul edilecek. Son başvuru: 27 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -9277,8 +9289,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/izenerji-12-ozel-guvenlik-gorevlisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/izenerji-15-ozel-guvenlik-gorevlisi-alacak": {
-      "attempted_at": 1796480348.614705,
-      "checked_at": 1796480348.614705,
+      "attempted_at": 1798005394.9953897,
+      "checked_at": 1798005394.9953897,
       "feed_body": "İzenerji, İzmir Bridal Week Fuarı'nda görevlendirilmek üzere 15 geçici özel güvenlik görevlisi alımı yapacaktır. Başvurular 19.11.2026 ile 22.11.2026 tarihleri arasında internet üzerinden gerçekleştirilecektir. Son başvuru: 22 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -9983,8 +9995,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/kariyer-as-2-itfaiye-eri-ve-beko-loder-operatoru-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/kariyer-organizasyon-7-usta-ve-operator-alacak": {
-      "attempted_at": 1796480327.8899229,
-      "checked_at": 1796480327.8899229,
+      "attempted_at": 1798005374.8151004,
+      "checked_at": 1798005374.8151004,
       "feed_body": "Son başvuru: 18 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -14707,8 +14719,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/sar-bel-as-1-asci-yardimcisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/sar-bel-as-3-personel-alacak": {
-      "attempted_at": 1796444411.1725864,
-      "checked_at": 1796444411.1725864,
+      "attempted_at": 1798005343.7784817,
+      "checked_at": 1798005343.7784817,
       "feed_body": "Sar-Bel A.Ş., Saruhanlı Belediyesi bünyesinde görevlendirilmek üzere 1 Usta Öğretici, 1 Rehber Öğretmen ve 1 Aşçı olmak üzere toplam 3 daimi işçi alımı yapacak. Başvurular 18-22 Kasım 2026 tarihleri arasında şahsen yapılacaktır. Son başvuru: 22 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -15497,8 +15509,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/soke-lima-2-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/soma-bel-26-personel-alacak": {
-      "attempted_at": 1796444404.7067094,
-      "checked_at": 1796444404.7067094,
+      "attempted_at": 1798005340.0458384,
+      "checked_at": 1798005340.0458384,
       "feed_body": "Son başvuru: 19 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -15665,8 +15677,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/spilas-3-personel-alimi-yapacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/spilas-as-1-depo-sevkiyat-personeli-alacak": {
-      "attempted_at": 1796480335.9673405,
-      "checked_at": 1796480335.9673405,
+      "attempted_at": 1798005382.9806228,
+      "checked_at": 1798005382.9806228,
       "feed_body": "SPİLAŞ A.Ş., Manisa'da görevlendirmek üzere 1 daimi depo sevkiyat personeli alımı yapacağını duyurdu. Başvurular 18 Kasım 2026 tarihinde e-posta yoluyla kabul edilecektir. Son başvuru: 18 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -16277,8 +16289,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/tekirdag-buyuksehir-belediyesi-personel-as-7-personel-alacak-2"
     },
     "https://devlet.tc/tr/kamu-ilanlari/tekirdag-su-ve-kanalizasyon-idaresi-16-personel-alacak": {
-      "attempted_at": 1796480338.281852,
-      "checked_at": 1796480338.281852,
+      "attempted_at": 1798005385.010517,
+      "checked_at": 1798005385.010517,
       "feed_body": "Tekirdağ Su ve Kanalizasyon İdaresi Personel A.Ş., farklı branşlarda toplam 16 personel alımı yapacak. Başvurular 17-20 Kasım 2026 tarihleri arasında şahsen gerçekleştirilecektir. Son başvuru: 20 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -17973,7 +17985,7 @@
       "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2BjYn5F%2B3vSddD5%2BO6bNh2u%2B7S09u2s1cayxW2TgQse6JRM%2FR%2BDjSIVT8z84wouBDnQd6l059Y5vR7xQASrQu%2BZNA1cP%2FRBKRABZN1illbWEJF9oyAwNzoerTIwmeg9Uu"
     },
     "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2BzaFz1MWvMmVB7tzuykTXMaCkYj9de9hSJvtbu%2FU%2BmVmohUOA7K4vmPTc6X6JbOmlhCVGnewMnNuZRMIIlW6RvuDB2bwjBY6zVI7a0bpDwhilVb6U5BV%2FJcrRbVPHVCm": {
-      "attempted_at": 1796480353.282613,
+      "attempted_at": 1798005399.0126607,
       "checked_at": 0,
       "source": "SBB Kamu İlan",
       "status": "pending",
@@ -18151,7 +18163,7 @@
       "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=AbC73NJhAHcY%2Fv20FG17kFApBqLCc9SMGiL6MpNALOCU%2BU3nVIF9%2FqwpTqM6kcqpT2au%2B6xnWlpnwgc8rZVHw1uiFd2GVKi6gAU7p5oEbidTmSmf80epJIua%2Bpj%2By1E7"
     },
     "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=AffUBcCNovqD4c%2FPzVvW6AnVEGXqtS1CcHCKwwdAxiQ8hPqTx0czhlLxoQ0Lt0giia42DD1dx0QqesRcSnDvP9gJmzAZeUT7pyNneMLU%2Fgxh%2FbSjmJ4tkEcKgMR%2FQ%2BPp": {
-      "attempted_at": 1796480353.159016,
+      "attempted_at": 1798005398.9048219,
       "checked_at": 0,
       "source": "SBB Kamu İlan",
       "status": "pending",
@@ -18369,7 +18381,7 @@
       "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Nhe1VSN6v%2BXxaoRGNybZqJ6kxTpu3EOjY9SHuTxgFHw2Ad%2Be9trrMTMJhxTi1xm5dgGjvVPN6aNmYG9Q6rBg1zwiM7%2F0tJXXhhxsxpkoluMzVtQ1EeoHp%2Bulu6A25Tpe"
     },
     "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=O4DPic5rc9DSXF76DS1AgmA1JSkybovYvyWWlVB0dDXoKNgxTC53BE0E43N%2F2SFkKR94oXSpeZtZ9ULlfRYY%2B8YNJ8Yl3J77xKoA7c17TEzDw%2B2U0Xkc1f6WpydjOQJx": {
-      "attempted_at": 1796480353.1837234,
+      "attempted_at": 1798005398.9264853,
       "checked_at": 0,
       "source": "SBB Kamu İlan",
       "status": "pending",
@@ -18385,7 +18397,7 @@
       "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=OZ1PDBte5C69PvIyjorlP3MzlC3TknICEeqw0FIQEgv0MpeprUdQDEJ7AvuK%2FkiuHtNYHCW%2FaQoln%2BJyLVCNyAV66SAFIWqvD0AnHCsZMbgMzLG%2B0VfbCJ1uBfgGVY%2Be"
     },
     "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=PYU50i1yPRdlEidq4OesU0g%2Fb8j4qp%2FWIZsyGmeyR8tm6cCrKL9UT%2FC0xZtO7K3ZYZUMtKmCbf7vMugKcLoc4ToMWbBoBb9SsuMlU4MmeUy8ot4oEBp9ya2s1p2hzqQL": {
-      "attempted_at": 1796480353.308153,
+      "attempted_at": 1798005399.0342429,
       "checked_at": 0,
       "source": "SBB Kamu İlan",
       "status": "pending",
@@ -18393,7 +18405,7 @@
       "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=PYU50i1yPRdlEidq4OesU0g%2Fb8j4qp%2FWIZsyGmeyR8tm6cCrKL9UT%2FC0xZtO7K3ZYZUMtKmCbf7vMugKcLoc4ToMWbBoBb9SsuMlU4MmeUy8ot4oEBp9ya2s1p2hzqQL"
     },
     "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Q7APbRvEgjNEKaceTx%2FCyAA5sjYaOCVLn8FbE9%2Bzmuu7T2MRT5zPPhSzlMior4uadLtHe%2FZi4wvZLow5zszL7W8cdiCI6gxK8095Y3MECz8QtnYww2yXw0ReR5mtqbKj": {
-      "attempted_at": 1796480353.1340415,
+      "attempted_at": 1798005398.8833158,
       "checked_at": 0,
       "source": "SBB Kamu İlan",
       "status": "pending",
@@ -18419,7 +18431,7 @@
       "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=QlYAPpVgKTcpZaBs%2BCo9edZvTZqRMjYgojgQeg%2BDxnFNzoWat1Wc%2FGAvNeU4%2FGCj31KeCDb3Eqv7HL9fdcqC%2BqC0vn34Ln0X5dJ3LdCtjTyyg9h%2FAasYDQ8FfmLuec4p"
     },
     "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=R3g0ehz9cHLFU2XcbKQXfST0Rv6dnGUCtlDXP06deLencEBh0fVB8h5WxNv7DDGxCCLhvo5fB22eAlz5XVgGW1QwN9Gp3UvoAdfQYoCT7Y2d%2BzgSMQ0GzOAXB9e9wKYE": {
-      "attempted_at": 1796480353.2581654,
+      "attempted_at": 1798005398.9911718,
       "checked_at": 0,
       "source": "SBB Kamu İlan",
       "status": "pending",
@@ -18467,7 +18479,7 @@
       "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=WqLxvqw3qIYYDThTJh9uCp0FtsUs84UtGXaY1yIiB7IPoyca0DbHiidRng9Po9xCie0DVEozVxcuBjR%2FRaz%2ByqDNT8CTHyF%2Fi3XsPW3dJ7SkF3n5w%2B9sjpEvsoXubTln"
     },
     "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=WtV5YDxhBWvqVRnXW7mnqQ74pz1ejXTu7hV61HAVhS4ys272sPZvGYyPjjWf43aT1vpX4SX2Helk0rOEYFxgxAhrXVM7eF0Jpsz9l0IrbvvVVx%2BhB55ye2cqys10uIA3": {
-      "attempted_at": 1796480353.3875384,
+      "attempted_at": 1798005399.0987873,
       "checked_at": 0,
       "source": "SBB Kamu İlan",
       "status": "pending",
@@ -18523,7 +18535,7 @@
       "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ZXpTjIIxNKiV6vzgRpfdGQbOUWZYQ4nJqL1yAKGoGtL%2BWGwytyl5kSr%2FPhxBSfthpT37LYQvQMTkJ3uqRCmaMJGQMTGBvERSQ2Vl5PDaBTMbzTPGbZBbESl6%2B8ufybrp"
     },
     "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=a59b%2FQLcIzernl%2BDOIMofC4kehuFvtX%2BGd%2BuoVo5qAON5MQ9dTVdTh0gMmpnPdgfrmI9K4tzSYV5EcaYQgsU2bdkqLpEYvSOd6%2FysxlziTydiI6ORFui1mUbnO3m3%2FnM": {
-      "attempted_at": 1796480353.2084455,
+      "attempted_at": 1798005398.9477918,
       "checked_at": 0,
       "source": "SBB Kamu İlan",
       "status": "pending",
@@ -18611,7 +18623,7 @@
       "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=dM84er8FgKca%2FjCDQY1%2BPn6DZopsOwhF%2FS8d23mFw2tfjsf0wCwIQLtsYYJgMavd07X%2BdgGmK5ESTZ0HBAk2cfzs113bgEA3cgeVmgBkogs1029nKEugXC6XjexJr35S"
     },
     "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=dwXyuog54KnuA%2BZHBWnsojEirsQkG0k2%2B3nzurl2ssrUzfdevVk5nBzq8IS2U%2B%2FOdPXxAhgPMI%2BeB7gzuA6O2cMO5c6DbBJNYt2nBWEhveA0Dt04mPNTgqIDvyhvvQwT": {
-      "attempted_at": 1796480353.3629,
+      "attempted_at": 1798005399.0772812,
       "checked_at": 0,
       "source": "SBB Kamu İlan",
       "status": "pending",
@@ -18805,7 +18817,7 @@
       "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=pbGH0ED5dBkpF%2F3D9wuwaGnFmWBfdpQER98H%2BFleNzob%2BedCJUjcOr4TQ1SX1c0LSv8RiVQp8EkKql78Gi72DFOtTazY%2B3OQVbRIlLnC767c0eCaNIdjb23LSGJWWBd%2F"
     },
     "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=pn5MpLIOXN1Nwyzn%2BDl63gFvEvYFejBNoquP0RWDHZnyoQ1DtV9uPUptdnxvhoGz9gD4z2bvCQdo71YgRhHmBQrzktEixYgVzCJikYsJWViyIldDsykPqokbUv9yVXTY": {
-      "attempted_at": 1796480353.233233,
+      "attempted_at": 1798005398.969425,
       "checked_at": 0,
       "source": "SBB Kamu İlan",
       "status": "pending",
@@ -18885,7 +18897,7 @@
       "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=v8vJH5Ddt6yPzuyAZZoLV%2B%2FdNDMQPNQIpZOlkBY1uSBHXLw74pmFVCUWE5CqdhgReLboxOoQ3%2FKGMqASjnSsABj%2Bvx0P3j87zzaRdADXLIipukdcstqkfCWX%2Bytrbstg"
     },
     "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=vK7jKC4F6qCj%2FvoC6Slg4Dck3%2Fm%2BvYr0XihYB2tjxFNPYQIvYVtqm3s1%2FGRr5tAcLgvOrnBBmqDygQh%2BhzG05FebST9PXG8wtkGoZJWwGNe0Ox%2Ff8xYzkl%2BOEYxUF%2FMi": {
-      "attempted_at": 1796480353.3327706,
+      "attempted_at": 1798005399.0557475,
       "checked_at": 0,
       "source": "SBB Kamu İlan",
       "status": "pending",
@@ -19197,8 +19209,8 @@
       "url": "https://www.isinolsa.com/atk-70-saglik-ve-laboratuvar-personeli-alacak-hemsire-laborant-biyolog-ve-otopsi/"
     },
     "https://www.isinolsa.com/aybu-personel-alacak-kpss-puani-olmayanlar-da-basvurabilecek/": {
-      "attempted_at": 1796444406.7743483,
-      "checked_at": 1796444406.7743483,
+      "attempted_at": 1798005340.754065,
+      "checked_at": 1798005340.754065,
       "feed_body": "Ankara Yıldırım Beyazıt Üniversitesi 1 sözleşmeli bilişim personeli alacak. KPSS puanı olmayan adaylar da başvurabilecek. Son tarih 7 Aralık 2026.\nAnkara Yıldırım Beyazıt Üniversitesi Rektörlüğü, Bilgi İşlem Daire Başkanlığı bünyesinde istihdam edilmek üzere sözleşmeli bilişim personeli alacak. Resmi ilana göre sistem uzmanı kadrosunda görevlendirme yapılacak. KPSS puanı bulunmayan adayların da değerlendirmeye alınabileceği personel alımında başvurular Kariyer Kapısı üzerinden gerçekleştirilecek.\nAnkara Yıldırım Beyazıt Üniversitesi 1 Personel Alacak\nAnkara Yıldırım Beyazıt Üniversitesi tarafından yayımlanan sözleşmeli bilişim personeli alım ilanına göre, Bilgi İşlem Daire Başkanlığında tam zamanlı çalışacak 1 sistem uzmanı istihdam edilecek.\nAlım, kamu kurumlarının büyük ölçekli bilgi işlem birimlerinde sözleşmeli bilişim personeli istihdamına ilişkin yönetmelik kapsamında yapılacak.\nKadro\nKontenjan\nÇalışma Şekli\nSistem Uzmanı\n1\nTam zamanlı\nToplam\n1\nAlınacak personele, aylık brüt sözleşme ücret tavanının 3 katına kadar ücret ödenebilecek. Ancak üniversite, belirlenen tavan tutarın altında sözleşme yapabilecek.\nPersonel Alımı Başvuru Şartları Nelerdir?\nÜniversite tarafından yayımlanan ilana göre adayların 657 sayılı Devlet Memurları Kanunu’nun 48. maddesindeki genel şartları taşıması gerekiyor.\nAyrıca adaylardan aşağıdaki nitelikler isteniyor:\nYazılım geliştirme veya büyük ölçekli ağ sistemlerinin kurulumu ve yönetimi alanında en az 5 yıllık mesleki deneyim sahibi olmak.\nEn az iki güncel programlama dilini bildiğini belgelemek.\nBilgisayar donanımı, ağ yönetimi ve ağ güvenliği konularında bilgi sahibi olmak.\nErkek adaylar için ilanda belirtilen askerlik şartlarını karşılamak.\nAnalitik düşünme, takım çalışması ve teknik problem çözme becerilerine sahip olmak.\nSistem uzmanı kadrosu için ayrıca büyük ölçekli kamu veya özel sektör bilgi işlem birimlerinde sistem yönetimi alanında en az 5 yıllık deneyim aranacak.\nHangi Bölüm Mezunları Başvurabilecek?\nİlan kapsamında aşağıdaki dört yıllık lisans bölümlerinden mezun olan adaylar başvurabilecek:\nBilgisayar Mühendisliği\nYazılım Mühendisliği\nElektrik Mühendisliği\nElektronik Mühendisliği\nElektrik-Elektronik Mühendisliği\nEndüstri Mühendisliği\nYurt dışındaki üniversitelerin ilgili bölümlerinden mezun olan adayların ise YÖK tarafından kabul edilen denklik belgesine sahip olması gerekiyor.\nSistem Uzmanı İçin Aranan Teknik Nitelikler\nÜniversite, sistem uzmanı olarak görevlendirilecek personelin sunucu yönetimi, sanallaştırma sistemleri, ağ güvenliği ve veri yedekleme altyapılarında deneyimli olmasını istiyor.\nBaşlıca teknik nitelikler şöyle:\nWindows Server 2016 ve üzeri sunucu sistemlerinin yönetimi\nMicrosoft Exchange Server kurulumu ve yönetimi\nActive Directory, DNS, DHCP ve Group Policy hizmetleri\nVMware vSphere ve ESXi sanallaştırma sistemleri\nLinux sunucu kurulumu ve yönetimi\nVeeam ve benzeri yedekleme çözümleri\nSAN, Fibre Channel ve iSCSI depolama altyapıları\nPowerShell ile sistem yönetimi ve otomasyon\nWeb sunucuları ve yük dengeleme sistemleri\nGüvenlik duvarı, WAF ve SIEM teknolojileri\nZabbix, Grafana ve Prometheus izleme araçları\nFelaketten kurtarma ve iş sürekliliği sistemleri\nMicrosoft veya VMware altyapılarına yönelik ilanda belirtilen sertifikalara sahip olmak tercih sebebi olacak.\nKPSS Puanı Olmayan Adaylar Başvurabilecek\nPersonel alım ilanında KPSS puanı bulunmayan adaylara ilişkin düzenleme de yer aldı.\nBuna göre adayların değerlendirilmesinde 2025 veya 2026 KPSS Lisans P3 puanı kullanılacak. Ancak KPSS puanı bulunmayan ya da belge sunmayan adayların KPSS puanı\n70 olarak kabul edilecek.\nYabancı dil sınav puanı bulunmayan adayların ise yabancı dil puanı sıfır olarak hesaplanacak.\nDolayısıyla KPSS puanı bulunmayan adaylar da diğer başvuru şartlarını karşılamaları halinde değerlendirmeye alınabilecek.\nSınava Çağrılacak Adaylar Nasıl Belirlenecek?\nBaşvuruların değerlendirilmesinde aşağıdaki puanlama sistemi uygulanacak:\nDeğerlendirme\nAğırlık\nKPSS P3 puanı\nYüzde 70\nİngilizce YDS veya eşdeğer puan\nYüzde 30\nYapılacak sıralamaya göre kontenjanın 10 katı kadar aday sözlü ve uygulamalı sınava çağrılacak.\nBöylece 1 kişilik sistem uzmanı alımı için 10 adayın sınava davet edilmesi öngörülüyor. Son sıradaki adayla eşit puana sahip olanlar da sınava katılabilecek.\nAnkara Yıldırım Beyazıt Üniversitesi Personel Alımı Başvuruları Ne Zaman?\nÜniversitenin sözleşmeli bilişim personeli alımı için belirlediği başvuru takvimi şöyle:\nİşlem\nTarih\nBaşvuru başlangıcı\n23 Kasım 2026\nBaşvuru başlangıç saati\n09.00\nSon başvuru tarihi\n7 Aralık 2026\nSon başvuru saati\n13.00\nBaşvuru platformu\nKariyer Kapısı\nAdayların başvurularını en geç\n7 Aralık 2026 saat 13.00’e kadar\ntamamlamaları gerekiyor.\nPersonel Alımı Başvurusu Nasıl Yapılır?\nBaşvurular e-Devlet üzerinden Ankara Yıldırım Beyazıt Üniversitesi Rektörlüğü – Kariyer Kapısı Kamu İşe Alım hizmeti aracılığıyla yapılacak.\nBaşvuru adresi:\nhttps://kariyerkapisi.gov.tr/\nŞahsen veya posta yoluyla yapılan başvurular kabul edilmeyecek.\nBaşvuru İçin Gerekli Belgeler\nAdayların başvuru sırasında aşağıdaki belgeleri hazırlamaları gerekiyor:\nDetaylı özgeçmiş\nGerekli durumlarda diploma veya mezuniyet belgesi\nMesleki deneyimi gösteren belgeler\nEn az iki güncel programlama dilini bildiğini gösteren belge\nVarsa geçerli YDS veya eşdeğer yabancı dil sınav sonuç belgesi\nTeknik bilgi ve deneyimleri gösteren belgeler\nÖzel sektörde çalışan adaylardan karekodlu SGK hizmet dökümü, kamu kurumlarında çalışan adaylardan ise HİTAP kayıtları veya ilgili kurumlarından alınacak deneyim belgeleri istenebilecek.\nPersonel Alımında Sınav Yapılacak mı?\nÜniversite, personel alımı kapsamında sözlü ve uygulamalı sınav gerçekleştirecek.\nSınavda adayların başvurdukları pozisyon için belirlenen teknik konulardaki bilgi ve yeterlilikleri değerlendirilecek.\nSınav sonucunda 100 üzerinden en az 70 puan alan adaylar başarılı sayılacak.\nBaşarı sıralamasına göre 1 asil ve 1 yedek aday belirlenecek.\nSınav tarihi, yeri ve sonuçlar Ankara Yıldırım Beyazıt Üniversitesi Personel Daire Başkanlığının internet sitesinden duyurulacak.\nİLANIN TAM METNİ BURADA",
       "feed_pdf_urls": [
         "https://www.isinolsa.com/wp-content/uploads/2026/11/Ankara-Yildirim-Beyazit-Universitesi-Rektorlugunden-SOZLESMELI-BILISIM-PERSONELI-ALIM-ILANI.pdf"
