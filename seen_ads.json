@@ -217,12 +217,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/adana-aski-personel-as-6-ozel-guvenlik-gorevlisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/adana-atu-16-ogretim-uyesi-alacak": {
-      "attempted_at": 1796563482.3939264,
-      "checked_at": 1796563482.3939264,
+      "attempted_at": 1798092832.0326598,
+      "checked_at": 1798092832.0326598,
       "feed_body": "Adana Alparslan Türkeş Bilim ve Teknoloji Üniversitesi, 16 öğretim üyesi alımı için başvuru sürecini başlattı. Adaylar başvurularını 20 Aralık 2026 tarihine kadar elektronik ortamda yapabilecek. Son başvuru: 20 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: Akademik Personel",
+      "rejection_reason": "Hedef dışı ilan türü: Akademik Personel; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Adana ATÜ 16 öğretim üyesi alacak",
@@ -993,6 +993,18 @@
       "status": "rejected",
       "title": "Ankara Bilim Üniversitesi 18 personel alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/ankara-bilim-universitesi-18-personel-alacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/ankara-haci-bayram-veli-universitesi-4b-personel-alacak": {
+      "attempted_at": 1798092818.3787234,
+      "checked_at": 1798092818.3787234,
+      "feed_body": "Büro ve destek personeli adayları yalnızca bir pozisyona başvurabilecek. Üniversite, tüm pozisyonlar için ilgili KPSS puan türünden en az 60 puan istiyor. Son başvuru: 7 Ocak 2027.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Teknisyen + alan/eğitim pozitif eşleşmesi bulunamadı",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Ankara Hacı Bayram Veli Üniversitesi 4/B personel alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/ankara-haci-bayram-veli-universitesi-4b-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/ankara-haci-bayram-veli-universitesi-7-ogretim-elemani-alacak": {
       "attempted_at": 1797681529.319736,
@@ -2479,8 +2491,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/besot-manisa-15-saha-personeli-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/besot-manisa-2-beden-iscisi-alacak": {
-      "attempted_at": 1796563486.2259176,
-      "checked_at": 1796563486.2259176,
+      "attempted_at": 1798092836.1017072,
+      "checked_at": 1798092836.1017072,
       "feed_body": "Besot Manisa A.Ş., daimi statüde görevlendirilmek üzere 2 beden işçisi alımı yapacağını duyurdu. Başvurular 25.11.2026 tarihinde e-posta yoluyla kabul edilecektir. Son başvuru: 25 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -3175,8 +3187,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/boztepe-syd-vakfi-7-temizlik-gorevlisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/buca-imar-2-personel-alacak": {
-      "attempted_at": 1796529341.4893022,
-      "checked_at": 1796529341.4893022,
+      "attempted_at": 1798092828.5273635,
+      "checked_at": 1798092828.5273635,
       "feed_body": "Son başvuru: 26 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -3595,8 +3607,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/byndr-as-1-beden-iscisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/byndr-as-1-idari-buro-gorevlisi-alacak": {
-      "attempted_at": 1796563484.6931207,
-      "checked_at": 1796563484.6931207,
+      "attempted_at": 1798092833.7710104,
+      "checked_at": 1798092833.7710104,
       "feed_body": "BYNDR Tur. Enerji Org. İns. Kaynk. Eğitim Gıda Tar. Temizlik Güv. Taş. İnş. Sanayii Ve Tic. A.Ş., daimi statüde 1 idari büro görevlisi alımı yapacak. Son başvuru: 27 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -4215,8 +4227,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/cemisgezek-belediyesi-2-feribot-kaptani-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/cepni-kasabasi-ltd-sti-1-buro-personeli-alacak": {
-      "attempted_at": 1796563488.2868943,
-      "checked_at": 1796563488.2868943,
+      "attempted_at": 1798092838.5201602,
+      "checked_at": 1798092838.5201602,
       "feed_body": "Çepni Kasabası Turizm İthalat İhracat San ve Tic Ltd Şti., 1 büro yönetimi ve yönetici asistanı alımı yapacak. Başvurular 25.11.2026 ile 30.11.2026 tarihleri arasında şahsen gerçekleştirilecektir. Son başvuru: 30 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -4261,6 +4273,18 @@
       "status": "rejected",
       "title": "Çerkeş Bel Taşımacılık 5 beden işçisi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/cerkes-bel-tasimacilik-5-beden-iscisi-alacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/cevre-ve-sehircilik-bakanligi-30-uzman-yardimcisi-alacak": {
+      "attempted_at": 1798092809.785859,
+      "checked_at": 1798092809.785859,
+      "feed_body": "Adaylar yalnızca bir mezuniyet alanı için Kariyer Kapısı üzerinden başvurabilecek. Yazılı sınava katılmaya hak kazananlar ayrıca sınav kaydı yaptıracak. Son başvuru: 31 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: Uzman / Denetçi Yardımcısı",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Çevre ve Şehircilik Bakanlığı 30 uzman yardımcısı alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/cevre-ve-sehircilik-bakanligi-30-uzman-yardimcisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/cevre-ve-sehircilik-bakanligi-498-sozlesmeli-personel-alacak": {
       "attempted_at": 1797517321.8803284,
@@ -7118,6 +7142,18 @@
       "title": "giresun üniversitesi 23 öğretim üyesi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/giresun-universitesi-23-ogretim-uyesi-alacak"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/giresun-universitesi-23-ogretim-uyesi-alacak-2": {
+      "attempted_at": 1798092817.6724532,
+      "checked_at": 1798092817.6724532,
+      "feed_body": "Profesör adayları Personel Dairesi Başkanlığına, doktor öğretim üyesi adayları ise kadronun açıldığı fakülte veya yüksekokula şahsen başvuracak. Son başvuru: 8 Ocak 2027.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: Akademik Personel",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Giresun Üniversitesi 23 öğretim üyesi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/giresun-universitesi-23-ogretim-uyesi-alacak-2"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/gokceada-e-ticaret-turizm-insaat-ltd-sti-3-beden-iscisi-alacak": {
       "attempted_at": 1796947556.2318769,
       "checked_at": 1796947556.2318769,
@@ -8941,12 +8977,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/istanbul-beykent-universitesi-1-ogretim-uyesi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/istanbul-beykent-universitesi-10-akademik-personel-alacak": {
-      "attempted_at": 1796563481.1387599,
-      "checked_at": 1796563481.1387599,
+      "attempted_at": 1798092830.5092316,
+      "checked_at": 1798092830.5092316,
       "feed_body": "İstanbul Beykent Üniversitesi, Diş Hekimliği Fakültesi, Meslek Yüksekokulu ve Mühendislik-Mimarlık Fakültesi bünyesinde toplam 10 akademik personel alımı yapacağını duyurdu. Son başvuru: 20 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: Akademik Personel",
+      "rejection_reason": "Hedef dışı ilan türü: Akademik Personel; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "İstanbul Beykent Üniversitesi 10 akademik personel alacak",
@@ -8963,6 +8999,18 @@
       "status": "rejected",
       "title": "İstanbul Beykent Üniversitesi 12 öğretim üyesi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/istanbul-beykent-universitesi-12-ogretim-uyesi-alacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/istanbul-beykent-universitesi-15-ogretim-uyesi-alacak": {
+      "attempted_at": 1798092810.459483,
+      "checked_at": 1798092810.459483,
+      "feed_body": "Tam zamanlı kadrolar için başvurular 07.01.2027’ye kadar şahsen veya postayla yapılabilecek. İngilizce programlarda ders verme deneyimi de aranıyor. Son başvuru: 7 Ocak 2027.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: Akademik Personel",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "İstanbul Beykent Üniversitesi 15 öğretim üyesi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/istanbul-beykent-universitesi-15-ogretim-uyesi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/istanbul-beykent-universitesi-4-akademik-personel-alacak": {
       "attempted_at": 1797536598.4151418,
@@ -12719,8 +12767,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/mezitli-tarim-4-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/mezitli-tarim-5-personel-alacak": {
-      "attempted_at": 1796529339.2445908,
-      "checked_at": 1796529339.2445908,
+      "attempted_at": 1798092826.295235,
+      "checked_at": 1798092826.295235,
       "feed_body": "Son başvuru: 27 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -12923,8 +12971,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/mucur-belediyesi-1-memur-alacak-2"
     },
     "https://devlet.tc/tr/kamu-ilanlari/mudanya-imece-gida-tarim-as-1-forklift-operatoru-alacak": {
-      "attempted_at": 1796529335.4801123,
-      "checked_at": 1796529335.4801123,
+      "attempted_at": 1798092820.5085692,
+      "checked_at": 1798092820.5085692,
       "feed_body": "Mudanya İmece Gıda Tarım A.Ş., geçici statüde 1 forklift operatörü alımı yapacağını duyurdu. Başvurular 28 Kasım 2026 tarihine kadar kabul edilecek. Son başvuru: 28 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -13163,8 +13211,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/mutlu-mezitli-ogretmen-ve-beden-iscisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/mutlu-mezitli-tarim-1-mimar-alacak": {
-      "attempted_at": 1796529337.838084,
-      "checked_at": 1796529337.838084,
+      "attempted_at": 1798092824.232237,
+      "checked_at": 1798092824.232237,
       "feed_body": "Mutlu Mezitli Tarım Turizm Gıda Organ. San. ve Tic. Ltd. Şti., 1 mimar alımı yapacağını duyurdu. Başvurular 25-27 Kasım 2026 tarihleri arasında e-posta yoluyla kabul edilecektir. Son başvuru: 27 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -15042,6 +15090,18 @@
       "title": "Samsun Kültür Turizm 1 işçi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/samsun-kultur-turizm-1-isci-alacak"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/samsun-universitesi-1-sozlesmeli-buro-personeli-alacak": {
+      "attempted_at": 1798092811.9497886,
+      "checked_at": 1798092811.9497886,
+      "feed_body": "Ön lisans mezunlarının başvurabileceği pozisyon için 2026 KPSS (P93) puanı ve yaş şartı aranıyor. Adaylar başvurularını Kariyer Kapısı üzerinden yapacak. Son başvuru: 7 Ocak 2027.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Teknisyen + alan/eğitim pozitif eşleşmesi bulunamadı",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Samsun Üniversitesi 1 sözleşmeli büro personeli alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/samsun-universitesi-1-sozlesmeli-buro-personeli-alacak"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/samsun-universitesi-akademik-kadrolara-basvuru-alacak": {
       "attempted_at": 1797491694.7186213,
       "checked_at": 1797491694.7186213,
@@ -16397,8 +16457,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/tarim-ve-orman-bakanligi-8-bilisim-personeli-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/tarsus-imar-11-personel-alacak": {
-      "attempted_at": 1796529336.4321704,
-      "checked_at": 1796529336.4321704,
+      "attempted_at": 1798092821.9075353,
+      "checked_at": 1798092821.9075353,
       "feed_body": "Son başvuru: 27 Kasım 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -18735,7 +18795,7 @@
       "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=EwjZAH%2BYIgbq6Ozb5lxIk%2BnwUO0mLCGG4Ev%2FZzUojcsA9n9PASDBl6GpAK%2Bz0GlpLo3v0YcMlUAZb5VNB37uJ%2FEEAzbAETYef3y1kzPYonmm%2BlZZkVVmidjJiZvwxaGq"
     },
     "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=F5E5ryGyeJUdJKgNFfSfqOuw6njjqOf%2FzpGC7MiWo%2B0d5Zr81fGGPGfU2gOuxkeL3WBjMiD2PO1nlgRFP2L67K1c7CThvsjX5bZI6eYnmCfAswacOVXDU2lcMxhwSgGM": {
-      "attempted_at": 1796529335.3912256,
+      "attempted_at": 1798092820.3599675,
       "checked_at": 0,
       "source": "SBB Kamu İlan",
       "status": "pending",
@@ -18743,7 +18803,7 @@
       "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=F5E5ryGyeJUdJKgNFfSfqOuw6njjqOf%2FzpGC7MiWo%2B0d5Zr81fGGPGfU2gOuxkeL3WBjMiD2PO1nlgRFP2L67K1c7CThvsjX5bZI6eYnmCfAswacOVXDU2lcMxhwSgGM"
     },
     "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=FJRgpU42vqoEM0G%2BZRKwsSPsUC3385h34fxr22ze%2F6DejJ6kawwSY68Rl4FMZ3CbEEJo9kKFLH9mDAArn6I%2Ffz7rJvwbSru7MBIOTBTVOCsvDkV2tYVUU2rOAFdXawyQ": {
-      "attempted_at": 1796529335.409059,
+      "attempted_at": 1798092820.3899906,
       "checked_at": 0,
       "source": "SBB Kamu İlan",
       "status": "pending",
@@ -18751,7 +18811,7 @@
       "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=FJRgpU42vqoEM0G%2BZRKwsSPsUC3385h34fxr22ze%2F6DejJ6kawwSY68Rl4FMZ3CbEEJo9kKFLH9mDAArn6I%2Ffz7rJvwbSru7MBIOTBTVOCsvDkV2tYVUU2rOAFdXawyQ"
     },
     "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=GNrQyuvfARTsokQKr%2FU5DHUkLYCKSJt8L2Bfnlr4cNnWDGwHtN%2B01fR0yongZ6F8fYx%2B0pjNVEh8TSw91T%2BQxjA%2BIT4q2SH3XKRQbhn1WUj%2BwAqZiX8pc5yxvWdOoDQR": {
-      "attempted_at": 1796529335.4270241,
+      "attempted_at": 1798092820.418816,
       "checked_at": 0,
       "source": "SBB Kamu İlan",
       "status": "pending",
@@ -18759,7 +18819,7 @@
       "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=GNrQyuvfARTsokQKr%2FU5DHUkLYCKSJt8L2Bfnlr4cNnWDGwHtN%2B01fR0yongZ6F8fYx%2B0pjNVEh8TSw91T%2BQxjA%2BIT4q2SH3XKRQbhn1WUj%2BwAqZiX8pc5yxvWdOoDQR"
     },
     "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=GOXoZd7h78Uz6Q%2FMZzIkvsn1fGY4AfsTFjg9Oo1ozHB3OSIPxM2IbNSBbHM3V3RJZ9CROQW%2FraL4M7YotsrnXni%2Fj8gNVYTds%2FUj4Kw7seTbMt8Bsd%2BKA%2BUosyDtE%2F%2B1": {
-      "attempted_at": 1796529335.444879,
+      "attempted_at": 1798092820.4472783,
       "checked_at": 0,
       "source": "SBB Kamu İlan",
       "status": "pending",
@@ -18767,7 +18827,7 @@
       "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=GOXoZd7h78Uz6Q%2FMZzIkvsn1fGY4AfsTFjg9Oo1ozHB3OSIPxM2IbNSBbHM3V3RJZ9CROQW%2FraL4M7YotsrnXni%2Fj8gNVYTds%2FUj4Kw7seTbMt8Bsd%2BKA%2BUosyDtE%2F%2B1"
     },
     "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=GoHT%2BRp4%2BFF9gX%2BL%2BR9zfSzL%2FQ%2BcvloaUZ%2Flq%2BlHZKhnWgTDbTHUhTdyYrNzHmkmEaf8S4Yqo3j3UG%2FSlVLHqfF%2FFW5cXgb4wJ5RGEz%2FRYUmNSJWDwGrJX7HriKFsDkD": {
-      "attempted_at": 1796529335.4625173,
+      "attempted_at": 1798092820.4758475,
       "checked_at": 0,
       "source": "SBB Kamu İlan",
       "status": "pending",
@@ -18775,7 +18835,7 @@
       "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=GoHT%2BRp4%2BFF9gX%2BL%2BR9zfSzL%2FQ%2BcvloaUZ%2Flq%2BlHZKhnWgTDbTHUhTdyYrNzHmkmEaf8S4Yqo3j3UG%2FSlVLHqfF%2FFW5cXgb4wJ5RGEz%2FRYUmNSJWDwGrJX7HriKFsDkD"
     },
     "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=HRWcsw8VQKvIGq7zxZgvqUIEvtHs4MPZK%2BnNco%2F9WkaTEKie33R0gcU%2BjSB3XC5GRqFPoGDbIA9GDFkRd0P%2F15D2cEedhPjA3602yWlfxzylxUOQrP2Z%2BPetWYMGa3Oq": {
-      "attempted_at": 1796563490.9116993,
+      "attempted_at": 1798092839.7842753,
       "checked_at": 0,
       "source": "SBB Kamu İlan",
       "status": "pending",
@@ -18799,7 +18859,7 @@
       "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=IyCPECYn%2BC6SSm9zOKyXYvMwj9CGmWkVwnDofcOsZFZfGAts2ujCcyZiIl1Qvtt2RJaRKwTSgTzPlQt%2B6IbVPPYAQdyPuvS4CO%2F5i469zTdveuR4Gx5sUanjBYVcBnP8"
     },
     "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=K%2BMRDkHbpQ8HEMUxdVGlnUmJFLbywAsJtehs22GGOI64AsWKA30W0ilEbS6rVbuIbcstt4I9LLpGpU3dtp3aXA2sLVDrXvYn61URcGpR%2FWsQt4BAj6EFf8XPf9My2bv7": {
-      "attempted_at": 1796563490.9365647,
+      "attempted_at": 1798092839.813108,
       "checked_at": 0,
       "source": "SBB Kamu İlan",
       "status": "pending",
@@ -18807,7 +18867,7 @@
       "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=K%2BMRDkHbpQ8HEMUxdVGlnUmJFLbywAsJtehs22GGOI64AsWKA30W0ilEbS6rVbuIbcstt4I9LLpGpU3dtp3aXA2sLVDrXvYn61URcGpR%2FWsQt4BAj6EFf8XPf9My2bv7"
     },
     "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=KAHOw6HOu%2Faa6GpTlaIACLBQF%2FUt6aU7Pv%2BOQXHfpMkn%2F0MsrAz4XQUJ10UlHnCXpH7y4PxeSXFWs6COlF9Kjz%2BPP0iutJujYKc0rs%2BNm0e7ZcIydhUVFZMW%2BCQ%2FynTN": {
-      "attempted_at": 1796563490.9617913,
+      "attempted_at": 1798092839.847336,
       "checked_at": 0,
       "source": "SBB Kamu İlan",
       "status": "pending",
@@ -18815,7 +18875,7 @@
       "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=KAHOw6HOu%2Faa6GpTlaIACLBQF%2FUt6aU7Pv%2BOQXHfpMkn%2F0MsrAz4XQUJ10UlHnCXpH7y4PxeSXFWs6COlF9Kjz%2BPP0iutJujYKc0rs%2BNm0e7ZcIydhUVFZMW%2BCQ%2FynTN"
     },
     "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=KFdNgfyg6dSOrbMAnGX%2FEaYI5sZyYH3ZESfctcpsxBoxmHSq0%2BXu2HLdADBtf6H5ECWoSVxPFXJJz7mBpLN%2FQ8cMZuLWJUMEAR3Dw0sM4XvlYIPCZDFdVk4M5FBVs6hM": {
-      "attempted_at": 1796563490.986613,
+      "attempted_at": 1798092839.8774574,
       "checked_at": 0,
       "source": "SBB Kamu İlan",
       "status": "pending",
@@ -18823,7 +18883,7 @@
       "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=KFdNgfyg6dSOrbMAnGX%2FEaYI5sZyYH3ZESfctcpsxBoxmHSq0%2BXu2HLdADBtf6H5ECWoSVxPFXJJz7mBpLN%2FQ8cMZuLWJUMEAR3Dw0sM4XvlYIPCZDFdVk4M5FBVs6hM"
     },
     "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=KkEmDXa8bmg9SvjzRBGJ31sURe8qV9M62QnGvwGI4GK3Hj2htCWg4j7%2Bq3noQf0UJOMLzercZHRzzNIXVblrA9ZFS%2FPl9sK%2FY8RjOlBxc4TgtDwNLJflcYYZ1mZ7uLb%2B": {
-      "attempted_at": 1796563491.0110304,
+      "attempted_at": 1798092839.9466808,
       "checked_at": 0,
       "source": "SBB Kamu İlan",
       "status": "pending",
@@ -18831,7 +18891,7 @@
       "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=KkEmDXa8bmg9SvjzRBGJ31sURe8qV9M62QnGvwGI4GK3Hj2htCWg4j7%2Bq3noQf0UJOMLzercZHRzzNIXVblrA9ZFS%2FPl9sK%2FY8RjOlBxc4TgtDwNLJflcYYZ1mZ7uLb%2B"
     },
     "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=L6EjaVhpAG612uNRgbWw8qL28Lvu8OjkaURK8s4rS4ZtyuQRX7GMFAcrC3w7XxXNKE1SqED997WkKycTAw4Yhk4uaPc0Lsqw0hfgYcyiZdld%2F5wAFV1lK752hai7DmD0": {
-      "attempted_at": 1796563491.0358355,
+      "attempted_at": 1798092839.977469,
       "checked_at": 0,
       "source": "SBB Kamu İlan",
       "status": "pending",
@@ -18865,7 +18925,7 @@
       "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=NSkOeVDF0Z4Dkq80YuuxEGhqko1VekKn2ZOg6yHZWZtPEJKN5jryi5EWctFHxnAFmsC2lkeFFp0MEbX27i09spZarNZxfP1wtRJ5Uq%2FavV%2FpoIGYOeMQj7G8JJLDqCTm"
     },
     "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Nhe1VSN6v%2BXxaoRGNybZqJ6kxTpu3EOjY9SHuTxgFHw2Ad%2Be9trrMTMJhxTi1xm5dgGjvVPN6aNmYG9Q6rBg1zwiM7%2F0tJXXhhxsxpkoluMzVtQ1EeoHp%2Bulu6A25Tpe": {
-      "attempted_at": 1796563491.0604873,
+      "attempted_at": 1798092840.0077374,
       "checked_at": 0,
       "source": "SBB Kamu İlan",
       "status": "pending",
@@ -18905,7 +18965,7 @@
       "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Q7APbRvEgjNEKaceTx%2FCyAA5sjYaOCVLn8FbE9%2Bzmuu7T2MRT5zPPhSzlMior4uadLtHe%2FZi4wvZLow5zszL7W8cdiCI6gxK8095Y3MECz8QtnYww2yXw0ReR5mtqbKj"
     },
     "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=QMtwaQr7PNjtqXiL%2BgvJ6719XqilwdZYKv0%2BQf0BryoAXugDm5yQmr94OhlwoV%2Bu%2BHqM3JwCNVSmSwOu6J8tHfY5y%2FDlkwMfAsJvsCTC2ecO%2FJwRTnST52cjhCp5uh2v": {
-      "attempted_at": 1796563491.0852141,
+      "attempted_at": 1798092840.0370686,
       "checked_at": 0,
       "source": "SBB Kamu İlan",
       "status": "pending",
@@ -18931,7 +18991,7 @@
       "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=R3g0ehz9cHLFU2XcbKQXfST0Rv6dnGUCtlDXP06deLencEBh0fVB8h5WxNv7DDGxCCLhvo5fB22eAlz5XVgGW1QwN9Gp3UvoAdfQYoCT7Y2d%2BzgSMQ0GzOAXB9e9wKYE"
     },
     "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=RJ5HAH8fzuNQiBofVuqjlEsvHtOZmMGh7%2FZU4smswAoRz08MUK4EnO3V5qQ8JOcLOmCZq2l7dEzqZMHIL%2B5kkkKiChyrGmhDWKeKxdWTBMU9BvzlRWpXFeWdGJ%2FIEpg8": {
-      "attempted_at": 1796563491.109664,
+      "attempted_at": 1798092840.0661218,
       "checked_at": 0,
       "source": "SBB Kamu İlan",
       "status": "pending",
@@ -18939,7 +18999,7 @@
       "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=RJ5HAH8fzuNQiBofVuqjlEsvHtOZmMGh7%2FZU4smswAoRz08MUK4EnO3V5qQ8JOcLOmCZq2l7dEzqZMHIL%2B5kkkKiChyrGmhDWKeKxdWTBMU9BvzlRWpXFeWdGJ%2FIEpg8"
     },
     "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=RiAXDdMdNPRPWoYiJpllje8JKYYDBs%2B%2BpALiCFi20gNP218S%2FB8tLXO3%2BWHCqQ9q%2B9sKnzytnOhS4%2B574pdueMGrULqXp9R1ncK4ROzgcKIZsRDcKC6UcpaPfXqdoY1k": {
-      "attempted_at": 1796563491.1343424,
+      "attempted_at": 1798092840.1064084,
       "checked_at": 0,
       "source": "SBB Kamu İlan",
       "status": "pending",
@@ -18947,7 +19007,7 @@
       "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=RiAXDdMdNPRPWoYiJpllje8JKYYDBs%2B%2BpALiCFi20gNP218S%2FB8tLXO3%2BWHCqQ9q%2B9sKnzytnOhS4%2B574pdueMGrULqXp9R1ncK4ROzgcKIZsRDcKC6UcpaPfXqdoY1k"
     },
     "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=WFds2yZ%2BAoykJ6NpQK0jeZ5aqG8RtufpsODy0g8pAWueJCpligyGlX0Mk76N37vsH1XkgA3CTUXQYVCT6T5ZcyQPbP2nct0R81Ri4SWe4z8Po96f0okoZqidb8DUmOa%2F": {
-      "attempted_at": 1796563491.1592813,
+      "attempted_at": 1798092840.1481214,
       "checked_at": 0,
       "source": "SBB Kamu İlan",
       "status": "pending",
@@ -18955,7 +19015,7 @@
       "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=WFds2yZ%2BAoykJ6NpQK0jeZ5aqG8RtufpsODy0g8pAWueJCpligyGlX0Mk76N37vsH1XkgA3CTUXQYVCT6T5ZcyQPbP2nct0R81Ri4SWe4z8Po96f0okoZqidb8DUmOa%2F"
     },
     "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=WPJW%2Fex23tKdb%2FN1bRqinRDrBL3N7Q2UV%2FDfl4oxnwAcCakak%2F2E%2BhA614nbIiz9ePD2pPyUHfitQyuA98NRDCc%2Fn1317eKHzO71HsVF8b1zqL27Ml441OKek7tRND69": {
-      "attempted_at": 1796563491.184221,
+      "attempted_at": 1798092840.177462,
       "checked_at": 0,
       "source": "SBB Kamu İlan",
       "status": "pending",
@@ -18963,7 +19023,7 @@
       "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=WPJW%2Fex23tKdb%2FN1bRqinRDrBL3N7Q2UV%2FDfl4oxnwAcCakak%2F2E%2BhA614nbIiz9ePD2pPyUHfitQyuA98NRDCc%2Fn1317eKHzO71HsVF8b1zqL27Ml441OKek7tRND69"
     },
     "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=WqLxvqw3qIYYDThTJh9uCp0FtsUs84UtGXaY1yIiB7IPoyca0DbHiidRng9Po9xCie0DVEozVxcuBjR%2FRaz%2ByqDNT8CTHyF%2Fi3XsPW3dJ7SkF3n5w%2B9sjpEvsoXubTln": {
-      "attempted_at": 1796563491.2094064,
+      "attempted_at": 1798092840.206467,
       "checked_at": 0,
       "source": "SBB Kamu İlan",
       "status": "pending",
@@ -18987,7 +19047,7 @@
       "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=XC15zKVCnNSoQb8gKQMpcEnTf38gBWK4EE%2F8m%2BNS2YcW7MaI2NCscqzmwllqE4531bA2HYEcMWyssaNsREY76P7dLG5VEmrFdAG%2FWqQnXb2J%2Bk4zsh8vGqofN%2BVsdCjz"
     },
     "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=XrPwSiHIJiofGzNq7%2FAc1uGfJ%2FPH6bdENZ9CEdInRSGAUOj9B1Uz0PEkf10uiBX08FuQ6ooGfVEGhWZ5htIraLD2ww8GlI0TA1LWZ7JHT624g%2FFrRf4pvFLB7boIqQKL": {
-      "attempted_at": 1796563491.234122,
+      "attempted_at": 1798092840.251519,
       "checked_at": 0,
       "source": "SBB Kamu İlan",
       "status": "pending",
@@ -18995,7 +19055,7 @@
       "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=XrPwSiHIJiofGzNq7%2FAc1uGfJ%2FPH6bdENZ9CEdInRSGAUOj9B1Uz0PEkf10uiBX08FuQ6ooGfVEGhWZ5htIraLD2ww8GlI0TA1LWZ7JHT624g%2FFrRf4pvFLB7boIqQKL"
     },
     "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Xz5vGsfJqlTn8RDSxvjzZ24GIWoB7JoTGBMtxnKVo8HnpERTwgN2Dp%2B4909Ug5C4E53RvE6WWzbfOY7axHAMegZOxM%2BN5y7EDtCXt3QrnfOAt5rxlJCI%2F6clzCMJd5T9": {
-      "attempted_at": 1796563491.2589662,
+      "attempted_at": 1798092840.2885103,
       "checked_at": 0,
       "source": "SBB Kamu İlan",
       "status": "pending",
