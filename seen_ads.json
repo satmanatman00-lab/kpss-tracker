@@ -445,12 +445,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/agri-ili-eleskirt-belediye-baskanligi-1-itfaiye-eri-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/agri-merkez-sydv-1-koordinator-alacak": {
-      "attempted_at": 1797224546.8132453,
-      "checked_at": 1797224546.8132453,
+      "attempted_at": 1798570239.0711944,
+      "checked_at": 1798570239.0711944,
       "feed_body": "Ağrı Merkez SYDV, Aile Destek Merkezi için belirli süreli, tam zamanlı 1 kadın Koordinatör alacak. 2026 yılı KPSS P3 puan türünde en az 60 puan şartı aranan alımda son başvuru tarihi 16.12.2026. Son başvuru: 16 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Teknisyen + alan/eğitim pozitif eşleşmesi bulunamadı",
+      "rejection_reason": "Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Ağrı Merkez SYDV 1 Koordinatör alacak",
@@ -625,11 +625,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/akdeniz-belediyesi-personel-as-2-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/akdeniz-universitesi-23-ogretim-uyesi-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1798570136.5496836,
+      "checked_at": 1798570136.5496836,
       "feed_body": "Profesör, doçent ve doktor öğretim üyesi adayları, belgelerini 12.01.2027 mesai bitimine kadar Personel Daire Başkanlığına şahsen teslim edecek. Son başvuru: 12 Ocak 2027.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: Akademik Personel",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Akdeniz Üniversitesi 23 öğretim üyesi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/akdeniz-universitesi-23-ogretim-uyesi-alacak"
     },
@@ -740,11 +743,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/aksaray-universitesi-20-ogretim-uyesi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/aksaray-universitesi-25-ogretim-uyesi-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1798570137.5493553,
+      "checked_at": 1798570137.5493553,
       "feed_body": "Aksaray Üniversitesi 25 öğretim üyesi alacak. Profesör, doçent ve doktor öğretim üyesi kadroları için elektronik başvurular 14.01.2027 saat 17:00’de sona erecek. Son başvuru: 14 Ocak 2027.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: Akademik Personel",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Aksaray Üniversitesi 25 öğretim üyesi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/aksaray-universitesi-25-ogretim-uyesi-alacak"
     },
@@ -1215,6 +1221,18 @@
       "status": "rejected",
       "title": "Antalya İnsan Kaynakları A.Ş. 165 personel alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/antalya-insan-kaynaklari-as-165-personel-alacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/antalya-insan-kaynaklari-as-28-daimi-isci-alacak": {
+      "attempted_at": 1798570148.0363374,
+      "checked_at": 1798570148.0363374,
+      "feed_body": "Antalya’da ikamet eden adaylar 08.01.2027’ye kadar Muratpaşa’da şahsen başvurabilecek. Antrenörlerde aranan belgeler branşa ve görev yerine göre değişiyor. Son başvuru: 8 Ocak 2027.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Antalya İnsan Kaynakları A.Ş. 28 daimi işçi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/antalya-insan-kaynaklari-as-28-daimi-isci-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/antalya-kepez-as-30-daimi-isci-alacak": {
       "attempted_at": 1798484303.056253,
@@ -1863,12 +1881,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/balikesir-gayrimenkul-yatirim-ve-gida-as-1-garson-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/balikesir-toplu-tasima-as-daimi-isci-alacak": {
-      "attempted_at": 1797224561.985355,
-      "checked_at": 1797224561.985355,
+      "attempted_at": 1798570246.366603,
+      "checked_at": 1798570246.366603,
       "feed_body": "Balıkesir Toplu Taşıma A.Ş., 1 Terminal/İskele Görevlisi, 1 Finans Hizmetleri Elemanı ve 3 Otopark Görevlisi alacak. Başvurular 14/12/2026 tarihinde alınacak. Son başvuru: 14 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Balıkesir Toplu Taşıma A.Ş. daimi işçi alacak",
@@ -2403,8 +2421,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/bel-pa-3-personel-alimi-yapacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/bel-pa-ankara-2-daimi-isci-alacak": {
-      "attempted_at": 1797224560.2978292,
-      "checked_at": 1797224560.2978292,
+      "attempted_at": 1798570244.5374486,
+      "checked_at": 1798570244.5374486,
       "feed_body": "BEL-PA Ankara, 1 psikolog ve 1 büro personelini daimi olarak işe alacak. Adaylar 13.12.2026 tarihine kadar ayrıntılı özgeçmişlerini e-postayla gönderebilecek. Son başvuru: 13 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -2567,6 +2585,18 @@
       "status": "rejected",
       "title": "Belkar Karacabey’de 1 Büro İşçisi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/belkar-karacabeyde-1-buro-iscisi-alacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/belkar-karacabeyde-1-daimi-asci-alacak": {
+      "attempted_at": 1798570168.874052,
+      "checked_at": 1798570168.874052,
+      "feed_body": "Aşçı adaylarının Veterinerlik Fakültesi mezunu olması ve Aşçılık-Usta Öğreticilik belgesi taşıması gerekiyor. Başvuru formu belediyede şahsen doldurulacak. Son başvuru: 30 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Belkar Karacabey’de 1 daimi aşçı alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/belkar-karacabeyde-1-daimi-asci-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/belkent-as-2-destek-personeli-alacak": {
       "attempted_at": 1797517314.3744166,
@@ -2832,6 +2862,18 @@
       "title": "Beyhan Belediyesi şirketi 1 İdari Destek Personeli alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/beyhan-belediyesi-sirketi-1-idari-destek-personeli-alacak"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/beykoz-turistik-isletmeleri-4-tezgah-calisani-alacak": {
+      "attempted_at": 1798570169.8474154,
+      "checked_at": 1798570169.8474154,
+      "feed_body": "Yiyecek servis tezgahı çalışanı adaylarının İstanbul Beykoz’da ikamet ettiklerini belgelemeleri gerekiyor. Şirket başvuruları yüz yüze kabul edecek. Son başvuru: 29 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Beykoz Turistik İşletmeleri 4 tezgâh çalışanı alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/beykoz-turistik-isletmeleri-4-tezgah-calisani-alacak"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/beykoz-universitesi-20-akademik-personel-alacak": {
       "attempted_at": 1798484352.313505,
       "checked_at": 1798484352.313505,
@@ -3061,11 +3103,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/bilecik-seyh-edebali-universitesi-15-ogretim-uyesi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/bilecik-seyh-edebali-universitesi-18-ogretim-uyesi-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1798570139.1954663,
+      "checked_at": 1798570139.1954663,
       "feed_body": "18 öğretim üyesi kadrosu için başvurular 29/12/2026'da başlayıp 12/01/2027 saat 17:00'de sona erecek. Adaylar yalnızca bir kadroya başvurabilecek. Son başvuru: 12 Ocak 2027.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: Akademik Personel",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Bilecik Şeyh Edebali Üniversitesi 18 öğretim üyesi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/bilecik-seyh-edebali-universitesi-18-ogretim-uyesi-alacak"
     },
@@ -3489,6 +3534,18 @@
       "title": "Bozcaada Mahalli İdare 2 temizlik personeli alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/bozcaada-mahalli-idare-2-temizlik-personeli-alacak"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/bozdogan-sydv-2-gecici-temizlik-gorevlisi-alacak": {
+      "attempted_at": 1798570149.959408,
+      "checked_at": 1798570149.959408,
+      "feed_body": "Aydın’ın Bozdoğan ilçesinde ikamet eden en az ilkokul mezunları başvurabilecek. Vakıf, 12 aylık projede çalışacak personeli seçerken kadın adayları tercih edecek. Son başvuru: 4 Ocak 2027.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Bozdoğan SYDV 2 geçici temizlik görevlisi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/bozdogan-sydv-2-gecici-temizlik-gorevlisi-alacak"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/boztepe-syd-vakfi-7-temizlik-gorevlisi-alacak": {
       "attempted_at": 1797353152.296502,
       "checked_at": 1797353152.296502,
@@ -3608,6 +3665,18 @@
       "status": "rejected",
       "title": "Bulancak öğretmenevi ve akşam sanat okulu 1 daimi işçi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/bulancak-ogretmenevi-ve-aksam-sanat-okulu-1-daimi-isci-alacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/bunyan-belediye-baskanligi-2-memur-alacak": {
+      "attempted_at": 1798570177.2221787,
+      "checked_at": 1798570177.2221787,
+      "feed_body": "Kayseri’deki memur kadrolarına başvuracak lisans mezunlarından 2026 KPSS P3 puan türünde en az 60 puan ve en az (B) sınıfı sürücü belgesi isteniyor. Son başvuru: 10 Şubat 2027.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Teknisyen + alan/eğitim pozitif eşleşmesi bulunamadı",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Bünyan Belediye Başkanlığı 2 memur alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/bunyan-belediye-baskanligi-2-memur-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/bunyan-belediyesi-halicilik-ve-turizm-isletmeleri-2-beden-iscisi-alacak": {
       "attempted_at": 1798403972.7670972,
@@ -4530,12 +4599,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/cavuslu-hizmet-ticaret-1-sofor-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/cay-bel-tasimacilik-daimi-beden-iscisi-alacak": {
-      "attempted_at": 1797224545.0963397,
-      "checked_at": 1797224545.0963397,
+      "attempted_at": 1798570236.1721323,
+      "checked_at": 1798570236.1721323,
       "feed_body": "Çay Bel. Taşımacılık, Beden İşçisi(Temizlik) ve Beden İşçisi(Genel) pozisyonlarının her biri için 2(İki) daimi işçi alacak. Son başvuru tarihi 16.12.2026. Son başvuru: 17 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Çay Bel. Taşımacılık daimi beden işçisi alacak",
@@ -5021,6 +5090,18 @@
       "title": "Darıca Kent İnşaat 3 personel alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/darica-kent-insaat-3-personel-alacak"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/darica-kent-insaat-as-14-isci-alacak": {
+      "attempted_at": 1798570158.9182425,
+      "checked_at": 1798570158.9182425,
+      "feed_body": "Kocaeli’de ikamet eden adaylar için temizlik ve büro işleri geçici, iş sağlığı ve güvenliği teknikerliği ise daimi. Başvurular 31.12.2026’da sona erecek. Son başvuru: 31 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Darıca Kent İnşaat A.Ş. 14 işçi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/darica-kent-insaat-as-14-isci-alacak"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/darica-kent-insaat-as-2-yuk-tasima-soforu-alacak": {
       "attempted_at": 1797287403.3310397,
       "checked_at": 1797287403.3310397,
@@ -5154,12 +5235,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/denizli-peras-1-biyolog-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/denizli-peras-6-daimi-isci-alacak": {
-      "attempted_at": 1797224566.0262427,
-      "checked_at": 1797224566.0262427,
+      "attempted_at": 1798570251.2351687,
+      "checked_at": 1798570251.2351687,
       "feed_body": "Denizli Peraş, öğretmen, diğer sağlık personeli ve havuz suyu operatörü pozisyonlarına 6 daimi işçi alacak. Başvurular 15.12.2026 tarihine kadar e-postayla yapılacak. Son başvuru: 16 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Denizli Peraş 6 daimi işçi alacak",
@@ -5525,6 +5606,18 @@
       "title": "Domaniç Çukurca Belediyesi 3 beden işçisi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/domanic-cukurca-belediyesi-3-beden-iscisi-alacak"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/dortdivan-sydv-2-temizlik-gorevlisi-alacak": {
+      "attempted_at": 1798570153.476511,
+      "checked_at": 1798570153.476511,
+      "feed_body": "Bolu’nun Dörtdivan ilçesinde Vefa Projesi için 1 kadın, 1 erkek geçici işçi alınacak. Adayların belgelerini 04.01.2027 saat 10:00'a kadar şahsen teslim etmesi gerekiyor. Son başvuru: 4 Ocak 2027.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Dörtdivan SYDV 2 temizlik görevlisi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/dortdivan-sydv-2-temizlik-gorevlisi-alacak"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/dulkadiroglu-sydv-1-vefa-temizlik-personeli-alacak": {
       "attempted_at": 1797447304.160656,
       "checked_at": 1797447304.160656,
@@ -5548,6 +5641,18 @@
       "status": "rejected",
       "title": "Dumlupınar Belediyesi 1 sıhhi tesisatçı alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/dumlupinar-belediyesi-1-sihhi-tesisatci-alacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/duragan-sydv-2-gecici-temizlik-gorevlisi-alacak": {
+      "attempted_at": 1798570160.7788322,
+      "checked_at": 1798570160.7788322,
+      "feed_body": "Sinop'ta Vefa Projesi için başvurular 30.12.2026 saat 17:00'ye kadar şahsen yapılacak. Adayların son 1 (Bir) senedir Durağan'da ikamet etmesi gerekiyor. Son başvuru: 30 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Durağan SYDV 2 geçici temizlik görevlisi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/duragan-sydv-2-gecici-temizlik-gorevlisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/duzce-belka-1-evde-bakim-personeli-alacak": {
       "attempted_at": 1797353155.7133658,
@@ -5826,12 +5931,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/eceabat-belediyesi-sirketi-3-gecici-isci-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/edremit-belediyesi-personel-as-1-gecici-isci-alacak": {
-      "attempted_at": 1797224563.7003143,
-      "checked_at": 1797224563.7003143,
+      "attempted_at": 1798570248.259872,
+      "checked_at": 1798570248.259872,
       "feed_body": "Edremit Belediyesi Personel A.Ş., iş güvenliği uzmanı olarak 1 geçici işçi alacak. Başvurular 14.12.2026-16.12.2026 tarihleri arasında şahsen yapılacak. Son başvuru: 16 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Edremit Belediyesi Personel A.Ş. 1 geçici işçi alacak",
@@ -5886,11 +5991,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/efeler-sydv-21-temizlik-personeli-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/ege-universitesi-81-akademik-personel-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1798570140.8839931,
+      "checked_at": 1798570140.8839931,
       "feed_body": "Öğretim görevlisi adayları başvurularını kadronun bulunduğu birime şahsen veya postayla yapacak. Öğretim üyesi adayları ise belgelerini elektronik ortamda sunacak. Son başvuru: 13 Ocak 2027.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: Akademik Personel",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Ege Üniversitesi 81 akademik personel alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/ege-universitesi-81-akademik-personel-alacak"
     },
@@ -7814,6 +7922,18 @@
       "title": "Gebze Teknik Üniversitesi 6 sözleşmeli personel alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/gebze-teknik-universitesi-6-sozlesmeli-personel-alacak"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/gebze-teknik-universitesi-8-ogretim-elemani-alacak": {
+      "attempted_at": 1798570175.6000473,
+      "checked_at": 1798570175.6000473,
+      "feed_body": "Araştırma görevlisi ve öğretim görevlisi adayları 18.01.2027 mesai bitimine kadar ilgili birime şahsen veya postayla başvurabilecek. Düzeltme ilanıyla Çevre Mühendisliği kadrosunda (20261230) süre 20.01.2027 mesai bitimine uzadı. Adaylar yalnızca 1 kadro seçebilecek. Son başvuru: 18 Ocak 2027.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: Akademik Personel",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Gebze Teknik Üniversitesi 8 öğretim elemanı alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/gebze-teknik-universitesi-8-ogretim-elemani-alacak"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/gebze-teknik-universitesi-9-akademik-personel-alacak": {
       "attempted_at": 1798243051.1488853,
       "checked_at": 1798243051.1488853,
@@ -8533,6 +8653,18 @@
       "status": "rejected",
       "title": "Hamidiye Kaynak Suları 1 insan kaynakları personeli alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/hamidiye-kaynak-sulari-1-insan-kaynaklari-personeli-alacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/han-belediyesi-sirketi-2-daimi-isci-alacak": {
+      "attempted_at": 1798570157.0682774,
+      "checked_at": 1798570157.0682774,
+      "feed_body": "HAN BELEDİYESİ PERSONEL LİMİTED ŞİRKETİ, büro ve temizlik işlerinde çalışacak 2 kişi alacak. Her iki pozisyon için de Han ilçe merkezinde ikamet şartı var. Son başvuru: 4 Ocak 2027.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Han Belediyesi şirketi 2 daimi işçi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/han-belediyesi-sirketi-2-daimi-isci-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/hani-belediyesi-20-personel-alacak": {
       "attempted_at": 1798361223.824189,
@@ -10549,11 +10681,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/istanbul-ulasim-as-2-otobus-soforu-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/istanbul-universitesi-7-ogretim-elemani-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1798570142.812174,
+      "checked_at": 1798570142.812174,
       "feed_body": "Öğretim görevlisi, profesör ve doçent adayları 29.12.2026’dan 12.01.2027 günü mesai bitimine kadar şahsen veya posta yoluyla başvurabilecek. Son başvuru: 12 Ocak 2027.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: Akademik Personel",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "İstanbul Üniversitesi 7 öğretim elemanı alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/istanbul-universitesi-7-ogretim-elemani-alacak"
     },
@@ -11180,12 +11315,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/kahramanmaras-sutcu-imam-universitesi-63-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/kahta-sydv-gecici-isci-alacak": {
-      "attempted_at": 1797224543.4056385,
-      "checked_at": 1797224543.4056385,
+      "attempted_at": 1798570234.099468,
+      "checked_at": 1798570234.099468,
       "feed_body": "Kahta Sosyal Yardımlaşma ve Dayanışma Vakfı, 1 koordinatör, 1 eğitici ve 35 Hizmetçi/Ev İşleri/ Temizlik Görevlisi alacak. Başvurular 18.12.2026 tarihinde sona erecek. Son başvuru: 18 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Kahta SYDV geçici işçi alacak",
@@ -11382,6 +11517,18 @@
       "status": "rejected",
       "title": "Karaman Belediyesi Ongun A.Ş. 60 beden işçisi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/karaman-belediyesi-ongun-as-60-beden-iscisi-alacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/karaman-belediyesi-sirketi-60-beden-iscisi-alacak": {
+      "attempted_at": 1798570162.654808,
+      "checked_at": 1798570162.654808,
+      "feed_body": "KARAMAN BELEDİYESİ ONGUN İNŞAAT SAN.VE.TİC.A.Ş. beden işçisi alımı için 30/12/2026 saat 16:00’a kadar şahsen başvuru kabul edecek. Adayların Karaman’da ikamet etmesi gerekiyor. Son başvuru: 30 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Karaman Belediyesi şirketi 60 beden işçisi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/karaman-belediyesi-sirketi-60-beden-iscisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/karaman-il-ozel-idaresi-sirketi-1-muhendis-alacak": {
       "attempted_at": 1797615712.9303858,
@@ -11598,6 +11745,18 @@
       "status": "rejected",
       "title": "kargın temizlik inşaat 1 beden işçisi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/kargin-temizlik-insaat-1-beden-iscisi-alacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/kariyer-as-1-daimi-beden-iscisi-alacak": {
+      "attempted_at": 1798570155.387835,
+      "checked_at": 1798570155.387835,
+      "feed_body": "Kariyer AŞ, tam zamanlı çalışacak beden işçisi adaylarından Erzurum il sınırları içinde ikamet etmelerini ve ilgili mesleki eğitim sertifikası istiyor. Son başvuru: 30 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Kariyer AŞ 1 daimi beden işçisi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/kariyer-as-1-daimi-beden-iscisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/kariyer-as-1-insaat-muhendisi-alacak": {
       "attempted_at": 1797660811.8156512,
@@ -14768,11 +14927,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/muratli-belediyesi-sirketi-2-gecici-isci-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/mus-alparslan-universitesi-57-akademik-personel-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1798570144.4593284,
+      "checked_at": 1798570144.4593284,
       "feed_body": "Başvurular 29.12.2026’da başladı. Öğretim görevlisi ve araştırma görevlisi adayları 12.01.2027 mesai bitimine kadar şahsen veya postayla başvurabilecek. Son başvuru: 12 Ocak 2027.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: Akademik Personel",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Muş Alparslan Üniversitesi 57 akademik personel alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/mus-alparslan-universitesi-57-akademik-personel-alacak"
     },
@@ -16692,6 +16854,18 @@
       "title": "sağlık bakanlığı 2026 yılı 3. dönem ilk defa ve yeniden atama kurası ilanı",
       "url": "https://devlet.tc/tr/kamu-ilanlari/saglik-bakanligi-2026-yili-3-donem-ilk-defa-ve-yeniden-atama-kurasi-ilani"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/saglik-bakanligi-29061-sozlesmeli-personel-alacak": {
+      "attempted_at": 1798570164.3213906,
+      "checked_at": 1798570164.3213906,
+      "feed_body": "KPSS-2026/3 tercihleri 30 Aralık 2026’da başlayacak. Ortaöğretim, ön lisans ve lisans mezunları, 7 Ocak 2027’ye kadar ÖSYM üzerinden tercih yapabilecek. Son başvuru: 7 Ocak 2027.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "notified_at": "2026-12-29T18:49:28.845091+00:00",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "notified",
+      "title": "Sağlık Bakanlığı 29.061 sözleşmeli personel alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/saglik-bakanligi-29061-sozlesmeli-personel-alacak"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/saglik-bakanligi-35-mufettis-yardimcisi-alacak": {
       "attempted_at": 1797642910.8722928,
       "checked_at": 1797642910.8722928,
@@ -16751,6 +16925,18 @@
       "status": "rejected",
       "title": "Sağlık Bakanlığı Ordu’da 98 sürekli işçi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/saglik-bakanligi-orduda-98-surekli-isci-alacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/saglik-bilimleri-universitesi-113-ogretim-uyesi-alacak": {
+      "attempted_at": 1798570173.585541,
+      "checked_at": 1798570173.585541,
+      "feed_body": "İlan edilen 113 kadrodan biri 29 Aralık 2026’da iptal edildi. Kalan 112 öğretim üyesi kadrosu için adaylar 06.01.2027 gününe kadar AKBYS üzerinden yalnızca bir kadroya başvurabilecek. Son başvuru: 6 Ocak 2027.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: Akademik Personel",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Sağlık Bilimleri Üniversitesi 112 öğretim üyesi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/saglik-bilimleri-universitesi-113-ogretim-uyesi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/saglik-bilimleri-universitesi-4-ogretim-elemani-alacak": {
       "attempted_at": 1797777027.7961638,
@@ -16837,12 +17023,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/salar-bel-7-personel-alimi-yapacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/salda-golu-turizm-1-otel-asci-destek-personeli-alacak": {
-      "attempted_at": 1797224559.4353795,
-      "checked_at": 1797224559.4353795,
+      "attempted_at": 1798570241.7832875,
+      "checked_at": 1798570241.7832875,
       "feed_body": "Salda Gölü Turizm, Burdur’un Yeşilova ilçesinde 1 geçici Otel aşçı destek personeli alacak. Başvurular 14.12.2026 tarihine kadar Yeşilova Belediyesine yapılacak. Son başvuru: 14 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Salda Gölü Turizm 1 otel aşçı destek personeli alacak",
@@ -17301,6 +17487,18 @@
       "status": "rejected",
       "title": "Sarız SYDV 2 daimi işçi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/sariz-sydv-2-daimi-isci-alacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/sarkoy-belediyesi-sirketi-1-gecici-beden-iscisi-alacak": {
+      "attempted_at": 1798570171.7217627,
+      "checked_at": 1798570171.7217627,
+      "feed_body": "ŞARKÖY BELEDİYESİ PERSONEL LİMİTED ŞİRKETİ, tam zamanlı çalışacak 1 beden işçisi alacak. Adayların Şarköy’de ikamet etmesi ve en az ortaokul mezunu olması gerekiyor. Son başvuru: 29 Aralık 2026.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Şarköy Belediyesi şirketi 1 geçici beden işçisi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/sarkoy-belediyesi-sirketi-1-gecici-beden-iscisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/savsat-ogretmenevi-daimi-isci-alacak": {
       "attempted_at": 1798055807.258515,
@@ -18081,6 +18279,18 @@
       "status": "rejected",
       "title": "Söke Lima 2 personel alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/soke-lima-2-personel-alacak"
+    },
+    "https://devlet.tc/tr/kamu-ilanlari/solhan-sydv-7-gecici-evde-bakim-personeli-alacak": {
+      "attempted_at": 1798570151.604012,
+      "checked_at": 1798570151.604012,
+      "feed_body": "Solhan ilçe merkezi ve bağlı köylerde çalışacak adayların en az ilkokul mezunu olması ve başvuru tarihinde en az 12 aydır ilçede ikamet etmesi gerekiyor. Son başvuru: 4 Ocak 2027.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Solhan SYDV 7 geçici evde bakım personeli alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/solhan-sydv-7-gecici-evde-bakim-personeli-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/soma-bel-26-personel-alacak": {
       "attempted_at": 1798005340.0458384,
@@ -19571,12 +19781,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/turkiye-ulusal-gozlemevleri-1-arastirmaci-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/turkiye-ulusal-gozlemevleri-1-insaat-muhendisi-alacak": {
-      "attempted_at": 1797224567.7435372,
-      "checked_at": 1797224567.7435372,
+      "attempted_at": 1798570254.0297422,
+      "checked_at": 1798570254.0297422,
       "feed_body": "Türkiye Ulusal Gözlemevleri, Erzurum’da tam zamanlı ve vardiyalı çalışacak 1 daimi İnşaat Mühendisi alacak. Başvurular 28.12.2026 tarihine kadar Erzurum Merkez Ofisine veya e-posta yoluyla yapılabilecek. Son başvuru: 28 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Türkiye Ulusal Gözlemevleri 1 inşaat mühendisi alacak",
@@ -20995,11 +21205,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/zonguldak-bulent-ecevit-universitesi-95-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/zonguldak-bulent-ecevit-universitesi-ogretim-uyesi-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1798570146.386729,
+      "checked_at": 1798570146.386729,
       "feed_body": "Dr. Öğr. Üyesi adaylarının ilanın yayımından itibaren 15 gün içinde, 12.01.2027 gününe kadar ilgili birime dosya ve salt okunur USB teslim etmesi gerekiyor. Son başvuru: 12 Ocak 2027.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: Akademik Personel",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Zonguldak Bülent Ecevit Üniversitesi öğretim üyesi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/zonguldak-bulent-ecevit-universitesi-ogretim-uyesi-alacak"
     },
@@ -23099,6 +23312,47 @@
       "title": "Sağlık Bakanlığı 29 Bin 061 Personel Alımı! KPSS 2026/3 Tercih Kılavuzu Ne Zaman?",
       "url": "https://www.isinolsa.com/saglik-bakanligi-29-bin-061-personel-alimi-kpss-2026-3-tercih-kilavuzu-ne-zaman/"
     },
+    "https://www.isinolsa.com/saglik-bakanligi-29-bin-61-personel-alimi-ilani-yayimlandi-kpss-2026-3-tercih-kilavuzu/": {
+      "attempted_at": 1798570180.126414,
+      "checked_at": 1798570180.126414,
+      "feed_body": "Sağlık Bakanlığı 29 bin 61 sözleşmeli personel alımı için beklenen KPSS 2026/3 tercih kılavuzu yayımlandı. Tercih tarihleri, başvuru şartları ve kontenjan listeleri belli oldu. Sağlık Bakanlığında görev almak isteyen yüz binlerce adayın beklediği açıklama geldi. Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM), 29 Aralık 2026 tarihinde Sağlık Bakanlığı KPSS 2026/3 tercih kılavuzunu ve kontenjan tablolarını yayımladı. […]\nSağlık Bakanlığı 29 bin 61 sözleşmeli personel alımı için beklenen KPSS 2026/3 tercih kılavuzu yayımlandı. Tercih tarihleri, başvuru şartları ve kontenjan listeleri belli oldu.\nSağlık Bakanlığında görev almak isteyen yüz binlerce adayın beklediği açıklama geldi. Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM), 29 Aralık 2026 tarihinde Sağlık Bakanlığı KPSS 2026/3 tercih kılavuzunu ve kontenjan tablolarını yayımladı.\nBakanlığın 38 bin kişilik istihdam programı kapsamında gerçekleştirilecek alımla ortaöğretim, ön lisans ve lisans mezunu 29 bin 61 adayın sözleşmeli personel olarak istihdam edilmesi planlanıyor.\nAlımlar 2026 KPSS puanları esas alınarak mülakatsız merkezi yerleştirme yöntemiyle gerçekleştirilecek.\nSağlık Bakanlığı 29 Bin 61 Personel Alımı Kontenjan Dağılımı\nSağlık Bakanlığının 16 Aralık 2026 tarihinde açıkladığı istihdam planına göre personel alımının branş gruplarına dağılımı şöyle:\nMeslek Grubu\nKontenjan\nHemşire\n12.966\nEbe\n3.246\nSağlık lisansiyeri\n1.221\nSağlık teknikeri ve teknisyeni\n9.678\nDiğer hizmet sınıfları\n1.950\nToplam\n29.061\nEn yüksek kontenjan hemşire alımına ayrılırken sağlık teknikeri ve teknisyeni pozisyonları da istihdam programının önemli bir bölümünü oluşturuyor.\nSağlık Bakanlığının ayrıca 8 bin 939 sürekli işçi alımıyla birlikte toplam 38 bin kişilik istihdam hedefi bulunuyor.\nKPSS 2026/3 Tercihleri Ne Zaman Başlayacak?\nÖSYM tarafından yayımlanan tercih kılavuzuna göre adaylara 9 takvim günlük tercih süresi tanındı.\nİşlem\nTarih ve Bilgi\nKılavuzun yayımlanması\n29 Aralık 2026\nTercih başlangıç tarihi\n30 Aralık 2026\nSon tercih tarihi\n7 Ocak 2027\nTercih bitiş saati\n23.59\nTercih ücreti\n170 TL\nSon ücret ödeme tarihi\n8 Ocak 2027\nTercih hakkı\nEn fazla 30\nAdayların tercih işlemlerini belirtilen süre içerisinde tamamlamaları gerekiyor. Kılavuza göre tercih süresi uzatılmayacak.\nBaşvuru Şartları Nelerdir?\nSağlık Bakanlığı sözleşmeli personel alımına başvuracak adayların genel olarak aşağıdaki şartları sağlamaları gerekiyor:\n657 sayılı Devlet Memurları Kanunu’nun 48. maddesinde belirtilen genel şartları taşımak,\n2026 yılında gerçekleştirilen ilgili KPSS’ye katılmış olmak,\nTercih edilecek pozisyon için belirtilen eğitim düzeyinden ve ilgili bölümden mezun olmak,\nPozisyona ait nitelik kodlarında belirtilen şartları karşılamak,\nİstenilen sertifika ve mesleki belgelere gerekli tarihlerde sahip olmak,\nSözleşmeli personel olarak istihdam edilmeye engel bir durumu bulunmamak.\nAdayların tercihlerini ÖSYM’ye gönderdikleri tarih itibarıyla gerekli mezuniyet şartını sağlamaları zorunlu olacak.\nHangi KPSS Puanı ile Başvuru Yapılacak?\nSağlık Bakanlığının KPSS 2026/3 personel alımında 2026 yılında gerçekleştirilen Kamu Personel Seçme Sınavı sonuçları kullanılacak.\nEğitim Düzeyi\nKPSS Puan Türü\nOrtaöğretim (Lise)\n2026 KPSS P94\nÖn lisans\n2026 KPSS P93\nLisans\n2026 KPSS P3\nAdaylar yalnızca sınava katıldıkları öğrenim düzeyine uygun pozisyonları tercih edebilecek.\n2024 KPSS puanları bu yerleştirme kapsamında kullanılmayacak.\nEn Az Kaç KPSS Puanı Gerekiyor?\nÖSYM tercih kılavuzunda tüm pozisyonlar için geçerli genel bir 60 veya 70 KPSS taban puan şartı belirlenmedi.\nYerleştirmeler adayların KPSS puanları, tercih sıraları ve pozisyonların niteliklerine göre gerçekleştirilecek.\nBranşlara ve hastanelere göre oluşacak taban KPSS puanları ise yerleştirme sonuçlarının açıklanmasının ardından kesinleşecek.\nPersonel Alımında Mülakat Yapılacak mı?\nSağlık Bakanlığının 29 bin 61 sözleşmeli personel alımı ÖSYM tarafından merkezi yerleştirme yöntemiyle gerçekleştirilecek.\nAdaylara ayrıca yazılı veya sözlü sınav uygulanmayacak.\nKPSS puanlarının eşit olması durumunda öncelik daha önce mezun olan adaya verilecek. Mezuniyet tarihlerinin de eşit olması halinde yaşı büyük olan aday öncelikli olacak.\nAdaylara 30 Tercih Hakkı Verilecek\nKPSS 2026/3 kapsamında adaylar en fazla 30 farklı pozisyon için tercih yapabilecek.\nTercih listeleri oluşturulurken hastanelerin bulunduğu iller, mezuniyet şartları, kontenjan sayıları ve geçmiş dönemlerde oluşan taban KPSS puanlarının birlikte değerlendirilmesi adaylar açısından önem taşıyor.\nTercih süresi içerisinde listelerde değişiklik yapılabilecek. Ancak süre sona erdikten sonra tercih değişikliği kabul edilmeyecek.\nKPSS 2026/3 Tercih Ücreti Ne Kadar?\nÖSYM, Sağlık Bakanlığı personel alımı için yerleştirme ücretini 170 TL olarak belirledi.\nAdaylar ödeme işlemlerini 8 Ocak 2027 tarihinde;\nBankalar aracılığıyla mesai bitimine kadar,\nÖSYM’nin elektronik ödeme sistemi üzerinden saat 23.59’a kadar\ntamamlayabilecek.\nÜcret muafiyeti bulunmadığı halde ödeme yapmayan adayların tercihleri geçersiz sayılacak.\nÖSYM KPSS 2026/3 Tercih Kılavuzu ve Kontenjan Listeleri\nÖSYM, eğitim düzeylerine göre üç ayrı kontenjan tablosu yayımladı. Adaylar görev yerlerini, hastaneleri, pozisyonları, kontenjanları ve nitelik kodlarını aşağıdaki bağlantılardan inceleyebilir.\nKPSS 2026/3 Genel Bilgiler ve Başvuru Şartları (PDF)\nTABLO-1: Ortaöğretim Mezunu Personel Alımı Kontenjanları (PDF)\nTABLO-2: Ön Lisans Mezunu Personel Alımı Kontenjanları (PDF)\nTABLO-3: Lisans Mezunu Personel Alımı Kontenjanları (PDF)\nKPSS 2026/3 Tercih Kılavuzunun Tamamı\nSağlık Bakanlığı Personel Alımı Başvurusu Nasıl Yapılacak?\nAdaylar 30 Aralık 2026 tarihinden itibaren ÖSYM Aday İşlemleri Sistemi üzerinden T.C. kimlik numaraları ve aday şifreleriyle giriş yaparak tercihlerini gerçekleştirebilecek.\nTercih adresi:\nhttps://ais.osym.gov.tr\nYerleştirme sonuçlarının açıklanmasının ardından atama belgeleri ve göreve başlama işlemleri Sağlık Bakanlığı Yönetim Hizmetleri Genel Müdürlüğü tarafından duyurulacak.\nİşin Olsa Sağlık Bakanlığı Personel Alımını Anlık Takip Ediyor\nİşin Olsa olarak KPSS 2026/3 tercih kılavuzunu inceleyerek il il kontenjan dağılımlarını, mesleklere göre alım sayılarını, özel başvuru şartlarını ve geçmiş dönem taban KPSS puanlarını sizlerle paylaşacağız.\nTercih sürecindeki gelişmeleri kaçırmamak için\nİşin Olsa mobil uygulamasını indirin\nve bildirimleri açmayı unutmayın.",
+      "feed_pdf_urls": [
+        "https://dokuman.osym.gov.tr/web/2026/12/genel-bilgiler-6aqtc2-29124432.pdf",
+        "https://dokuman.osym.gov.tr/web/2026/12/tablo-1-orj7s2-29124503.pdf",
+        "https://dokuman.osym.gov.tr/web/2026/12/tablo-2-ah4b3v-29124632.pdf",
+        "https://dokuman.osym.gov.tr/web/2026/12/tablo-3-9q439x-29124654.pdf"
+      ],
+      "filter_id": "dabceb2baf083817",
+      "notified_at": "2026-12-29T18:50:34.070831+00:00",
+      "source": "https://www.isinolsa.com/sozlesmeli-personel-alimi/feed/",
+      "status": "notified",
+      "title": "Sağlık Bakanlığı 29 Bin 61 Personel Alımı İlanı Yayımlandı! KPSS 2026/3 Tercih Kılavuzu",
+      "url": "https://www.isinolsa.com/saglik-bakanligi-29-bin-61-personel-alimi-ilani-yayimlandi-kpss-2026-3-tercih-kilavuzu/"
+    },
+    "https://www.isinolsa.com/saglik-bakanligi-29-bin-61-personel-alimi-taban-kpss-puanlari-kac-olacak/": {
+      "attempted_at": 1798570178.928525,
+      "checked_at": 1798570178.928525,
+      "feed_body": "Sağlık Bakanlığı 29 bin 61 personel alımında geçmiş yıllara göre KPSS taban puanı kaçtır. Tüm hesaplamalar haberde.\nSağlık Bakanlığının KPSS 2026/3 tercih kılavuzu yayımlandı. 29 bin 61 sözleşmeli personel alımında hangi mesleklerin kaç puanla kapatabileceğini geçmiş ÖSYM verileri ve yeni kontenjanlar üzerinden değerlendirdik.\nSağlık Bakanlığına atanmak isteyen adayların beklediği tercih kılavuzu 29 Aralık 2026 tarihinde ÖSYM tarafından yayımlandı. Lise, ön lisans ve lisans mezunlarının tercih yapabileceği 29 bin 61 kişilik sözleşmeli personel alımında gözler şimdi taban KPSS puanlarına çevrildi.\nÖzellikle hemşire, ebe, büro personeli, tıbbi sekreter ve diğer sağlık branşlarında açılan kontenjanlar, önceki atamalarda yerleşemeyen adaylar için yeni fırsatlar oluşturuyor.\nPeki, 2026 KPSS puanlarıyla gerçekleştirilecek yerleştirmelerde taban puanlar düşer mi? Hangi branşlarda daha düşük puanla atanma ihtimali bulunuyor?\nSağlık Bakanlığı 29 Bin 61 Personel Alımı Kontenjanları\nSağlık Bakanlığının 16 Aralık 2026 tarihinde açıkladığı istihdam planına göre sözleşmeli personel alımının meslek gruplarına dağılımı şöyle:\nMeslek grubu\nKontenjan\nHemşire\n12.966\nSağlık teknikeri ve teknisyeni\n9.678\nEbe\n3.246\nDiğer hizmet sınıfları\n1.950\nSağlık lisansiyeri\n1.221\nToplam\n29.061\nBakanlığın istihdam planında en büyük pay hemşirelere ayrıldı. Sağlık teknikeri ve teknisyenleriyle birlikte bu iki meslek grubu toplam alımın yaklaşık yüzde 78’ini oluşturuyor.\nYeni Personel Alımı Önceki Atamanın Yaklaşık İki Katı\nÖSYM’nin geçmiş yerleştirme sonuçları incelendiğinde Sağlık Bakanlığının 2025 yılında iki ayrı dönemde toplam 30 bin 589 sözleşmeli personel alımı gerçekleştirdiği görülüyor.\nYerleştirme dönemi\nKontenjan\nTercih yapan aday\nYerleşen\nKPSS 2025/4\n15.342\n227.700\n15.342\nKPSS 2025/5\n15.247\n241.386\n15.247\nKPSS 2026/3\n29.061\nHenüz belli değil\nHenüz belli değil\n2025 yılındaki iki yerleştirmede de boş kontenjan kalmadı. Yeni alımda ise bir önceki tercih dönemine göre 13 bin 814 kişilik kontenjan artışı yaşandı.\nAncak yeni alımın 2025 yılındaki iki yerleştirmenin toplamından daha düşük olması ve yeni bir KPSS aday grubunun tercih yapacak olması, puanların bütün mesleklerde düşeceği sonucuna varılmasını engelliyor.\nMesleklere Göre Geçmiş Atama Puanları ve Yeni Kontenjanlar\nÖSYM’nin 2025/4 ve 2025/5 yerleştirme sonuçları ile KPSS 2026/3 kılavuzundan derlenen bazı mesleklerin kontenjanları karşılaştırıldığında aşağıdaki tablo ortaya çıkıyor.\nMeslek ve öğrenim düzeyi\n2025/4 en düşük puan\n2025/5 en düşük puan\nYeni kontenjan\nHemşire (lisans)\n75,07\n73,88\n11.263\nHemşire (lise)\n80,38\n79,60\n1.703\nBüro personeli\n78,87\n76,46\n982\nTıbbi sekreter (ön lisans)\n87,25\n84,82\n2.533\nParamedik\n86,59\n85,16\n1.791\nATT (lise)\n82,69\n80,92\n315\nRöntgen teknikeri\n85,12\n83,77\n1.644\nAğız ve diş sağlığı teknikeri\n84,03\n82,97\n590\nAnestezi teknikeri\n90,36\n89,84\n343\nLaboratuvar teknikeri\n88,31\n87,15\n605\nDiyaliz teknikeri\n85,51\n83,56\n342\nFizyoterapist\n91,13\n90,68\n325\nDiyetisyen\n92,39\n91,55\n188\nEczane teknikeri\n85,78\n84,52\n239\nTeknisyen (lise)\n68,43\n67,84\n526\nTekniker (ön lisans)\n69,45\n65,51\n290\nPuanlar iki ondalık basamağa yuvarlanmıştır. Yeni kontenjanlar öğrenim düzeyi ve branş bazında değerlendirilmiştir.\nSağlık Bakanlığı KPSS 2026/3 Tahmini Taban Puanları\nYeni kontenjanlar, geçmiş atamalardaki en düşük puanlar ve meslekler arasındaki rekabet farklılıkları dikkate alındığında bazı branşlarda taban puanların gerilemesi mümkün görünüyor.\nİşin Olsa olarak benzer aday talebi varsayımı altında, geçmiş iki dönemin en düşük puanları çevresinde oluşturduğumuz yaklaşık senaryo aralıkları şöyle:\nMeslek\n2026/3 tahmini en düşük yerleştirme puanı\nHemşire (lisans)\n70-77\nHemşire (lise)\n75-83\nEbe (lisans)\n69-76\nBüro personeli\n70-78\nTıbbi sekreter (ön lisans)\n81-87\nParamedik (ön lisans)\n83-90\nATT (lise)\n77-84\nAğız ve diş sağlığı teknikeri\n80-86\nRöntgen teknikeri\n80-87\nDiyaliz teknikeri\n81-87\nEczane teknikeri\n81-87\nAnestezi teknikeri\n86-92\nLaboratuvar teknikeri\n84-90\nFizyoterapist\n87-93\nDiyetisyen\n89-94\nBu aralıklar ÖSYM tarafından açıklanmış puanlar değildir.\nİstatistiksel kesinlik taşımayan editoryal tahminlerdir. Mesleğin Türkiye genelindeki en düşük yerleştirme puanına ilişkin bir senaryoyu ifade eder; her hastanenin bu puanlarla kapatacağı anlamına gelmez.\n2026 KPSS branş sıralamaları, tercih yapacak aday sayıları ve tercih yoğunluğu farklılaşırsa gerçekleşen puanlar bu aralıkların dışında da kalabilir.\nHemşire ve Ebe Alımında KPSS Puanları Düşer mi?\nSağlık Bakanlığının yeni yerleştirmesinde yüksek kontenjan ayrılan mesleklerin başında hemşirelik ve ebelik geliyor.\nKPSS 2025/5 döneminde lisans mezunu 5 bin 598 hemşire alımında en düşük yerleştirme puanı 73,87994 olmuştu. Yeni kılavuzda lisans mezunlarına ayrılan hemşire kontenjanının 11 bin 263’e çıkması, önceki döneme göre önemli bir artış anlamına geliyor.\nEbe alımında ise KPSS 2025/5 döneminde 805 kontenjan için en düşük 73,72445 KPSS puanıyla yerleştirme yapılmıştı.\nHer iki meslekte de kontenjan artışı düşük puanlı adaylar açısından olumlu bir gelişme. Özellikle tercihlerini yalnızca birkaç şehirle sınırlandırmayan adayların daha fazla seçeneği bulunuyor.\nBüro Personeli Alımında Kontenjan Yüzde 238 Arttı!\nYeni tercih döneminde dikkat çeken mesleklerden biri de büro personeli oldu.\nYerleştirme dönemi\nKontenjan\nEn düşük KPSS puanı\nKPSS 2025/4\n215\n78,87\nKPSS 2025/5\n290\n76,46\nKPSS 2026/3\n982\nHenüz belli değil\nBir önceki yerleştirmeye göre büro personeli kontenjanının yüzde 238,6 oranında artırılması, yeni dönemde taban puanların gerileyebileceği beklentisini güçlendiriyor.\nAncak 4597 nitelik kodundaki mezuniyet şartlarını karşılayan adayların sayısı ve 2026 KPSS puan dağılımı, gerçekleşecek taban puanları belirleyecek.\nTıbbi Sekreter Alımı KPSS Puanı 80’e Düşer mi?\nÖn lisans mezunu tıbbi sekreter adayları için yeni tercih döneminde 2 bin 533 kişilik kontenjan bulunuyor.\n2025/5 yerleştirmesinde bu branşa 1.370 kontenjan ayrılmış ve en düşük yerleştirme puanı 84,82280 olarak gerçekleşmişti.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "notified_at": "2026-12-29T18:49:39.570530+00:00",
+      "source": "https://www.isinolsa.com/sozlesmeli-personel-alimi/feed/",
+      "status": "notified",
+      "title": "Sağlık Bakanlığı 29 Bin 61 Personel Alımı Taban KPSS Puanları Kaç Olacak?",
+      "url": "https://www.isinolsa.com/saglik-bakanligi-29-bin-61-personel-alimi-taban-kpss-puanlari-kac-olacak/"
+    },
+    "https://www.isinolsa.com/saglik-bakanligi-29-bin-61-personel-alimi-tercih-robotu-yayinda-kpss-2026-3/": {
+      "attempted_at": 1798570179.5983171,
+      "checked_at": 1798570179.5983171,
+      "feed_body": "Sağlık Bakanlığı KPSS 2026/3 tercih robotu yayında! 29.061 kontenjanı il, meslek, mezuniyet ve nitelik kodlarına göre ücretsiz sorgulayın.\nSağlık Bakanlığı KPSS 2026/3 tercih robotu İşin Olsa tarafından kullanıma açıldı. Adaylar 29 bin 61 kontenjanı mezuniyetlerine, mesleklerine ve çalışmak istedikleri illere göre ücretsiz inceleyebilecek.\nSağlık Bakanlığının 29 bin 61 sözleşmeli personel alımı için ÖSYM tarafından tercih kılavuzunun yayımlanmasının ardından İşin Olsa, adayların tercih sürecini kolaylaştıracak özel bir çalışma gerçekleştirdi.\nÖSYM’nin yayımladığı toplam 595 sayfalık kontenjan tabloları dijital ortama aktarılarak\nSağlık Bakanlığı KPSS 2026/3 Tercih Robotu\nkullanıma sunuldu.\nAdaylar artık yüzlerce sayfalık PDF dosyalarını tek tek incelemek yerine kendi eğitim durumlarına ve mesleklerine uygun pozisyonlara tek ekran üzerinden ulaşabilecek.\nKPSS 2026/3 Tercih Robotunda 7 Bin 761 Farklı Tercih Kodu\nİşin Olsa tarafından hazırlanan tercih robotunda Sağlık Bakanlığının sözleşmeli personel alımına ilişkin kontenjanlar bir araya getirildi.\nSistemde;\n29.061 personel alımı kontenjanı,\n7.761 farklı ÖSYM tercih kodu,\n3.398 kurum,\nİl ve kurum bazında kontenjan dağılımları,\nMesleklere göre personel alımı listeleri,\nMezuniyet şartları,\nÖzel nitelik kodları\nyer alıyor.\nAdaylar herhangi bir ücret ödemeden tercih robotunu kullanabilecek.\nSAĞLIK BAKANLIĞI KPSS 2026/3 TERCİH ROBOTUNA GİRİŞ YAPIN\nLise, Ön Lisans ve Lisans İçin Ayrı Tercih Robotları Hazırlandı\nSağlık Bakanlığı KPSS 2026/3 tercih kılavuzunun İşin Olsa tarafından yapılan veri analizine göre öğrenim düzeylerine ilişkin kontenjan dağılımı da belli oldu.\nÖğrenim Düzeyi\nTercih Kodu\nKontenjan\nOrtaöğretim (Lise)\n914\n2.622\nÖn Lisans\n3.595\n9.582\nLisans\n3.252\n16.857\nToplam\n7.761\n29.061\nEn fazla kontenjan 16 bin 857 kişilik alımla lisans mezunlarına ayrıldı.\nAdayların yalnızca kendi eğitim düzeylerine uygun pozisyonları inceleyebilmeleri için lise, ön lisans ve lisans mezunlarına özel tercih robotu sayfaları da hazırlandı.\nSağlık Bakanlığı Tercih Robotu Nasıl Kullanılır?\nAdaylar İşin Olsa tercih robotu üzerinden birkaç adımda kendilerine uygun pozisyonları araştırabilecek.\nÖğrenim düzeyinizi belirleyin.\nMezun olduğunuz bölüm ve mesleğe uygun pozisyonları araştırın.\nÇalışmak istediğiniz illeri seçin.\nKurum ve hastane bazında kontenjanları karşılaştırın.\nPozisyonların nitelik kodlarını ve özel şartlarını inceleyin.\nTercih listenizi oluşturmadan önce ÖSYM kodlarını kontrol edin.\nÖzellikle birden fazla şehirde tercih yapmak isteyen adaylar, farklı hastanelerin kontenjanlarını karşılaştırarak daha bilinçli bir tercih sıralaması oluşturabilecek.\nEn Fazla Personel Alımı Yapılacak 10 İl\nTercih robotuna aktarılan güncel kontenjan verilerine göre İstanbul, Ankara ve Rize en fazla personel alımı yapılacak iller arasında ilk üç sırada bulunuyor.\nİl\nKontenjan\nİstanbul\n8.097\nAnkara\n2.452\nRize\n1.785\nSakarya\n1.693\nBursa\n1.236\nŞanlıurfa\n1.054\nTrabzon\n896\nİzmir\n775\nOrdu\n657\nKonya\n523\nDiğer illerin ve hastanelerin kontenjanlarına tercih robotu üzerinden ulaşılabilecek.\nHangi Hastanelere Daha Fazla Personel Alınacak?\nKPSS 2026/3 tercih kılavuzunda özellikle şehir hastanelerine ayrılan yüksek kontenjanlar öne çıkıyor.\nEn fazla personel alımı yapılacak bazı hastaneler şöyle:\nRize Şehir Hastanesi: 1.600\nSakarya Şehir Hastanesi: 1.498\nBaşakşehir Çam ve Sakura Şehir Hastanesi: 1.027\nAnkara Bilkent Şehir Hastanesi: 826\nTrabzon Şehir Hastanesi: 764\nAnkara Etlik Şehir Hastanesi: 747\nBakırköy Dr. Sadi Konuk Eğitim ve Araştırma Hastanesi: 514\nOrdu Şehir Hastanesi: 499\nAdaylar tercih robotu üzerinden bu hastanelere hangi mesleklerde kaç personel alınacağını da inceleyebilecek.\nTercih Yapmadan Önce Geçmiş KPSS Taban Puanlarını İnceleyin\nSağlık Bakanlığı personel alımında tercih sıralaması oluştururken geçmiş dönemlerdeki yerleştirme sonuçlarının incelenmesi de önem taşıyor.\nİşin Olsa KPSS Tercih Merkezi üzerinden adaylar önceki dönem tercih robotlarına ve geçmiş yerleştirmelerde oluşan taban ve tavan KPSS puanlarına ulaşabilecek.\nGeçmiş KPSS Taban Puanları ve Tercih Merkezi\nGeçmiş dönem puanlarının yeni yerleştirmede aynı şekilde oluşacağına ilişkin herhangi bir garanti bulunmadığı unutulmamalı.\nKPSS 2026/3 Tercihleri Ne Zaman Yapılacak?\nÖSYM tarafından açıklanan tercih takvimine göre Sağlık Bakanlığı personel alımı tercihleri 30 Aralık 2026 tarihinde başlayacak ve 7 Ocak 2027 tarihinde saat 23.59’da sona erecek.\nAdaylara en fazla 30 tercih hakkı verilirken yerleştirme ücreti 170 TL olarak belirlendi.\nİşin Olsa tercih robotu, adayların tercih hazırlıklarını kolaylaştırmak amacıyla geliştirilmiş bağımsız bir araçtır. Resmi tercih işlemlerinin mutlaka ÖSYM Aday İşlemleri Sistemi üzerinden tamamlanması gerekiyor.\nSağlık Bakanlığı KPSS 2026/3 Tercih Robotuna Giriş\nSağlık Bakanlığına atanmak isteyen adaylar aşağıdaki bağlantıyı kullanarak ücretsiz olarak tercih robotuna erişebilir.\n29 BİN 61 KONTENJAN İÇİN TERCİH ROBOTUNU AÇIN\nSağlık Bakanlığı personel alımına ilişkin yeni gelişmeler, branş analizleri, kontenjan dağılımları ve yerleştirme sonuçlarından anında haberdar olmak için\nİşin Olsa mobil uygulamasını indirin\nve bildirimleri açmayı unutmayın.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Teknisyen + alan/eğitim pozitif eşleşmesi bulunamadı",
+      "source": "https://www.isinolsa.com/sozlesmeli-personel-alimi/feed/",
+      "status": "rejected",
+      "title": "Sağlık Bakanlığı 29 Bin 61 Personel Alımı Tercih Robotu Yayında! KPSS 2026/3",
+      "url": "https://www.isinolsa.com/saglik-bakanligi-29-bin-61-personel-alimi-tercih-robotu-yayinda-kpss-2026-3/"
+    },
     "https://www.isinolsa.com/saglik-bakanligi-38-bin-personel-alimi-icin-gozler-16-kasimda-aciklama-gelecek-mi/": {
       "attempted_at": 1794635756.3922324,
       "checked_at": 1794635756.3922324,
@@ -23162,7 +23416,7 @@
     "https://www.isinolsa.com/saglik-bakanligi-buro-personeli-alimlari/": {
       "attempted_at": 1797681524.3811326,
       "checked_at": 1797681524.3811326,
-      "feed_body": "Sağlık Bakanlığı büro personeli alımında son iki dönemin kontenjanları, KPSS P3 taban puanları, 4597 nitelik kodu ve kabul edilen altı lisans bölümü.\nSağlık Bakanlığının 38 bin hekim dışı personel alımında büro personeline kaç yer ayrılacağı henüz açıklanmadı. Önceki iki yerleştirmede bu unvanın kontenjanı 215’ten 290’a çıkarken en düşük KPSS puanı 78,87123’ten 76,46140’a indi. Son alımda adaylar, 4597 nitelik kodu kapsamındaki altı lisans programından mezuniyet ve KPSS P3 puanıyla tercih yaptı.\nİlk yayın 24 Ekim 2026. Haber, 9 Aralık 2026’da iki yerleştirme döneminin sonuçları ve kurumlara göre puan dağılımıyla güncellendi.\n38 bin kişilik alımda büro personeli kontenjanı belli oldu mu?\nCumhurbaşkanı Recep Tayyip Erdoğan, 17 Ekim’de yaptığı açıklamada 2026 yılı bitmeden 38 bin hekim dışı personel için ilana çıkılacağını bildirdi. Sağlık Bakanı Kemal Memişoğlu da 16 Kasım’da hazırlıkların son aşamaya geldiğini açıkladı.\n9 Aralık itibarıyla büro personeli için kontenjan, tercih tarihi veya asgari KPSS puanı duyurulmadı.\nSağlık Bakanlığının 2027 yılı bütçesi, TBMM Genel Kurulunun\n9 Aralık Çarşamba\ngünkü görüşme programında yer alıyor. Büro personeli adaylarının nereleri tercih edebileceği ise Bakanlığın yayımlayacağı branş dağılımı ve tercih kılavuzuyla belli olacak.\nSağlık Bakanlığının 38 bin personel alımında kontenjan ve başvuru şartları\nBüro personeli taban puanı iki yerleştirmede nasıl değişti?\nSağlık Bakanlığı, KPSS 2025/4 döneminde\n215\n, KPSS 2025/5 döneminde\n290\nbüro personeli kontenjanı açtı. Her iki dönemde de kontenjanların tamamı doldu. İkinci yerleştirmede\n75 kişilik artış\nolurken Türkiye genelinde bu unvana yerleşen son adayın puanı\n2,41 puan\ndaha düşük gerçekleşti.\nYerleştirme dönemi\nKontenjan\nYerleşen\nEn düşük KPSS puanı\nKPSS 2025/4\n215\n215\n78,87123\nKPSS 2025/5\n290\n290\n76,46140\nSon alımdaki 290 kontenjanın\n120’si Bakanlığın merkez teşkilatına, 170’i taşra teşkilatına\nayrıldı. Böylece iki dönemde toplam\n505 büro personeli\nyerleşti. Yeni alımda hangi il ve kurumların büro personeli isteyeceği henüz belli değil.\nSağlık Bakanlığında 2025/4 ve 2025/5 taban puan karşılaştırması\nHangi kurum kaç puanla büro personeli aldı?\nKPSS 2025/5’te en düşük puan,\n10 kişilik kontenjanı bulunan Sağlık Yatırımları Genel Müdürlüğünde\noluştu. Bu birime yerleşen adayların puanları 76,46140 ile 76,76806 arasındaydı. Aynı dönemde İzmir Şehir Hastanesindeki iki pozisyona yerleşen adayların puanları ise 78,87123 ve 86,29531 oldu.\nKurum\nKontenjan\nEn düşük puan\nEn yüksek puan\nSağlık Yatırımları Genel Müdürlüğü\n10\n76,46140\n76,76806\nKamu Hastaneleri Genel Müdürlüğü\n14\n76,80588\n78,70689\nİzmir Şehir Hastanesi\n2\n78,87123\n86,29531\n78,87123 puanı iki ayrı sonuçta geçiyor.\nBu sayı, KPSS 2025/4’te Türkiye genelindeki en düşük büro personeli puanıydı. KPSS 2025/5’te ise İzmir Şehir Hastanesinin kapanış puanı oldu. Dolayısıyla İzmir’de çalışmak isteyen bir aday için 2025/5 karşılaştırmasında hastanenin kendi sonucu daha anlamlı. Yeni dönemin taban puanı, tercihler tamamlanıp adaylar yerleştirildiğinde ortaya çıkacak.\n4597 nitelik koduyla hangi bölüm mezunları tercih yapabildi?\nSon yerleştirmede büro personeli pozisyonları\nlisans düzeyinde\naçıldı. ÖSYM kılavuzundaki\n4597 nitelik kodu\n, şu altı lisans programından birini bitiren adayları kapsıyordu:\nSağlık Yönetimi\nSağlık İdaresi\nSağlık Kurumları Yönetimi\nSağlık Kurumları Yöneticiliği\nSağlık Kuruluşları Yöneticiliği\nSağlık Kurumları İşletmeciliği\nÖzellikle\nSağlık Kurumları İşletmeciliği\nmezunları için diplomanın düzeyi önemli. Önceki ilanda bu programın\nlisans mezuniyeti\nkabul edildi. Aynı adı taşıyan ön lisans programını bitirenlerin diploması, 4597 kodlu pozisyonun öğrenim şartını karşılamıyordu.\n2026 KPSS puanıyla büro personeli tercihi nasıl yapılacak?\nÖnceki alımın adı\nKPSS 2025/5\nolsa da yerleştirmede kullanılan puan\n2024 KPSS Lisans P3\npuanıydı. Bakan Memişoğlu yeni personel alımını 2026 KPSS puanlarıyla yapmayı hedeflediklerini açıkladı.\n2026 KPSS Lisans sonuçları 7 Ekim’de yayımlandı.\nBüro personeli tercih etmek isteyenler için sıradaki adım, yeni kılavuzda bu unvanın açılıp açılmadığını ve hangi mezuniyet kodunun istendiğini görmek.\nTıbbi sekreterlik düşünen adaylar için koşullar farklı. Son alımda ön lisans düzeyindeki\nsağlık teknikeri (tıbbi sekreter)\npozisyonunda\n3047\nkodu, Tıbbi Dokümantasyon ve Sekreterlik diploması ve\nKPSS P93\npuanı esas alındı. Büro personelinde ise\n4597\nkodu ve\nP3\nuygulandı. Her iki unvan aynı hastanede açılsa bile adayın tercih hakkını ilgili satırdaki eğitim şartı belirliyor.\nSağlık Bakanlığının büro personeli kontenjanları ve tercih tarihleri açıklandığında haberdar olmak için\nİşin Olsa’yı takip edebilir, mobil uygulamamızı indirebilirsiniz.",
+      "feed_body": "Sağlık Bakanlığı 982 büro personeli alacak. KPSS 2026/3 tercih tarihleri, 4597 nitelik kodu, mezuniyet şartları ve geçmiş taban KPSS puanları.\nSağlık Bakanlığı KPSS 2026/3 tercih kılavuzu yayımlandı. Büro personeli alımı için 982 kontenjan ayrıldı. İşte başvuru şartları, mezuniyet bölümleri ve geçmiş atama puanları.\nSağlık Bakanlığında büro personeli olarak görev yapmak isteyen üniversite mezunlarının beklediği kontenjanlar belli oldu. ÖSYM tarafından yayımlanan KPSS 2026/3 tercih kılavuzu kapsamında gerçekleştirilecek 29 bin 61 sözleşmeli personel alımının 982’si büro personeli pozisyonlarından oluşuyor.\nİşin Olsa olarak yeni tercih kılavuzunu incelediğimizde büro personeli kontenjanlarının önceki alımlara göre önemli ölçüde artırıldığını görüyoruz. Özellikle KPSS puanı nedeniyle önceki atamalarda yerleşemeyen Sağlık Yönetimi ve ilgili bölümlerin mezunları için yeni bir tercih dönemi başlıyor.\nSağlık Bakanlığı 982 Büro Personeli Alacak!\nSağlık Bakanlığı büro personeli alımları lisans mezunları arasından gerçekleştirilecek. Adayların yerleştirilmesinde 2026 yılında yapılan KPSS Lisans sınavından alınan KPSS P3 puanı kullanılacak.\nYeni alıma ilişkin öne çıkan bilgiler şöyle:\nAlım bilgisi\nAçıklama\nKurum\nSağlık Bakanlığı\nToplam personel alımı\n29.061\nBüro personeli kontenjanı\n982\nTercih kodu sayısı\n245\nÖğrenim düzeyi\nLisans\nKPSS puan türü\n2026 KPSS P3\nNitelik kodu\n4597\nİstihdam şekli\nSözleşmeli personel\nYerleştirme yöntemi\nMülakatsız, ÖSYM yerleştirmesi\nTercih tarihleri\n30 Aralık 2026 – 7 Ocak 2027\nAdaylar mezuniyetlerine uygun pozisyonları tercih edecek ve KPSS puan üstünlüğüne göre yerleştirilecek.\nBüro Personeli Kontenjanı Yüzde 238 Arttı!\nSağlık Bakanlığının geçmiş yıllarda gerçekleştirdiği büro personeli alımlarıyla karşılaştırıldığında yeni kontenjanın oldukça yüksek olduğu görülüyor.\n2025 yılında iki ayrı yerleştirme kapsamında toplam 505 büro personeli istihdam edilmişti. KPSS 2026/3 döneminde ise tek seferde 982 kişilik kontenjan açıldı.\nYerleştirme dönemi\nKontenjan\nKPSS 2025/4\n215\nKPSS 2025/5\n290\nKPSS 2026/3\n982\nBir önceki yerleştirmeye göre kontenjan 692 kişi artarken artış oranı yüzde 238,62 oldu. Yeni alımın kontenjanı, 2025 yılındaki iki yerleştirmenin toplamından da 477 kişi fazla.\nBüro Personeli Alımı Hangi İllerde Yapılacak?\nBüro personelleri, Sağlık Bakanlığına bağlı il sağlık müdürlüklerinde, devlet hastanelerinde, şehir hastanelerinde, eğitim ve araştırma hastanelerinde ve kılavuzda belirtilen diğer sağlık kuruluşlarında görevlendirilecek.\nKPSS 2026/3 tercih kılavuzunda yer alan bazı büro personeli kontenjanları şöyle:\nSağlık kuruluşu\nKontenjan\nÖSYM tercih kodu\nAntalya İl Sağlık Müdürlüğü\n25\n303012180\nAntalya Konyaaltı Devlet Hastanesi\n7\n303012194\nDarıca Farabi Eğitim ve Araştırma Hastanesi\n3\n303023772\nGündoğmuş İlçe Devlet Hastanesi\n2\n303012187\nKocaeli Şehir Hastanesi\n1\n303023758\nGebze Fatih Devlet Hastanesi\n1\n303023751\nYukarıdaki liste örnek kontenjanlardan oluşmaktadır. Adaylar 982 kişilik alımın tamamını, il ve kurum bazında İşin Olsa tercih robotu üzerinden inceleyebilir.\nSağlık Bakanlığı KPSS 2026/3 Tercih Robotu\nBüro Personeli Alımında Hangi Bölüm Mezunları Başvuru Yapabilecek?\nÖSYM tercih kılavuzunda büro personeli pozisyonları için 4597 nitelik kodu yer alıyor. Bu kod belirli sağlık yönetimi ve idarecilik lisans programlarını kapsıyor.\n4597 nitelik kodunun yerleşik mezuniyet kapsamındaki bölümler şunlardır:\nSağlık Yönetimi\nSağlık İdaresi\nSağlık Kurumları Yönetimi\nSağlık Kurumları Yöneticiliği\nSağlık Kuruluşları Yöneticiliği\nSağlık Kurumları İşletmeciliği\nAdayların tercih yapmadan önce güncel ÖSYM nitelik tablosunda yer alan mezuniyet şartını ve Aday İşlemleri Sistemi’ndeki eğitim kayıtlarını kontrol etmeleri gerekiyor.\nÖn Lisans Mezunları Başvuru Yapabilecek mi?\n982 büro personeli pozisyonu lisans düzeyinde açıldı. Bu nedenle Sağlık Kurumları İşletmeciliği gibi aynı veya benzer isimdeki iki yıllık ön lisans programlarından mezun olmak, tek başına bu alımın öğrenim şartını karşılamıyor.\nÖn lisans mezunlarının kendi eğitim düzeylerine uygun diğer sağlık personeli pozisyonlarını incelemeleri gerekiyor.\nBaşvuru Şartları Nelerdir?\nSağlık Bakanlığı büro personeli alımı için adayların genel olarak şu şartları karşılaması gerekiyor:\n657 sayılı Devlet Memurları Kanunu’nun 48. maddesinde belirtilen koşulları taşımak.\n2026 KPSS Lisans sınavına katılmış ve KPSS P3 puanı almış olmak.\nTercih tarihinde ilgili lisans programından mezun olmak.\nTercih edilen pozisyona ait nitelik kodlarını karşılamak.\nKamu görevine atanmasına engel bir durumu bulunmamak.\nSözleşmeli personel istihdamına ilişkin kılavuzda belirtilen koşulları sağlamak.\nHalen kamu kurumlarında 4/B veya 45/A kapsamında sözleşmeli olarak çalışan adayların kılavuzda belirtilen sınırlamalara ve istisnalara ayrıca dikkat etmeleri gerekiyor.\nSağlık Bakanlığı Büro Personeli Geçmiş Taban KPSS Puanları\nYeni tercih döneminde adayların en çok merak ettiği konulardan biri de büro personeli atama puanlarının kaç olacağı.\nSağlık Bakanlığının 2025 yılındaki iki yerleştirmesinde büro personeli kontenjanlarının tamamı dolarken en düşük yerleştirme puanı ikinci alımda gerilemişti.\nYerleştirme dönemi\nKontenjan\nYerleşen\nEn düşük KPSS puanı\nKPSS 2025/4\n215\n215\n78,87123\nKPSS 2025/5\n290\n290\n76,46140\nKPSS 2026/3\n982\nHenüz belli değil\nHenüz belli değil\n2025/4 döneminden 2025/5 dönemine geçilirken en düşük yerleştirme puanında yaklaşık 2,41 puanlık düşüş yaşanmıştı.\nÖnceki Alımda Hangi Kurum Kaç KPSS Puanıyla Kapattı?\nKPSS 2025/5 döneminde büro personeli alımı gerçekleştirilen bazı kurumların taban ve tavan puanları ise şu şekilde oluşmuştu:\nKurum\nKontenjan\nTaban puan\nTavan puan\nSağlık Yatırımları Genel Müdürlüğü\n10\n76,46140\n76,76806\nKamu Hastaneleri Genel Müdürlüğü\n14\n76,80588\n78,70689\nİzmir Şehir Hastanesi\n2\n78,87123\n86,29531\nÖzellikle kontenjanların yüksek olduğu kurumlar, tercih listesi hazırlayan adaylar açısından incelenmeye değer seçenekler arasında bulunuyor.\nBüro Personeli Alımı Taban KPSS Puanı 70’e Düşer mi?\nKPSS 2026/3 kapsamında büro personeli kontenjanının 982’ye yükselmesi, önceki atamalara göre daha düşük puanlarla yerleşme ihtimalini artırabilecek önemli bir unsur.\nAncak bu dönem yeni KPSS puanlarının kullanılacak olması nedeniyle geçmiş atama sonuçlarıyla birebir karşılaştırma yapmak mümkün değil.\nYerleştirme puanlarını belirleyecek başlıca etkenler şunlar:\nTercih yapacak aday sayısı.\nAdayların 2026 KPSS puan dağılımı.\nİllere ve hastanelere ayrılan kontenjanlar.\nBüyükşehirlere yönelik tercih yoğunluğu.\nAdayların tercih sıralamaları.\nİşin Olsa değerlendirmesine göre kontenjan artışı, düşük puanlı adaylar açısından olumlu bir gelişme. Özellikle 75-80 puan aralığındaki adayların kendilerini yalnızca büyükşehirlerle sınırlandırmadan uygun pozisyonları değerlendirmeleri faydalı olabilir.\n70-75 puan aralığında bulunan adayların da şartlarını taşıdıkları pozisyonları incelemeleri gerekiyor. Ancak bu puanlarla kesin yerleşme sağlanacağını söylemek henüz mümkün değil.\nEn Az Kaç KPSS Puanı ile Tercih Yapılabilecek?\nKPSS 2026/3 tercih kılavuzunda büro personeli pozisyonları için ayrıca 60, 65 veya 70 puanlık bir başvuru barajı belirtilmedi.\nİlgili KPSS P3 puanına sahip ve mezuniyet şartını karşılayan adaylar, diğer başvuru koşullarını da sağlamaları halinde tercih yapabilecek.\nTercih yapabilmek ile yerleşebilmek farklı süreçlerdir. Kesin taban puan, ÖSYM yerleştirmesi sonucunda ilgili pozisyona yerleşen son adayın puanıyla ortaya çıkacak.\nSağlık Bakanlığı Büro Personeli Tercihleri Ne Zaman Yapılacak?\nÖSYM tarafından açıklanan takvime göre tercihler 30 Aralık 2026 tarihinde başlayacak ve 7 Ocak 2027 tarihinde sona erecek.\nTercih başlangıcı: 30 Aralık 2026\nSon tercih tarihi: 7 Ocak 2027, saat 23.59\nYerleştirme ücreti: 170 TL\nSon ücret ödeme tarihi: 8 Ocak 2027\nEn fazla tercih sayısı: 30\nAdaylar tercihlerini ÖSYM Aday İşlemleri Sistemi üzerinden elektronik ortamda gerçekleştirecek.\nÖSYM Tercih Ekranı\nSağlık Bakanlığı Büro Personeli Tercih Robotu Yayımlandı\nİşin Olsa tarafından hazırlanan KPSS 2026/3 tercih robotu ile adaylar büro personeli kontenjanlarını tek ekran üzerinden inceleyebilecek.\nTercih robotunda öğrenim düzeyini lisans, pozisyonu büro personeli ve nitelik kodunu 4597 olarak seçerek ilgili kontenjanlara ulaşabilirsiniz.\n982 Büro Personeli Kontenjanını İncelemek İçin Tıklayınız\nSağlık Bakanlığı yerleştirme sonuçlarından, kesinleşen taban KPSS puanlarından ve yeni kamu personeli alımlarından anında haberdar olmak için İşin Olsa’yı takip edebilir,\nmobil uygulamamızı indirebilirsiniz\n.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
       "rejection_reason": "Teknisyen + alan/eğitim pozitif eşleşmesi bulunamadı",
