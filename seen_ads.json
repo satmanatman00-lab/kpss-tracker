@@ -409,12 +409,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/afyonkarahisar-saglik-bilimleri-24-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/afyonkarahisar-saglik-bilimleri-universitesi-1-isci-alacak": {
-      "attempted_at": 1797353143.1356785,
-      "checked_at": 1797353143.1356785,
+      "attempted_at": 1798668264.0011544,
+      "checked_at": 1798668264.0011544,
       "feed_body": "Afyonkarahisar Sağlık Bilimleri Üniversitesi İktisadi İşletmesi Müdürlüğü, 1 daimi Kantin Görevlisi alacak. Kadın adayların başvurularının değerlendirileceği ilanda son başvuru tarihi 18 Aralık 2026. Son başvuru: 19 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Afyonkarahisar Sağlık Bilimleri Üniversitesi 1 işçi alacak",
@@ -553,11 +553,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/ahmetli-belediyesi-ahbel-sirketi-1-egitmen-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/akbel-as-kahramanmarasta-24-gecici-beden-iscisi-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1798668192.830163,
+      "checked_at": 1798668192.830163,
       "feed_body": "Adayların 30.12.2026 tarihinde saat 17:00’ye kadar Dulkadiroğlu’nda şahsen başvuru yapması gerekiyor. İşçiler merkez ve ilçelerdeki hizmet birimlerinde çalışacak. Son başvuru: 30 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Akbel A.Ş. Kahramanmaraş’ta 24 geçici beden işçisi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/akbel-as-kahramanmarasta-24-gecici-beden-iscisi-alacak"
     },
@@ -980,12 +983,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/albel-as-5-beden-iscisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/albel-yapi-as-1-harita-ve-kadastro-teknikeri-alacak": {
-      "attempted_at": 1797353144.0528667,
-      "checked_at": 1797353144.0528667,
+      "attempted_at": 1798668266.3111198,
+      "checked_at": 1798668266.3111198,
       "feed_body": "ALBEL Yapı Anonim Şirketi, Samsun’un Alaçam ilçesinde daimi olarak çalışmak üzere 1 Harita ve Kadastro Teknikeri alacak. Başvurular 14.12.2026 - 16.12.2026 tarihlerinde şahsen yapılacak. Son başvuru: 16 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "ALBEL Yapı A.Ş. 1 Harita ve Kadastro Teknikeri alacak",
@@ -1076,12 +1079,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/altinoluk-ogretmenevi-1-kat-hizmetleri-elemani-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/altintas-sydv-2-gecici-isci-alacak": {
-      "attempted_at": 1797353145.6599426,
-      "checked_at": 1797353145.6599426,
+      "attempted_at": 1798668267.9046774,
+      "checked_at": 1798668267.9046774,
       "feed_body": "Altıntaş Sosyal Yardımlaşma ve Dayanışma Vakfı, Aile Destek Merkezi için 1 Proje Koordinatörü ve 1 Temizlik Personeli 9112.06 (Kadın) alacak. Şahsen yapılacak başvurular 17.12.2026 saat 15:00’te sona erecek. Son başvuru: 17 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Altıntaş SYDV 2 geçici işçi alacak",
@@ -1124,20 +1127,26 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/anadolu-universitesi-1-sozlesmeli-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/anadolu-universitesi-10-ogretim-elemani-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1798668193.6449964,
+      "checked_at": 1798668193.6449964,
       "feed_body": "Araştırma Görevlisi ve Öğretim Görevlisi adayları, 13.01.2027 tarihine kadar şartlarını taşıdıkları kadrolardan yalnızca birine internet üzerinden başvurabilecek. Son başvuru: 13 Ocak 2027.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: Akademik Personel",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Anadolu Üniversitesi 10 öğretim elemanı alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/anadolu-universitesi-10-ogretim-elemani-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/anadolu-universitesi-12-ogretim-uyesi-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1798668195.212079,
+      "checked_at": 1798668195.212079,
       "feed_body": "Anadolu Üniversitesi, profesör, doçent ve doktor öğretim üyesi kadroları için başvuruları yalnızca internet üzerinden alacak. Adaylar tek kadroya başvurabilecek. Son başvuru: 13 Ocak 2027.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: Akademik Personel",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Anadolu Üniversitesi 12 öğretim üyesi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/anadolu-universitesi-12-ogretim-uyesi-alacak"
     },
@@ -1634,8 +1643,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/asfat-1-insaat-isleri-uzmani-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/asfat-ankarada-1-teknik-ve-idari-personel-alacak": {
-      "attempted_at": 1797353147.2736154,
-      "checked_at": 1797353147.2736154,
+      "attempted_at": 1798668269.4988875,
+      "checked_at": 1798668269.4988875,
       "feed_body": "ASFAT, Ankara’da Teknik ve İdari Personel (TMY KADROSU) için 1 daimi işçi alacak. En az 5 yıl deneyim ve Terörle Mücadelede Malul Sayılmayacak Şekilde Yaralanan Belgesi aranan ilana 14.12.2026 tarihinde e-postayla başvurulacak. Son başvuru: 14 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -2160,20 +2169,26 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/bandirma-onyedi-eylul-universitesi-19-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/bandirma-onyedi-eylul-universitesi-27-ogretim-uyesi-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1798668196.8346143,
+      "checked_at": 1798668196.8346143,
       "feed_body": "Profesör, doçent ve doktor öğretim üyesi kadroları için başvurular 30.12.2026 ile 13.01.2027 arasında yalnızca çevrim içi yapılacak. Adaylar tek kadro seçebilecek. Son başvuru: 13 Ocak 2027.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: Akademik Personel",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Bandırma Onyedi Eylül Üniversitesi 27 öğretim üyesi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/bandirma-onyedi-eylul-universitesi-27-ogretim-uyesi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/bandirma-onyedi-eylul-universitesi-5-ogretim-elemani-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1798668198.4293895,
+      "checked_at": 1798668198.4293895,
       "feed_body": "Öğretim görevlisi adaylarında sektör deneyimi, araştırma görevlisi adaylarında ise ilgili alanda tezli yüksek lisans öğrencisi olma şartı aranıyor. Son başvuru: 13 Ocak 2027.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: Akademik Personel",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Bandırma Onyedi Eylül Üniversitesi 5 öğretim elemanı alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/bandirma-onyedi-eylul-universitesi-5-ogretim-elemani-alacak"
     },
@@ -3808,12 +3823,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/bozcaada-mahalli-idare-2-gecici-isci-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/bozcaada-mahalli-idare-2-temizlik-personeli-alacak": {
-      "attempted_at": 1797287412.2735326,
-      "checked_at": 1797287412.2735326,
+      "attempted_at": 1798668257.7554004,
+      "checked_at": 1798668257.7554004,
       "feed_body": "Bozcaada Mahalli İdare Personel Ltd.Şti., 11 Ay süreyle çalışacak 2 işçi alacak. Bozcaada’da ikamet eden adaylar, 18/12/2026 günü mesai bitimine kadar şahsen veya e-postayla başvurabilecek. Son başvuru: 18 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Bozcaada Mahalli İdare 2 temizlik personeli alacak",
@@ -4420,11 +4435,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/cameli-belediyesi-1-buro-personeli-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/cameli-belediyesi-sirketi-1-gecici-beden-iscisi-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1798668199.8762128,
+      "checked_at": 1798668199.8762128,
       "feed_body": "Çameli Belediyesi- Çambel Tar. Tur. Tan. Müh. Müş. İnş. San. veTic. Ltd. Şti. Denizli'de 1 geçici beden işçisi alacak. Adayların Çameli'de ikamet etmesi gerekiyor. Son başvuru: 31 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Çameli Belediyesi şirketi 1 geçici beden işçisi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/cameli-belediyesi-sirketi-1-gecici-beden-iscisi-alacak"
     },
@@ -5061,11 +5079,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/cerikli-belediyesi-1-kepce-operatoru-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/cerikli-belediyesi-sirketi-1-beden-iscisi-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1798668201.3329146,
+      "checked_at": 1798668201.3329146,
       "feed_body": "ÇERİKLİ BELEDİYE PERS.LTD.ŞTİ. ilanına 18 ile 35 yaş aralığındaki adaylar başvurabilecek. Çalışma günleri hafta içi ve cumartesi olarak belirlendi. Son başvuru: 3 Ocak 2027.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Çerikli Belediyesi şirketi 1 beden işçisi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/cerikli-belediyesi-sirketi-1-beden-iscisi-alacak"
     },
@@ -5082,11 +5103,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/cerkes-bel-tasimacilik-5-beden-iscisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/cesme-belediyesi-2-memur-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1798668202.9322107,
+      "checked_at": 1798668202.9322107,
       "feed_body": "İzmir’in Çeşme ilçesindeki memur kadrolarına belirli bölümlerden lisans mezunları başvurabilecek. Adaylardan KPSS puanı ve sürücü belgesi istenecek. Son başvuru: 17 Şubat 2027.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Teknisyen + alan/eğitim pozitif eşleşmesi bulunamadı",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Çeşme Belediyesi 2 memur alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/cesme-belediyesi-2-memur-alacak"
     },
@@ -5283,12 +5307,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/corum-belediyesi-personel-ltd-sti-4-isci-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/corum-beltur-6-garson-alacak": {
-      "attempted_at": 1797287414.117626,
-      "checked_at": 1797287414.117626,
+      "attempted_at": 1798668258.522038,
+      "checked_at": 1798668258.522038,
       "feed_body": "Çorum Beltur Kültür Turizm Ticaret A.Ş., 10 Ay süreyle Part Time çalışacak 6 GARSON (SERVİS ELEMANI) alacak. En az lise mezunu adaylar 14.12.2026 – 16.12.2026 tarihlerinde www.cokis.com.tr üzerinden veya ÇOKİŞ ofisinden başvurabilecek. Son başvuru: 16 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Çorum Beltur 6 garson alacak",
@@ -5727,11 +5751,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/didper-as-didimde-5-engelli-isci-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/didper-didim-belediyesinde-calisacak-386-gecici-isci-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1798668204.7420516,
+      "checked_at": 1798668204.7420516,
       "feed_body": "Didim’de ikamet eden adaylar 30.12.2026-06.01.2027 tarihleri arasında başvurabilecek. DİDPER, başvurusu uygun bulunan adayları 07.01.2027’de mülakata çağıracak. Son başvuru: 6 Ocak 2027.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "DİDPER, Didim Belediyesinde çalışacak 386 geçici işçi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/didper-didim-belediyesinde-calisacak-386-gecici-isci-alacak"
     },
@@ -8772,11 +8799,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/gopas-5-otopark-gorevlisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/gopkent-yonetim-as-1-is-guvenligi-uzmani-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1798668206.7783217,
+      "checked_at": 1798668206.7783217,
       "feed_body": "Daimi kadroya başvuracak adayların B sınıfı iş güvenliği uzmanı olması gerekiyor. İlanda deneyim şartı ve başvuru için istenen belge de yer alıyor. Son başvuru: 31 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Gopkent Yönetim A.Ş. 1 iş güvenliği uzmanı alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/gopkent-yonetim-as-1-is-guvenligi-uzmani-alacak"
     },
@@ -8949,11 +8979,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/guney-belediyesi-personel-ltd-sti-2-isci-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/guney-ege-kalkinma-ajansi-3-uzman-personel-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1798668208.4799936,
+      "checked_at": 1798668208.4799936,
       "feed_body": "Adaylar mezun oldukları bölüme göre KPSS puanıyla veya iş tecrübesiyle başvurabilecek. Elektronik başvurular 15.02.2027 saat 23:59’da sona erecek. Son başvuru: 15 Şubat 2027.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Güney Ege Kalkınma Ajansı 3 uzman personel alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/guney-ege-kalkinma-ajansi-3-uzman-personel-alacak"
     },
@@ -9474,11 +9507,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/ibn-haldun-universitesi-7-akademik-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/ic-anadolu-belediyeler-birligi-1-psikolog-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1798668210.288613,
+      "checked_at": 1798668210.288613,
       "feed_body": "Psikoloji lisans mezunları için 2026 yılı KPSS P3 puanının en az 60 olması ve en az (B) sınıfı sürücü belgesi şartı aranıyor. Başvurular 22/02/2027’de başlayacak. Son başvuru: 24 Şubat 2027.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Teknisyen + alan/eğitim pozitif eşleşmesi bulunamadı",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "İç Anadolu Belediyeler Birliği 1 psikolog alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/ic-anadolu-belediyeler-birligi-1-psikolog-alacak"
     },
@@ -9687,8 +9723,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/ilica-termal-as-1-maden-muhendisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/ilica-termal-as-5-beden-iscisi-alacak": {
-      "attempted_at": 1797287415.9538517,
-      "checked_at": 1797287415.9538517,
+      "attempted_at": 1798668260.1183448,
+      "checked_at": 1798668260.1183448,
       "feed_body": "Ilıca Termal A.Ş., Erzurum'un Aziziye ilçesinde 31.12.2026 tarihine kadar belirli süreli çalışacak 5 Adet Beden İşçisi (Genel) alacak. Başvurular 14/12/2026 saat 17:00'a kadar özgeçmişle şahsen yapılacak. Son başvuru: 14 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -11521,11 +11557,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/izenerji-8-ozel-guvenlik-gorevlisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/izfas-izmirde-2-daimi-isci-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1798668212.0620723,
+      "checked_at": 1798668212.0620723,
       "feed_body": "İZFAŞ, müdür ve satış uzmanı kadroları için başvuruları 04.01.2027’den 08.01.2027 saat 18:00’e kadar yalnızca e-postayla kabul edecek. Adaylardan fotoğraflı özgeçmiş istiyor. Son başvuru: 8 Ocak 2027.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "İZFAŞ İzmir’de 2 daimi işçi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/izfas-izmirde-2-daimi-isci-alacak"
     },
@@ -11758,11 +11797,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/kadbel-hizmet-imar-insaat-3-beden-iscisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/kadbel-kadirli-belediyesi-icin-2-daimi-beden-iscisi-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1798668213.6411784,
+      "checked_at": 1798668213.6411784,
       "feed_body": "Osmaniye’nin Kadirli ilçesindeki iş için adaylardan 6 ay deneyim isteniyor. Evrakını 30.12.2026 tarihinde şahsen teslim edenler başvurabilecek. Son başvuru: 30 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "KADBEL Kadirli Belediyesi için 2 daimi beden işçisi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/kadbel-kadirli-belediyesi-icin-2-daimi-beden-iscisi-alacak"
     },
@@ -12425,12 +12467,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/kartursas-1-halkla-iliskiler-destek-personeli-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/kartursas-1-kres-ogretmeni-ve-2-ce-ehliyetli-sofor-alacak": {
-      "attempted_at": 1797287417.7144277,
-      "checked_at": 1797287417.7144277,
+      "attempted_at": 1798668262.3564682,
+      "checked_at": 1798668262.3564682,
       "feed_body": "Karturşaş, Kartal’da daimi ve tam zamanlı çalışacak 1 Kreş Öğretmeni ve 2 CE Ehliyetli Şoför alacak. Adaylar CV’lerini 15.12.2026 tarihine kadar e-posta ile gönderebilecek. Son başvuru: 15 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Karturşaş 1 Kreş Öğretmeni ve 2 CE Ehliyetli Şoför alacak",
@@ -15125,11 +15167,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/merzifon-tansa-gida-4-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/mesudiye-belediye-baskanligi-1-sozlesmeli-egitmen-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1798668215.2359638,
+      "checked_at": 1798668215.2359638,
       "feed_body": "Ordu’nun Mesudiye ilçesindeki eğitmen pozisyonuna herhangi bir önlisans programından mezun olanlar başvurabilecek. Belediye başvuruları e-postayla alacak. Son başvuru: 17 Şubat 2027.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Teknisyen + alan/eğitim pozitif eşleşmesi bulunamadı",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Mesudiye Belediye Başkanlığı 1 sözleşmeli eğitmen alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/mesudiye-belediye-baskanligi-1-sozlesmeli-egitmen-alacak"
     },
@@ -15374,11 +15419,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/milli-saraylar-idaresi-baskanligi-38-sozlesmeli-personel-alacak-2"
     },
     "https://devlet.tc/tr/kamu-ilanlari/milli-savunma-bakanligi-68-uzman-yardimcisi-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1798668216.8436825,
+      "checked_at": 1798668216.8436825,
       "feed_body": "Ankara’daki kadrolar için adaylar yalnızca bir tercih yapabilecek. Son başvuru tarihi 01 Şubat 2027. Sınav ücreti çağrısı KPSS puan sırasına göre yapılacak. Son başvuru: 1 Şubat 2027.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: Uzman / Denetçi Yardımcısı",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Millî Savunma Bakanlığı 68 uzman yardımcısı alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/milli-savunma-bakanligi-68-uzman-yardimcisi-alacak"
     },
@@ -20093,11 +20141,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/tekirdag-buyuksehir-belediyesi-personel-as-7-personel-alacak-2"
     },
     "https://devlet.tc/tr/kamu-ilanlari/tekirdag-buyuksehir-belediyesi-sirketi-2-isci-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1798668218.6300147,
+      "checked_at": 1798668218.6300147,
       "feed_body": "Tekirdağ Büyükşehir Belediyesi Personel A.Ş. satın alma uzmanı ve muhasebe yetkilisi alacak. Adayların kendi alanlarında en az 5 yıl deneyimli olması gerekiyor. Son başvuru: 31 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Tekirdağ Büyükşehir Belediyesi şirketi 2 işçi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/tekirdag-buyuksehir-belediyesi-sirketi-2-isci-alacak"
     },
@@ -20234,11 +20285,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/tibu-1-ogretim-gorevlisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/ticaret-bakanligi-245-sozlesmeli-ve-kadrolu-personel-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1798668220.1999757,
+      "checked_at": 1798668220.1999757,
       "feed_body": "Başvurular 11.01.2027 tarihinde başlayacak ve 22.01.2027 saat 17:00'de sona erecek. Yalnızca gümrük muhafaza ve muayene memuru adayları sözlü sınava girecek. Son başvuru: 22 Ocak 2027.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Teknisyen + alan/eğitim pozitif eşleşmesi bulunamadı",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Ticaret Bakanlığı 245 sözleşmeli ve kadrolu personel alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/ticaret-bakanligi-245-sozlesmeli-ve-kadrolu-personel-alacak"
     },
@@ -20531,11 +20585,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/turk-alman-universitesi-19-akademik-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/turk-patent-ve-marka-kurumu-18-uzman-yardimcisi-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1798668235.553291,
+      "checked_at": 1798668235.553291,
       "feed_body": "Sınai Mülkiyet Uzman Yardımcısı kadroları için başvurular 31.12.2026 tarihinde başlayacak. Kurum, adayları her grupta KPSS puanına göre sözlü sınava çağıracak. Son başvuru: 30 Ocak 2027.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: Uzman / Denetçi Yardımcısı",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Türk Patent ve Marka Kurumu 18 uzman yardımcısı alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/turk-patent-ve-marka-kurumu-18-uzman-yardimcisi-alacak"
     },
@@ -21570,11 +21627,14 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/yeditepe-yapi-1-buro-personeli-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/yeditepe-yapi-1-daimi-agir-vasita-soforu-alacak": {
-      "checked_at": 0,
+      "attempted_at": 1798668236.3316417,
+      "checked_at": 1798668236.3316417,
       "feed_body": "Çekmeköy’de ikamet eden en az lise mezunu adaylar, ayrıntılı özgeçmişlerini 31.12.2026 tarihine kadar e-postayla gönderebilir. C-C1 ehliyet ve SRC belgeleri şart. Son başvuru: 31 Aralık 2026.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
-      "status": "pending",
+      "status": "rejected",
       "title": "Yeditepe Yapı 1 daimi ağır vasıta şoförü alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/yeditepe-yapi-1-daimi-agir-vasita-soforu-alacak"
     },
@@ -24067,11 +24127,14 @@
       "url": "https://www.isinolsa.com/kpss-2026-2-yerlestirme-sonuclari-aciklandi-3-bin-778-kadro-icin-sorgulama-ekrani/"
     },
     "https://www.isinolsa.com/kpss-2026-3-tercih-sureci-basladi-saglik-bakanligi-29-bin-61-personel-alacak/": {
-      "checked_at": 0,
+      "attempted_at": 1798668237.9714975,
+      "checked_at": 1798668237.9714975,
       "feed_body": "KPSS 2026/3 tercihleri başladı. Sağlık Bakanlığı 29 bin 61 personel alacak. Son gün 7 Ocak 2027, puan şartları ve tercih adımları haberimizde.\nKPSS 2026/3 tercih süreci 30 Aralık 2026 saat 11.00’de başladı. Sağlık Bakanlığına alınacak 29 bin 61 sözleşmeli personel için adaylar 7 Ocak 2027 saat 23.59’a kadar tercih yapabilecek.\nAlıma ilişkin ilan 30 Aralık tarihli Resmi Gazete’de yayımlandı. Yerleştirme, KPSS puanına göre ÖSYM tarafından yapılacak.\nKPSS 2026/3 Tercih Takvimi\nBaşlangıç:\n30 Aralık 2026, saat 11.00\nBitiş:\n7 Ocak 2027, saat 23.59\nTercih ücreti:\n170 TL\nÜcret için son gün:\n8 Ocak 2027\nTercih adresi:\nÖSYM Aday İşlemleri Sistemi\n29 Bin 61 Kadronun Öğrenim Düzeyine Göre Dağılımı\nLisans:\n16.857\nÖn lisans:\n9.582\nOrtaöğretim:\n2.622\nUnvanlara Göre Kontenjanlar\nHemşire:\n12.966\nSağlık teknikeri ve teknisyeni:\n9.678\nEbe:\n3.246\nSağlık lisansiyeri:\n1.221\nDiğer kadrolar:\n1.950\nTercih İçin Hangi KPSS Puanı Gerekiyor?\nLisans:\nKPSSP3\nÖn lisans:\nKPSSP93\nOrtaöğretim:\nKPSSP94\nAdayların puan şartının yanında 657 sayılı Kanun’un 48. maddesindeki genel koşulları taşıması ve tercih ettiği kadronun nitelik kodlarını karşılaması gerekiyor.\nKPSS 2026/3 Tercihi Nasıl Yapılır?\nÖSYM Aday İşlemleri Sistemine giriş yapın.\nKPSS-2026/3 tercih ekranını açın.\nNiteliğinize uyan kadro kodlarını kılavuzdan belirleyin.\nKadroları istek sıranıza göre dizin.\nListeyi kaydedip onaylayın.\nTercih ücretini süresi içinde yatırın.\nListeye gitmek istemediğiniz il veya kurumu eklemeyin ve işlemi son güne bırakmayın.\nBranş ayrıntıları için\nSağlık Bakanlığı 29 bin 61 personel alımı haberimizi\ninceleyebilirsiniz.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "notified_at": "2026-12-30T22:04:00.254672+00:00",
       "source": "https://www.isinolsa.com/sozlesmeli-personel-alimi/feed/",
-      "status": "pending",
+      "status": "notified",
       "title": "KPSS 2026/3 Tercih Süreci Başladı! Sağlık Bakanlığı 29 Bin 61 Personel Alacak",
       "url": "https://www.isinolsa.com/kpss-2026-3-tercih-sureci-basladi-saglik-bakanligi-29-bin-61-personel-alacak/"
     },
@@ -24373,14 +24436,17 @@
       "url": "https://www.isinolsa.com/saglik-bakanligi-29-bin-61-personel-alimi-ilani-yayimlandi-kpss-2026-3-tercih-kilavuzu/"
     },
     "https://www.isinolsa.com/saglik-bakanligi-29-bin-61-personel-alimi-nitelik-kodlari-ve-tercih-edilebilecek-kadrolar/": {
-      "checked_at": 0,
+      "attempted_at": 1798668240.2977526,
+      "checked_at": 1798668240.2977526,
       "feed_body": "Sağlık Bakanlığı 29.061 personel alımı KPSS 2026/3 nitelik kodları, mezuniyet şartları, tercih edilebilecek kadrolar ve branşlara göre kontenjanlar.\nSağlık Bakanlığının 29 bin 61 personel alımı için tercihler başladı. Lise, ön lisans ve lisans mezunlarının hangi pozisyonları tercih edebileceği KPSS 2026/3 nitelik kodlarıyla belli oldu.\nSağlık Bakanlığında görev almak isteyen binlerce aday için tercih süreci bugün başladı. ÖSYM tarafından yayımlanan KPSS 2026/3 tercih kılavuzuyla adayların mezuniyetlerine göre başvurabilecekleri pozisyonlar kesinleşti.\nHastanelerde hemşire, ebe ve sağlık teknikeri olarak çalışmak isteyenlerin yanı sıra elektrik, bilişim, mobilya, inşaat, makine ve sağlık yönetimi bölümlerinden mezun olan adaylara da kontenjan ayrıldı.\nAncak adayların tercih yapabilmesi için yalnızca KPSS puanına sahip olması yeterli değil. Mezuniyet bilgilerinin tercih edilecek pozisyonun nitelik koduyla uyumlu olması gerekiyor.\nSağlık Bakanlığı 29 Bin 61 Personel Alımı Kontenjanları\nBakanlık üç farklı öğrenim düzeyinden sözleşmeli personel istihdam edecek.\nÖğrenim düzeyi\nKontenjan\nKPSS puan türü\nTercih kodu sayısı\nLise\n2.622\nP94\n914\nÖn lisans\n9.582\nP93\n3.595\nLisans\n16.857\nP3\n3.252\nToplam\n29.061\n7.761\nEn fazla kontenjan dört yıllık üniversite mezunlarına ayrıldı. Yerleştirmelerde 2026 yılında yapılan KPSS sınavlarının sonuçları kullanılacak.\nLise Mezunları İçin KPSS Nitelik Kodları\nLise mezunlarına ayrılan 2 bin 622 kontenjanın 526’sını teknik hizmetlerde görev yapacak teknisyenler oluşturuyor.\n526 Teknisyen Alımı İçin Nitelik Kodları\nNitelik kodu\nMezuniyet alanı\nKontenjan\n2011\nBilişim Teknolojileri\n65\n2013\nBiyomedikal Cihaz Teknolojileri\n97\n2023\nElektrik-Elektronik ve ilgili Endüstriyel Otomasyon dalları\n137\n2051\nİnşaat Teknolojisi ve ilgili Ahşap Yapı dalı\n61\n2065\nMetal Teknolojisi\n26\n2071\nAhşap, Mobilya ve İç Mekan Tasarımı ile ilgili dallar\n21\n2111, 2112\nTesisat Teknolojisi ve İklimlendirme\n119\nToplam\n526\nÖzellikle elektrik ve elektronik alanından mezun olan adayların tercih edebileceği 137 pozisyon bulunuyor. Endüstriyel otomasyon alanının kılavuzda belirtilen dallarından mezun olanlar da bu pozisyonları tercih edebilecek.\nSağlık Meslek Lisesi Mezunları İçin Nitelik Kodları\nNitelik kodu\nPozisyon\nKontenjan\n2087\nAcil Tıp Teknisyeni\n315\n2089\nAnestezi Teknisyeni\n7\n2091\nÇevre Sağlığı Teknisyeni\n17\n2097\nRöntgen Teknisyeni\n21\n2099\nLaboratuvar Teknisyeni\n5\n2101\nTıbbi Sekreter\n21\n2125\nHemşire\n1.703\n2127\nEbe\n7\nToplam\n2.096\n2125 nitelik koduyla en fazla kontenjan hemşirelik pozisyonlarına ayrıldı. Ancak sağlık meslek lisesi mezunu olmak tek başına yeterli değil. Adayın mezun olduğu alan ve dalın ÖSYM tarafından belirtilen koşulları karşılaması gerekiyor.\nÖn Lisans Mezunları İçin KPSS Nitelik Kodları\nİki yıllık üniversite mezunları için 9 bin 582 kontenjan açıldı. Sağlık alanındaki bölümlerin dışında teknik bölümlerden mezun olan adaylar da tercih yapabilecek.\nSağlık Teknikeri Alımı Nitelik Kodları ve Kontenjanları\nNitelik kodu\nBranş\nKontenjan\n3005\nİlk ve Acil Yardım (Paramedik)\n1.791\n3007\nAnestezi\n343\n3008\nEczane Hizmetleri\n239\n3009\nAmeliyathane Hizmetleri\n42\n3011\nAğız ve Diş Sağlığı\n590\n3013\nDiş Protez\n21\n3015\nEvde Hasta Bakımı\n56\n3016\nPodoloji\n11\n3020\nYaşlı Bakımı\n55\n3023\nTıbbi Laboratuvar\n605\n3024\nAdli Tıp\n4\n3025\nPatoloji Laboratuvarı\n162\n3028\nNükleer Tıp\n42\n3029\nOdyometri\n109\n3031\nOptisyenlik\n35\n3033\nOrtopedik Protez ve Ortez\n62\n3037\nTıbbi Görüntüleme ve Radyoloji\n1.644\n3039\nRadyoterapi\n20\n3041\nElektronörofizyoloji\n168\n3045\nİş ve Uğraşı Terapisi\n21\n3047\nTıbbi Dokümantasyon ve Sekreterlik\n2.533\n3051\nFizik Tedavi\n192\n3057\nDiyaliz\n342\n3064\nÇevre Sağlığı\n205\nToplam\n9.292\nÖn lisans mezunları arasında en fazla kontenjan 3047 nitelik koduyla tıbbi sekreterlere ayrıldı. İlk ve acil yardım ile tıbbi görüntüleme branşları da yüksek kontenjanlarıyla öne çıkıyor.\nTeknik Bölüm Mezunlarına 290 Kontenjan\nSağlık Bakanlığı hastanelerin teknik altyapısında görevlendirmek üzere aşağıdaki bölümlerden de personel alacak.\nNitelik kodu\nMezuniyet alanı\nKontenjan\n3035\nBiyomedikal Cihaz Teknolojisi, Biyomedikal Bilimler\n80\n3065\nAğaç İşleri, Mobilya ve Dekorasyon\n8\n3225, 3255\nİnşaat ve Yapı Yalıtım Teknolojileri\n31\n3233, 3235, 3485\nDoğalgaz, İklimlendirme ve Tesisat\n51\n3248\nKılavuzda belirtilen Bilgisayar ve Bilişim programları\n38\n3290\nElektrik ve Elektrik Teknolojisi\n70\n3364\nKaynak Teknolojisi ve ilgili programlar\n12\nToplam\n290\nSağlık bölümü mezunu olmayan adayların da bu kontenjanları incelemesinde fayda var. Örneğin biyomedikal cihaz teknolojisi mezunları hastanelerde tekniker olarak görev yapabilecek.\nLisans Mezunları İçin KPSS Nitelik Kodları\nDört yıllık üniversite mezunlarına ayrılan 16 bin 857 kontenjanın 11 bin 263’ü hemşirelik, 3 bin 239’u ise ebelik pozisyonlarından oluşuyor.\nNitelik kodu\nPozisyon\nKontenjan\n4131\nPsikolog\n50\n4148\nÇocuk Gelişimcisi\n143\n4177\nSosyal Çalışmacı\n146\n4571\nBiyolog\n20\n4587\nFizyoterapist\n325\n4597\nBüro Personeli\n982\n4599, 7334\nPerfüzyonist\n52\n4600\nErgoterapist\n21\n4601, 7332\nDil ve Konuşma Terapisti\n61\n4602, 7333\nOdyolog\n41\n4603\nEbe\n3.239\n4605\nHemşire\n11.263\n4747\nMimar\n36\n4759\nPeyzaj Mimarlığıyla ilgili teknik pozisyon\n1\n4797\nDiyetisyen\n188\n7335\nSağlık Fizikçisi\n24\n7336\nKlinik Psikolog\n150\nBranşa göre değişiyor\nMühendis\n115\nToplam\n16.857\nMühendis Alımı Nitelik Kodları\nBakanlığa mühendis olarak atanmak isteyen adayların incelemesi gereken nitelik kodları arasında şunlar yer alıyor:\n4577: Biyomedikal Mühendisliği veya Tıp Mühendisliği.\n4611: Elektrik ve Elektrik-Elektronik Mühendisliği.\n4639: Makine ve ilgili mühendislik programları.\n4669: İnşaat Mühendisliği.\n4685: Jeoloji ve ilgili mühendislik programları.\n4689: Harita, Geomatik ve ilgili mühendislik programları.\n4703: Endüstri, Sistem ve ilgili mühendislik programları.\nMühendislik pozisyonlarında tercih edilecek kurumun karşısındaki nitelik kodu ve kabul edilen lisans programları mutlaka kontrol edilmeli.\n4597 Nitelik Kodu ile Kimler Büro Personeli Olabilecek?\nSağlık Bakanlığının 982 büro personeli alımı, özellikle sağlık yönetimi mezunları için önemli bir istihdam fırsatı oluşturuyor.\n4597 nitelik kodunun kapsadığı programlar arasında Sağlık Yönetimi, Sağlık İdaresi, Sağlık Kurumları Yönetimi, Sağlık Kurumları Yöneticiliği ve ilgili sağlık kurumları işletmeciliği programları bulunuyor.\nİşletme, İktisat veya Kamu Yönetimi mezunu olmak ise tek başına bu kodun şartlarını karşılamıyor.\n2001, 3001 ve 4001 Nitelik Kodları Var mı?\nKamu personeli alımlarında herhangi bir bölümden mezun olan adaylar için kullanılan genel mezuniyet kodları da merak ediliyor.\nNitelik kodu\nAnlamı\nBu alımda bulunuyor mu?\n2001\nHerhangi bir lise mezunu olmak\nHayır\n3001\nHerhangi bir ön lisans mezunu olmak\nHayır\n4001\nHerhangi bir lisans mezunu olmak\nHayır\nSağlık Bakanlığının KPSS 2026/3 alımına ait nitelik listesinde bu üç genel mezuniyet kodu bulunmuyor. Adayların ilan edilen pozisyonların mesleki mezuniyet veya özel eğitim şartlarını karşılamaları gerekiyor.\nBir Pozisyonda İki Nitelik Kodu Varsa Ne Yapılacak?\nTercih kılavuzunda bazı pozisyonların karşısında birden fazla mezuniyet kodu yer alıyor.\nÖrneğin 2111 ve 2112 kodlarının birlikte bulunduğu teknisyen pozisyonları, belirtilen iki mezuniyet şartından birini karşılayan adaylar tarafından tercih edilebilecek.\nAncak mezuniyet kodunun yanında sertifika, lisansüstü eğitim veya başka bir özel şart bulunması farklı şekilde değerlendiriliyor. Adayların ilgili pozisyonun bütün zorunlu koşullarını sağlaması gerekiyor.\nNitelik Kodu ile ÖSYM Tercih Kodu Aynı Şey Değil\nTercih sırasında en sık karıştırılan konulardan biri de nitelik koduyla ÖSYM tercih kodunun birbirinden farklı olması.\nÖrneğin ön lisans tercih tablosunda yer alan Niğde Çiftlik 1 Nolu Acil Sağlık Hizmetleri İstasyonu pozisyonu şöyle:\nBilgi\nAçıklama\nPozisyon\nSağlık Teknikeri (İlk ve Acil Yardım)\nKontenjan\n1\nNitelik kodu\n3005\nÖSYM tercih kodu\n203030023\nKPSS puan türü\nP93\n3005 kodu adayın hangi mezuniyet şartını karşılaması gerektiğini ifade ediyor. ÖSYM tercih ekranına yazılması gereken kod ise 203030023.\n60, 65, 70 ve 75 KPSS Puanı Olanlar Tercih Yapabilecek mi?\nÖSYM’nin yayımladığı tercih kılavuzunda bütün pozisyonlar için geçerli genel bir 60 veya 70 KPSS puanı alt sınırı belirlenmedi.\nGeçerli 2026 KPSS puanı bulunan ve ilgili pozisyonun şartlarını karşılayan adaylar tercih yapabilecek.\nBununla birlikte tercih yapabilmek, atanma garantisi anlamına gelmiyor. Her pozisyonun taban puanı, başvuran adayların puanları ve tercih sıralamalarına göre yerleştirme sonrasında oluşacak.\nTercih Yapmadan Önce Bu 5 Bilgiyi Kontrol Edin\nÖSYM sisteminde kayıtlı mezuniyet alanınızın doğruluğunu.\nMezuniyetinizin pozisyonun nitelik koduna uygunluğunu.\nVarsa özel belge ve eğitim şartlarını.\nPozisyonun görev tanımını ve çalışacağınız kurumu.\nÖSYM tercih kodunu ve tercih sıralamanızı.\nÖzellikle 2087 ve 3005 nitelik kodlarıyla tercih yapacak acil sağlık personeli adaylarının ambulans sürücülüğüne ilişkin görev açıklamalarını da okumaları gerekiyor.\nAyrıca adayın mezuniyet şartını tercihini ÖSYM’ye gönderdiği gün itibarıyla sağlaması zorunlu. Gerekli şartları karşılamadığı halde yerleşen adayın ataması yapılmayacak.\nSağlık Bakanlığı KPSS 2026/3 Tercih Robotu Yayında\nİşin Olsa tarafından hazırlanan ücretsiz tercih robotuyla 29 bin 61 kontenjanın tamamını mezuniyetinize, nitelik kodunuza, mesleğinize ve çalışmak istediğiniz şehre göre inceleyebilirsiniz.\n595 sayfalık kontenjan tablolarını tek tek incelemek yerine aradığınız pozisyonlara kısa sürede ulaşabilirsiniz.\nSAĞLIK BAKANLIĞI KPSS 2026/3 TERCİH ROBOTUNA GİRİŞ YAPIN\nTercih robotu hazırlık amacıyla kullanılmaktadır. Resmi tercih işlemleri ÖSYM Aday İşlemleri Sistemi üzerinden tamamlanmalıdır.\nSağlık Bakanlığı Personel Alımı Tercihleri Ne Zaman Bitecek?\nÖSYM’nin 30 Aralık 2026 tarihli açıklamasına göre tercih işlemleri bugün başladı.\nİşlem\nTarih ve bilgi\nTercih başlangıcı\n30 Aralık 2026, saat 11.00\nTercih bitişi\n7 Ocak 2027, saat 23.59\nTercih ücreti\n170 TL\nElektronik ödeme son günü\n8 Ocak 2027, saat 23.59\nTercih hakkı\nEn fazla 30\nMülakat\nYok\nİstihdam şekli\n4/B ve 45/A sözleşmeli personel\nÖSYM TERCİH EKRANINA GİRİŞ YAPIN\nSağlık Bakanlığı personel alımı tercih sonuçlarından, kesinleşen KPSS taban puanlarından ve atama işlemlerinden anında haberdar olmak için İşin Olsa’yı takip edebilir, İşin Olsa mobil uygulamasını indirebilirsiniz.\nİŞİN OLSA\nKPSS 2026/3 Nitelik Kodu Sorgulama\nSağlık Bakanlığı 29.061 sözleşmeli personel alımı\n2.622\nLise\n9.582\nÖn lisans\n16.857\nLisans\nÖğrenim düzeyi\nTüm öğrenim düzeyleri\nLise\nÖn lisans\nLisans\nNitelik kodu, mezuniyet veya meslek\n2023\n2087\n3005\n3047\n4597\n4605\nNitelik kodunu sorgula\nTemizle\nAraç yükleniyor…\nDaha fazla sonuç göster\nTüm il ve hastane kontenjanlarını incele →\nVeriler KPSS 2026/3 dönemine aittir.\n      Birden fazla kodun ortak kontenjanı ayrı ayrı\n      toplanmaz. Bölüm adları özetlenmiştir.\n      Özel şartlar ve kesin uygunluk için\nÖSYM nitelik listesini\nve\ntercih kılavuzunu\ninceleyin.\n      Resmi tercihler ÖSYM AİS üzerinden yapılır.",
       "feed_pdf_urls": [
         "https://dokuman.osym.gov.tr/web/2026/12/nitelikler-aha8fi-29124722.pdf",
         "https://dokuman.osym.gov.tr/web/2026/12/genel-bilgiler-6aqtc2-29124432.pdf"
       ],
+      "filter_id": "dabceb2baf083817",
+      "notified_at": "2026-12-30T22:04:08.118285+00:00",
       "source": "https://www.isinolsa.com/sozlesmeli-personel-alimi/feed/",
-      "status": "pending",
+      "status": "notified",
       "title": "Sağlık Bakanlığı 29 Bin 61 Personel Alımı: Nitelik Kodları ve Tercih Edilebilecek Kadrolar",
       "url": "https://www.isinolsa.com/saglik-bakanligi-29-bin-61-personel-alimi-nitelik-kodlari-ve-tercih-edilebilecek-kadrolar/"
     },
@@ -24409,29 +24475,38 @@
       "url": "https://www.isinolsa.com/saglik-bakanligi-29-bin-61-personel-alimi-tercih-robotu-yayinda-kpss-2026-3/"
     },
     "https://www.isinolsa.com/saglik-bakanligi-325-fizyoterapist-alimi-kpss-taban-puanlari/": {
-      "checked_at": 0,
+      "attempted_at": 1798668248.1606004,
+      "checked_at": 1798668248.1606004,
       "feed_body": "Sağlık Bakanlığı 68 ilde 325 fizyoterapist alacak. KPSS 2026/3 il il kontenjan listesi, 4587 nitelik kodu ve tahmini atama puanları.\nSpot:\nSağlık Bakanlığı 68 ilde 325 fizyoterapist alacak. Kontenjan yüzde 144,4 arttı. İl il alım listesi, mezuniyet şartları ve tahmini KPSS taban puanları.\nSağlık Bakanlığının 29 bin 61 sözleşmeli personel alımı kapsamında fizyoterapist adaylarını ilgilendiren kontenjanlar belli oldu. ÖSYM tarafından yayımlanan KPSS 2026/3 tercih kılavuzuna göre Türkiye genelinde 325 fizyoterapist istihdam edilecek.\nBir önceki yerleştirmede 133 kişilik kontenjan ayrılan fizyoterapist pozisyonlarında yeni alım sayısı iki katından fazla arttı.\nİşin Olsa olarak ÖSYM’nin güncel tercih kılavuzunu ve geçmiş yerleştirme sonuçlarını karşılaştırarak fizyoterapist adayları için il ve kurum bazında kontenjan analizi hazırladık.\nSağlık Bakanlığı 325 Fizyoterapist Alacak\nSağlık Bakanlığı, 657 sayılı Devlet Memurları Kanunu’nun 4/B maddesi ve 663 sayılı KHK’nin 45/A maddesi kapsamında sözleşmeli sağlık personeli istihdam edecek.\nFizyoterapist alımına ilişkin genel bilgiler şöyle:\nAlım bilgileri\nAçıklama\nKurum\nSağlık Bakanlığı\nPozisyon\nFizyoterapist\nKontenjan\n325\nÖğrenim düzeyi\nLisans\nAlım yapılacak il sayısı\n68\nFarklı tercih kodu\n209\nKPSS puan türü\nP3\nNitelik kodu\n4587\nMülakat\nYok\nFizyoterapistler hastanelerin yanı sıra ilçe sağlık müdürlükleri ve diğer sağlık kuruluşlarında da istihdam edilecek.\nFizyoterapist Alımı İl İl Kontenjan Listesi\nÖSYM’nin KPSS 2026/3 tercih kılavuzunda yer alan lisans düzeyindeki fizyoterapist pozisyonlarının incelenmesiyle hazırlanan 68 ilin kontenjan dağılımı şöyle:\nİl\nKontenjan\nAdana\n2\nAfyonkarahisar\n3\nAğrı\n3\nAksaray\n2\nAnkara\n18\nAntalya\n3\nArdahan\n1\nAydın\n3\nBalıkesir\n5\nBatman\n2\nBayburt\n1\nBingöl\n4\nBurdur\n1\nBursa\n3\nÇankırı\n1\nÇorum\n2\nDiyarbakır\n3\nDüzce\n4\nEdirne\n3\nElazığ\n2\nErzincan\n1\nErzurum\n3\nEskişehir\n2\nGaziantep\n7\nGiresun\n3\nHakkari\n2\nHatay\n3\nIğdır\n2\nIsparta\n1\nİstanbul\n52\nİzmir\n4\nKahramanmaraş\n6\nKaraman\n1\nKars\n1\nKastamonu\n3\nKayseri\n2\nKırıkkale\n1\nKırklareli\n4\nKırşehir\n4\nKilis\n1\nKocaeli\n2\nKonya\n6\nKütahya\n8\nMalatya\n2\nManisa\n3\nMardin\n2\nMersin\n2\nMuğla\n2\nMuş\n6\nNevşehir\n5\nOrdu\n5\nOsmaniye\n1\nRize\n26\nSakarya\n13\nSamsun\n4\nSiirt\n6\nSinop\n2\nSivas\n4\nŞanlıurfa\n19\nŞırnak\n4\nTekirdağ\n5\nTokat\n5\nTrabzon\n12\nTunceli\n1\nUşak\n1\nVan\n7\nYozgat\n1\nZonguldak\n2\nToplam\n325\nİstanbul 52 kişilik kontenjanla ilk sırada yer alırken Rize 26, Şanlıurfa 19, Ankara 18 ve Sakarya 13 kişilik kontenjanla İstanbul’u takip ediyor.\nYalnızca bu beş ile 128 fizyoterapist kontenjanı ayrıldı. Bu sayı toplam alımın yaklaşık yüzde 39,4’ünü oluşturuyor.\nEn Fazla Fizyoterapist Alacak Hastaneler\nSağlık Bakanlığı fizyoterapist alımında özellikle fizik tedavi ve rehabilitasyon hastaneleri ile yeni şehir hastanelerine ayrılan kontenjanlar öne çıkıyor.\nEn yüksek kontenjan açılan hastanelerden bazıları şöyle:\nHastane\nÖSYM tercih kodu\nKontenjan\nİstanbul Fizik Tedavi ve Rehabilitasyon Eğitim ve Araştırma Hastanesi\n303020216\n22\nRize Şehir Hastanesi\n303028021\n20\nSakarya Şehir Hastanesi\n303028364\n10\nŞanlıurfa Şehir Hastanesi\n303029848\n6\nTrabzon Maçka Ömer Burhanoğlu Fizik Tedavi ve Rehabilitasyon Hastanesi\n303031451\n6\nGaziosmanpaşa Eğitim ve Araştırma Hastanesi\n303020132\n5\nKütahya Fizik Tedavi ve Rehabilitasyon Hastanesi\n303025207\n5\nNevşehir Kozaklı Fizik Tedavi ve Rehabilitasyon Hastanesi\n303027230\n5\nAnkara Bilkent Şehir Hastanesi\n303011928\n3\nGaziantep Şehir Hastanesi\n303017745\n3\nBayrampaşa Devlet Hastanesi\n303020174\n3\nBaşakşehir Çam ve Sakura Şehir Hastanesi\n303020230\n3\nKırşehir Eğitim ve Araştırma Hastanesi\n303023555\n3\nMuş Devlet Hastanesi\n303027048\n3\nOrdu Şehir Hastanesi\n303027552\n3\nSiirt Eğitim ve Araştırma Hastanesi\n303028952\n3\nTrabzon Şehir Hastanesi\n303031458\n3\nİstanbul Fizik Tedavi ve Rehabilitasyon Eğitim ve Araştırma Hastanesi ile Rize Şehir Hastanesine toplam 42 fizyoterapist alınacak.\nAdayların yeni şehir hastanelerinin açılış ve geçici görev yeri süreçlerine ilişkin özel açıklamaları tercih yapmadan önce kontrol etmeleri gerekiyor.\nFizyoterapist Alımı Başvuru Şartları Neler?\nSağlık Bakanlığının fizyoterapist pozisyonlarına tercih yapacak adayların aşağıdaki şartları karşılamaları gerekiyor:\nİlgili dört yıllık lisans programından mezun olmak,\n2026 KPSS Lisans sınavına katılmış ve geçerli P3 puanı almış olmak,\nKamu personeli istihdamı için gerekli genel şartları taşımak,\nGörevini yapmasına engel bir durumunun bulunmaması,\nSözleşmeli personel istihdamına ilişkin mevzuat şartlarını karşılamak.\nYerleştirmeler adayların KPSS puanları ve tercih sıralamaları esas alınarak ÖSYM tarafından yapılacak. Ayrıca mülakat veya yazılı sınav uygulanmayacak.\n4587 Nitelik Kodu Hangi Bölümleri Kapsıyor?\nÖSYM tercih kılavuzunda fizyoterapist pozisyonlarının tamamında 4587 nitelik kodu yer alıyor.\nBu kod kapsamında aşağıdaki lisans programlarından mezun olan adaylar tercih yapabilecek:\nFizik Tedavi ve Rehabilitasyon\nFizyoterapi ve Rehabilitasyon\nİki yıllık fizyoterapi ön lisans programı mezunları ise bu 325 fizyoterapist kontenjanına başvuramayacak. Ön lisans mezunlarına ayrılan sağlık teknikeri pozisyonlarının ayrıca incelenmesi gerekiyor.\nGeçmiş Yıllarda Fizyoterapist KPSS Taban Puanları Kaç Oldu?\nÖSYM’nin KPSS 2025/4 ve KPSS 2025/5 yerleştirme sonuçları incelendiğinde fizyoterapist atamalarında taban puanların 90 puanın üzerinde oluştuğu görülüyor.\nAtama dönemi\nKontenjan\nYerleşen\nEn düşük KPSS\nEn yüksek KPSS\nKPSS 2025/4\n121\n121\n91,13395\n99,43674\nKPSS 2025/5\n133\n133\n90,68268\n97,07973\nKPSS 2026/3\n325\nHenüz belli değil\n–\n–\nKPSS 2025/4 yerleştirmesinde en düşük puan Kars Kağızman İlçe Sağlık Müdürlüğünde 91,13395 olarak oluştu.\nKPSS 2025/5 döneminde ise Hakkari Şemdinli Devlet Hastanesine 90,68268 puanla yerleştirme yapıldı.\nÖnceki iki yerleştirmede açılan fizyoterapist kontenjanlarının tamamı doldu.\nHastanelere Göre Geçmiş Fizyoterapist Atama Puanları\nKurum\nAtama dönemi\nTaban KPSS\nHakkari Şemdinli Devlet Hastanesi\n2025/5\n90,68268\nAğrı Fizik Tedavi ve Rehabilitasyon Hastanesi\n2025/5\n90,84587\nAdıyaman Gölbaşı İlçe Sağlık Müdürlüğü\n2025/5\n90,87079\nİstanbul Haseki Eğitim ve Araştırma Hastanesi\n2025/5\n91,11456\nBaşakşehir Çam ve Sakura Şehir Hastanesi\n2025/5\n91,12746\nNevşehir Kozaklı Fizik Tedavi ve Rehabilitasyon Hastanesi\n2025/5\n91,13550\nKastamonu Fizik Tedavi ve Rehabilitasyon Hastanesi\n2025/5\n91,42602\nGaziosmanpaşa Eğitim ve Araştırma Hastanesi\n2025/5\n91,67627\nRize Merkez Toplum Sağlığı Merkezi\n2025/5\n92,56787\nBu verilerden hareketle fizyoterapist atamalarında geçmiş dönemlerde yüksek bir rekabet yaşandığı söylenebilir.\nFizyoterapist Kontenjanı Yüzde 144,4 Arttı\nSağlık Bakanlığının 2025 yılındaki iki yerleştirmesinde toplam 254 fizyoterapist alındı. Yeni KPSS 2026/3 yerleştirmesinde ise tek seferde 325 kişilik kontenjan açıldı.\nAtama dönemi\nFizyoterapist kontenjanı\nKPSS 2025/4\n121\nKPSS 2025/5\n133\nKPSS 2026/3\n325\nBir önceki alıma göre 192 kişilik ek kontenjan oluşturuldu. Bu da yüzde 144,4’lük bir artış anlamına geliyor.\nÖzellikle daha önce 90 puanın hemen altında kalan adaylar açısından yeni kontenjan artışının önemli bir gelişme olduğu değerlendiriliyor.\nAncak yeni KPSS puanlarının adaylar arasındaki dağılımı ve tercih yoğunluğu, geçmiş yıllarda oluşan puanlardan farklı sonuçlar ortaya çıkarabilir.\n2026 Fizyoterapist KPSS Atama Puanları Kaç Olacak?\nİşin Olsa’nın geçmiş yerleştirme sonuçları, artan kontenjanlar ve kurum dağılımları üzerinden hazırladığı tahmini kapanış puanları şöyle:\nTercih grubu\nTahmini KPSS kapanış puanı\nTürkiye geneli en düşük taban puan\n88-91\nYüksek kontenjanlı hastaneler\n88-92\nDiğer il ve ilçe sağlık kuruluşları\n89-93\nYoğun talep gören hastaneler\n91-94 ve üzeri\nSon atamada en düşük fizyoterapist yerleştirme puanı 90,68268 olarak gerçekleşmişti.\nYeni dönemde kontenjanın 325’e yükselmesi, bazı kurumların 90 puanın altında kapatması ihtimalini artırabilir. Ancak 2026 KPSS branş sıralamaları ve tercih davranışları bilinmeden kesin bir kapanış puanı belirlemek mümkün değil.\nYukarıdaki puan aralıkları ÖSYM’nin resmi taban puanları değil, editoryal tahminlerdir.\n85 ve 90 KPSS Puanıyla Fizyoterapist Tercihi Yapılabilir mi?\nÖSYM’nin KPSS 2026/3 tercih kılavuzunda fizyoterapist pozisyonları için ayrıca 85 veya 90 puanlık bir alt sınır belirlenmedi.\nGeçerli 2026 KPSS P3 puanına sahip olan ve 4587 nitelik kodunun mezuniyet şartlarını karşılayan adaylar tercih yapabilecek.\nBununla birlikte 85 puan civarındaki adayların geçmiş atamalardaki yüksek taban puanları göz önünde bulundurmaları gerekiyor. Tercih yapabilmek, yerleşme garantisi anlamına gelmiyor.\nSağlık Bakanlığı Fizyoterapist Tercih Robotu Yayında\nİşin Olsa tarafından hazırlanan ücretsiz KPSS 2026/3 Tercih Robotu üzerinden 325 fizyoterapist kontenjanının tamamına ulaşabilirsiniz.\nTercih robotu üzerinden;\nLisans öğrenim düzeyini seçebilir,\nFizyoterapist pozisyonlarını listeleyebilir,\n4587 nitelik kodunu sorgulayabilir,\nİl ve kurum bazında kontenjanları karşılaştırabilir,\n209 farklı ÖSYM tercih kodunu inceleyebilirsiniz.\nSAĞLIK BAKANLIĞI KPSS 2026/3 TERCİH ROBOTUNA GİRİŞ YAPIN\nLİSANS MEZUNLARI İÇİN TERCİH ROBOTUNU AÇIN\nSağlık Bakanlığı Fizyoterapist Tercihleri Ne Zaman?\nÖSYM’nin açıkladığı takvime göre Sağlık Bakanlığı sözleşmeli personel alımı tercihleri 30 Aralık 2026 ile 7 Ocak 2027 tarihleri arasında gerçekleştirilecek.\nİşlem\nTarih\nTercih başlangıcı\n30 Aralık 2026 – 11.00\nSon tercih tarihi\n7 Ocak 2027 – 23.59\nSon ödeme günü\n8 Ocak 2027 – 23.59\nResmi tercih adresi\nais.osym.gov.tr\nAdayların tercih robotu üzerinden hazırladıkları listelerini resmi olarak ÖSYM Aday İşlemleri Sistemi üzerinden göndermeleri gerekiyor.\nÖSYM KPSS 2026/3 resmi tercih kılavuzu ve tabloları\nSağlık Bakanlığı personel alımı sonuçlarını, kesinleşen KPSS taban puanlarını ve yeni kamu personeli alımı ilanlarını takip etmek için\nİşin Olsa mobil uygulamasını indirin\nve bildirimleri açmayı unutmayın.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Teknisyen + alan/eğitim pozitif eşleşmesi bulunamadı",
       "source": "https://www.isinolsa.com/sozlesmeli-personel-alimi/feed/",
-      "status": "pending",
+      "status": "rejected",
       "title": "Sağlık Bakanlığı 325 Fizyoterapist Alımı! KPSS Taban Puanları",
       "url": "https://www.isinolsa.com/saglik-bakanligi-325-fizyoterapist-alimi-kpss-taban-puanlari/"
     },
     "https://www.isinolsa.com/saglik-bakanligi-342-diyaliz-teknikeri-alimi-kpss-taban-puanlari/": {
-      "checked_at": 0,
+      "attempted_at": 1798668249.123265,
+      "checked_at": 1798668249.123265,
       "feed_body": "Sağlık Bakanlığı 62 ilde 342 diyaliz teknikeri alacak. KPSS 2026/3 il il kontenjanları, 3057 nitelik kodu ve tahmini atama puanları.\nSpot:\nSağlık Bakanlığı 62 ilde 342 diyaliz teknikeri alacak. KPSS 2026/3 tercih kılavuzu, il il kontenjanlar, mezuniyet şartları ve tahmini atama puanları.\nSağlık Bakanlığının 29 bin 61 sözleşmeli personel alımı kapsamında diyaliz bölümü mezunlarına ayrılan kontenjanlar belli oldu. ÖSYM tarafından yayımlanan KPSS 2026/3 tercih kılavuzuna göre Türkiye genelinde 342 diyaliz teknikeri istihdam edilecek.\nBir önceki alımda 233 kişilik kontenjan ayrılan diyaliz branşında bu sayı yeni yerleştirme döneminde 342’ye yükseldi. Kontenjan artışının ardından adayların en fazla merak ettiği konulardan biri de yeni KPSS taban puanlarının kaç olacağı oldu.\nİşin Olsa olarak önceki atamaları ve yeni tercih kılavuzunu karşılaştırarak diyaliz teknikeri adayları için kapsamlı bir tercih analizi hazırladık.\nSağlık Bakanlığı 342 Diyaliz Teknikeri Alacak\nSağlık Bakanlığı, 657 sayılı Devlet Memurları Kanunu’nun 4/B maddesi ve 663 sayılı KHK’nin 45/A maddesi kapsamında sözleşmeli sağlık personeli istihdam edecek.\nDiyaliz teknikeri pozisyonlarının tamamı ön lisans mezunlarına ayrılırken adayların yerleştirilmesinde 2026 KPSS P93 puanı kullanılacak.\nAlım bilgileri\nAçıklama\nKurum\nSağlık Bakanlığı\nPozisyon\nSağlık Teknikeri (Diyaliz)\nKontenjan\n342\nÖğrenim düzeyi\nÖn lisans\nAlım yapılacak il sayısı\n62\nÖSYM tercih kodu sayısı\n201\nKPSS puan türü\nP93\nNitelik kodu\n3057\nMülakat\nYok\nDiyaliz Teknikeri Alımı İl İl Kontenjan Listesi\nÖSYM’nin KPSS 2026/3 tercih kılavuzunda yer alan ön lisans pozisyonlarının incelenmesi sonucunda 62 ilin diyaliz teknikeri kontenjanları şu şekilde hesaplandı:\nİl\nKontenjan\nAdana\n8\nAdıyaman\n2\nAfyonkarahisar\n1\nAğrı\n4\nAksaray\n3\nAnkara\n5\nAntalya\n1\nArtvin\n3\nAydın\n2\nBalıkesir\n8\nBartın\n2\nBayburt\n2\nBilecik\n2\nBingöl\n4\nBolu\n2\nBursa\n24\nÇankırı\n2\nÇorum\n1\nDenizli\n1\nDiyarbakır\n1\nDüzce\n4\nEskişehir\n4\nGiresun\n3\nHakkari\n2\nHatay\n13\nIsparta\n7\nİstanbul\n49\nİzmir\n13\nKahramanmaraş\n7\nKarabük\n2\nKars\n2\nKastamonu\n1\nKayseri\n1\nKırıkkale\n4\nKırklareli\n2\nKırşehir\n3\nKilis\n3\nKocaeli\n11\nKonya\n9\nKütahya\n1\nMalatya\n5\nManisa\n7\nMersin\n9\nMuğla\n9\nMuş\n4\nNevşehir\n3\nNiğde\n2\nOrdu\n9\nOsmaniye\n2\nRize\n11\nSakarya\n17\nSamsun\n2\nSiirt\n2\nSinop\n3\nSivas\n1\nŞanlıurfa\n2\nTekirdağ\n1\nTokat\n6\nTrabzon\n16\nUşak\n4\nYozgat\n5\nZonguldak\n3\nToplam\n342\nİstanbul 49 kişilik alımla ilk sırada yer alırken Bursa 24, Sakarya 17 ve Trabzon 16 kişilik kontenjanla öne çıkıyor.\nHatay ve İzmir’e ise 13’er diyaliz teknikeri alınacak.\nEn Fazla Diyaliz Teknikeri Alacak Hastaneler\nYeni şehir hastanelerine ayrılan kontenjanlar diyaliz mezunu adayların tercih seçeneklerini artırdı.\nÖSYM kılavuzunda en yüksek kontenjana sahip hastaneler şöyle:\nHastane\nÖSYM tercih kodu\nKontenjan\nTrabzon Şehir Hastanesi\n203034111\n13\nSakarya Şehir Hastanesi\n203031584\n12\nBursa Ali Osman Sönmez Devlet Hastanesi\n203015288\n10\nRize Şehir Hastanesi\n203030751\n9\nMuğla Eğitim ve Araştırma Hastanesi\n203029295\n7\nAnkara Etlik Şehir Hastanesi\n203011823\n5\nOrdu Şehir Hastanesi\n203030184\n5\nBursa Şehir Hastanesi\n203015645\n4\nBaşakşehir Çam ve Sakura Şehir Hastanesi\n203020503\n4\nİstanbul Haseki Eğitim ve Araştırma Hastanesi\n203023863\n4\nKırıkkale Yüksek İhtisas Hastanesi\n203026173\n4\nTrabzon, Sakarya, Rize ve Ordu şehir hastanelerine toplam 39 diyaliz teknikeri kontenjanı ayrıldı.\nYeni şehir hastanelerine tercih yapacak adayların, hastanelerin açılış ve geçici görev yeri süreçleriyle ilgili ÖSYM kılavuzundaki özel açıklamaları da okumaları gerekiyor.\nDiyaliz Teknikeri Alımı Başvuru Şartları Neler?\nSağlık Bakanlığı diyaliz teknikeri pozisyonlarına tercih yapacak adayların aşağıdaki şartları karşılamaları gerekiyor:\nDiyaliz ön lisans programından mezun olmak,\n2026 KPSS Ön Lisans sınavına katılmış ve geçerli P93 puanı almış olmak,\nKamu personeli olabilmek için gerekli genel şartları taşımak,\nGörevini yapmasına engel bir durumunun bulunmaması,\nSözleşmeli personel istihdamına ilişkin mevzuat hükümlerini karşılamak.\nYerleştirmeler ÖSYM tarafından KPSS puan üstünlüğü ve adayların tercih sıralamaları dikkate alınarak gerçekleştirilecek. Adaylara ayrıca mülakat uygulanmayacak.\n3057 Nitelik Kodu Nedir?\nÖSYM’nin KPSS 2026/3 tercih kılavuzunda diyaliz teknikeri pozisyonlarının tamamında 3057 nitelik kodu bulunuyor.\nNitelik kodu\nMezuniyet şartı\n3057\nDiyaliz ön lisans programından mezun olmak\nFarklı sağlık bölümlerinden mezun olan adaylar, yalnızca KPSS puanlarının yeterli olması nedeniyle bu pozisyonları tercih edemezler.\nGeçmiş Yıllarda Diyaliz Teknikeri KPSS Taban Puanları Kaç Oldu?\nÖSYM’nin geçmiş yerleştirme sonuçlarına göre diyaliz teknikerliği branşında 2025 yılında iki ayrı alım gerçekleştirildi.\nAtama dönemi\nKontenjan\nYerleşen\nEn düşük KPSS\nEn yüksek KPSS\nKPSS 2025/4\n225\n225\n85,51327\n95,71611\nKPSS 2025/5\n233\n233\n83,56267\n92,16940\nKPSS 2026/3\n342\nHenüz belli değil\n–\n–\nKPSS 2025/4 yerleştirmesinde en düşük puan Artvin Ardanuç İlçe Devlet Hastanesinde 85,51327 olarak gerçekleşti.\nKPSS 2025/5 döneminde ise İstanbul Şişli Hamidiye Etfal Eğitim ve Araştırma Hastanesine 83,56267 puanla yerleştirme yapıldı.\n2025 yılındaki iki alımda da diyaliz teknikeri kontenjanlarının tamamı doldu.\nHastanelere Göre Son Atamalarda Oluşan KPSS Puanları\nHastane\nAtama dönemi\nTaban KPSS\nŞişli Hamidiye Etfal Eğitim ve Araştırma Hastanesi\n2025/5\n83,56267\nAdıyaman Samsat İlçe Devlet Hastanesi\n2025/5\n84,70984\nAfyonkarahisar Devlet Hastanesi\n2025/5\n84,95528\nBaşakşehir Çam ve Sakura Şehir Hastanesi\n2025/5\n85,08088\nKonya Yunak Devlet Hastanesi\n2025/5\n85,10329\nAdana Pozantı 80. Yıl Devlet Hastanesi\n2025/5\n85,24642\nArtvin Ardanuç İlçe Devlet Hastanesi\n2025/4\n85,51327\nKonya Ilgın Dr. Vefa Tanır Devlet Hastanesi\n2025/5\n86,96624\nDiyaliz Teknikeri Kontenjanı Yüzde 46,8 Arttı\nSağlık Bakanlığının son iki yerleştirmesiyle yeni alımı karşılaştırdığımızda diyaliz teknikerliği kontenjanlarında belirgin bir artış görülüyor.\n2025/4 döneminde 225 ve 2025/5 döneminde 233 olan kontenjan, KPSS 2026/3 döneminde 342’ye yükseldi.\nBir önceki yerleştirmeye göre 109 kişilik ek kontenjan açılması, özellikle 83-85 KPSS puanına sahip adayların tercih döneminde daha geniş seçeneklerle karşılaşmasını sağlayabilecek.\nAncak 2026 KPSS sonuçlarının yeni bir sınav dönemine ait olması nedeniyle geçmiş taban puanlarının doğrudan tekrarlanacağı düşünülmemeli.\n2026 Diyaliz Teknikeri Atama Puanları Kaç Olacak?\nİşin Olsa’nın önceki atama sonuçları ve güncel kontenjan dağılımı üzerinden hazırladığı tahmini KPSS puan senaryoları şöyle:\nTercih grubu\nTahmini KPSS kapanış puanı\nTürkiye geneli en düşük taban puan\n81-84\nYüksek kontenjanlı hastaneler\n82-86\nDiğer devlet hastaneleri\n83-88\nYoğun talep gören hastaneler\n86-91 ve üzeri\nDiyaliz teknikeri alımında bir önceki yerleştirmede en düşük puan 83,56267 seviyesinde gerçekleşmişti. Yeni kontenjan artışı nedeniyle bazı kurumlarda 81-84 puan bandının görülmesi mümkün olabilir.\nBu aralıklar resmi sonuç değil, editoryal tahminlerdir. 2026 KPSS puan dağılımı, branş sıralamaları ve adayların tercih yoğunluğu kesin atama puanlarını belirleyecek.\n80 KPSS Puanıyla Diyaliz Teknikeri Tercihi Yapılabilir mi?\nÖSYM’nin güncel kılavuzunda diyaliz teknikeri pozisyonları için ayrıca 70, 80 veya 85 puanlık bir tercih alt sınırı belirlenmedi.\nGeçerli KPSS P93 puanına sahip ve 3057 nitelik kodundaki mezuniyet şartını karşılayan adaylar tercih yapabilecek.\nAncak tercih yapabilmek ile yerleşebilmek farklı koşullardır. Adayların özellikle branş sıralamalarını kontrol ederek tercih listelerini hazırlamaları önem taşıyor.\nSağlık Bakanlığı Diyaliz Teknikeri Tercih Robotu Yayında\nİşin Olsa tarafından hazırlanan ücretsiz KPSS 2026/3 Tercih Robotu üzerinden 342 diyaliz teknikeri kontenjanının tamamına ulaşabilirsiniz.\nTercih robotu üzerinden;\nÖn lisans mezuniyet düzeyini seçebilir,\nDiyaliz teknikeri pozisyonlarını listeleyebilir,\n3057 nitelik koduna göre arama yapabilir,\nİlleri ve hastaneleri karşılaştırabilir,\n201 farklı ÖSYM tercih kodunu inceleyebilirsiniz.\nSAĞLIK BAKANLIĞI KPSS 2026/3 TERCİH ROBOTUNA GİRİŞ YAPIN\nÖN LİSANS MEZUNLARI İÇİN TERCİH ROBOTU\nSağlık Bakanlığı Diyaliz Teknikeri Tercihleri Ne Zaman?\nÖSYM tarafından duyurulan takvime göre Sağlık Bakanlığı sözleşmeli personel alımı için tercihler 30 Aralık 2026 ile 7 Ocak 2027 tarihleri arasında gerçekleştirilecek.\nİşlem\nTarih\nTercih başlangıcı\n30 Aralık 2026 – 11.00\nSon tercih tarihi\n7 Ocak 2027 – 23.59\nSon ödeme günü\n8 Ocak 2027 – 23.59\nResmi tercih adresi\nais.osym.gov.tr\nAdayların tercih robotu üzerinden hazırladıkları listelerini ÖSYM Aday İşlemleri Sistemi üzerinden resmi olarak göndermeleri gerekiyor.\nÖSYM KPSS 2026/3 resmi tercih kılavuzu ve tabloları\nSağlık Bakanlığı personel alımı sonuçlarından, kesinleşen KPSS taban puanlarından ve yeni kamu personeli alımı ilanlarından anında haberdar olmak için\nİşin Olsa mobil uygulamasını indirin\nve bildirimleri açmayı unutmayın.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Teknisyen + alan/eğitim pozitif eşleşmesi bulunamadı",
       "source": "https://www.isinolsa.com/sozlesmeli-personel-alimi/feed/",
-      "status": "pending",
+      "status": "rejected",
       "title": "Sağlık Bakanlığı 342 Diyaliz Teknikeri Alımı! KPSS Taban Puanları",
       "url": "https://www.isinolsa.com/saglik-bakanligi-342-diyaliz-teknikeri-alimi-kpss-taban-puanlari/"
     },
     "https://www.isinolsa.com/saglik-bakanligi-350-anestezi-teknikeri-ve-teknisyeni-alimi-kpss-taban-puanlari/": {
-      "checked_at": 0,
+      "attempted_at": 1798668251.1548674,
+      "checked_at": 1798668251.1548674,
       "feed_body": "Spot: Sağlık Bakanlığı 36 ilde 350 anestezi teknikeri ve teknisyeni alacak. İşte lise ve ön lisans kontenjanları, başvuru şartları ve tahmini KPSS atama puanları. Sağlık Bakanlığının 29 bin 61 sözleşmeli personel alımı kapsamında anestezi mezunlarına ayrılan kontenjanlarda önemli bir artış yaşandı. ÖSYM tarafından yayımlanan KPSS 2026/3 tercih kılavuzuna göre 36 ilde toplam 350 anestezi personeli […]\nSpot:\nSağlık Bakanlığı 36 ilde 350 anestezi teknikeri ve teknisyeni alacak. İşte lise ve ön lisans kontenjanları, başvuru şartları ve tahmini KPSS atama puanları.\nSağlık Bakanlığının 29 bin 61 sözleşmeli personel alımı kapsamında anestezi mezunlarına ayrılan kontenjanlarda önemli bir artış yaşandı. ÖSYM tarafından yayımlanan KPSS 2026/3 tercih kılavuzuna göre 36 ilde toplam 350 anestezi personeli istihdam edilecek.\nBir önceki atamada 166 kişilik kontenjan ayrılan ön lisans anestezi teknikerliği için bu sayı yeni alımda 343’e yükseldi.\nİstanbul, Rize, Sakarya, Bursa ve Ankara en fazla anestezi personeli alımı yapılacak iller arasında yer alıyor.\nSağlık Bakanlığı 350 Anestezi Personeli Alacak\nSağlık Bakanlığı, 657 sayılı Devlet Memurları Kanunu’nun 4/B maddesi ve 663 sayılı KHK’nin 45/A maddesi kapsamında sözleşmeli sağlık personeli istihdam edecek.\nÖSYM tercih kılavuzunda anestezi branşına ayrılan kontenjanlar şu şekilde:\nPozisyon\nMezuniyet\nKontenjan\nKPSS puan türü\nSağlık Teknikeri (Anestezi)\nÖn lisans\n343\nP93\nSağlık Teknisyeni (Anestezi)\nLise\n7\nP94\nToplam\n350\nÖn lisans mezunları 94 farklı tercih kodundan, lise mezunları ise 6 farklı tercih kodundan yararlanabilecek.\nAnestezi Personeli Alımı İl İl Kontenjan Listesi\nİşin Olsa tarafından ÖSYM’nin KPSS 2026/3 tercih kılavuzunda yer alan kontenjanların analiz edilmesiyle hazırlanan il bazındaki dağılım şöyle:\nİl\nÖn lisans\nLise\nToplam\nAğrı\n2\n0\n2\nAnkara\n30\n1\n31\nArdahan\n1\n0\n1\nArtvin\n1\n0\n1\nBayburt\n1\n0\n1\nBilecik\n1\n0\n1\nBingöl\n10\n1\n11\nBurdur\n1\n0\n1\nBursa\n31\n1\n32\nÇankırı\n1\n0\n1\nDüzce\n1\n0\n1\nEdirne\n1\n0\n1\nErzurum\n1\n0\n1\nGaziantep\n4\n0\n4\nGümüşhane\n1\n0\n1\nİstanbul\n92\n0\n92\nKahramanmaraş\n5\n0\n5\nKarabük\n1\n0\n1\nKaraman\n1\n0\n1\nKırıkkale değil, Kırşehir\n3\n0\n3\nKilis\n1\n0\n1\nKocaeli\n6\n0\n6\nKonya\n5\n0\n5\nKütahya\n3\n0\n3\nManisa\n3\n0\n3\nMuş\n2\n0\n2\nOrdu\n6\n0\n6\nOsmaniye\n5\n0\n5\nRize\n49\n2\n51\nSakarya\n37\n0\n37\nSamsun\n2\n0\n2\nŞanlıurfa\n12\n1\n13\nTekirdağ\n3\n1\n4\nTrabzon\n18\n0\n18\nYozgat\n1\n0\n1\nZonguldak\n1\n0\n1\nToplam\n343\n7\n350\nİstanbul 92 kişilik kontenjanla ilk sırada yer alırken Rize 51, Sakarya 37, Bursa 32 ve Ankara 31 kişilik alımla İstanbul’u takip ediyor.\nBu beş ile toplam 243 kişilik kontenjan ayrıldı. Böylece anestezi personeli alımının yaklaşık yüzde 69’u söz konusu illerde gerçekleştirilecek.\nEn Fazla Anestezi Teknikeri Alacak Hastaneler\nÖzellikle yeni şehir hastanelerine ayrılan kontenjanlar ön lisans mezunu adaylar için önemli tercih seçenekleri oluşturuyor.\nHastane\nÖSYM tercih kodu\nÖn lisans kontenjanı\nRize Şehir Hastanesi\n203030947\n49\nSakarya Şehir Hastanesi\n203031472\n34\nAnkara Bilkent Şehir Hastanesi\n203011592\n19\nBursa Ali Osman Sönmez Devlet Hastanesi\n203015162\n19\nBaşakşehir Çam ve Sakura Şehir Hastanesi\n203021462\n17\nTrabzon Şehir Hastanesi\n203034174\n15\nBingöl Eğitim ve Araştırma Hastanesi\n203014602\n8\nBursa Yüksek İhtisas Eğitim ve Araştırma Hastanesi\n203015337\n6\nŞanlıurfa Şehir Hastanesi\n203032508\n6\nAnkara Etlik Şehir Hastanesi\n203011354\n5\nİstanbul Eğitim ve Araştırma Hastanesi\n203019320\n5\nİstanbul Mehmet Akif Ersoy Göğüs Kalp ve Damar Cerrahisi EAH\n203021441\n5\nKartal Dr. Lütfi Kırdar Şehir Hastanesi\n203021469\n5\nRize ve Sakarya şehir hastaneleri tek başına 83 ön lisans kontenjanına sahip. Adayların, yeni hastanelerin faaliyete geçiş sürecine ilişkin kılavuzda yer alan özel açıklamaları da incelemeleri gerekiyor.\nLise Mezunu 7 Anestezi Teknisyeni Alımı Yapılacak\nOrtaöğretim mezunlarına ayrılan kontenjanlar altı hastaneye dağıtıldı.\nHastane\nÖSYM tercih kodu\nKontenjan\nAnkara Bilkent Şehir Hastanesi\n103010507\n1\nBingöl Eğitim ve Araştırma Hastanesi\n103011046\n1\nBursa Ali Osman Sönmez Devlet Hastanesi\n103011305\n1\nRize Şehir Hastanesi\n103015029\n2\nŞanlıurfa Viranşehir Devlet Hastanesi\n103015638\n1\nTekirdağ ÇOSB Kapaklı Devlet Hastanesi\n103016044\n1\nToplam\n7\nLise mezunlarına ayrılan kontenjanların sınırlı olması nedeniyle adayların tercihlerini oluştururken branş sıralamalarını ve çalışmak istedikleri illeri dikkate almaları önem taşıyor.\nAnestezi Teknikeri ve Teknisyeni Alımı Başvuru Şartları\nAdayların kamu personeli olabilmek için gerekli genel şartların yanı sıra tercih edecekleri pozisyonun mezuniyet koşullarını da karşılamaları gerekiyor.\nBaşlıca başvuru şartları şöyle:\nİlgili anestezi bölümünden mezun olmak,\nÖğrenim düzeyine uygun 2026 KPSS puanına sahip olmak,\nKamu personeli istihdamına ilişkin genel şartları karşılamak,\nGörevini yapmasına engel bir durumunun bulunmaması,\nSözleşmeli personel çalıştırılmasına ilişkin mevzuatta belirtilen şartları taşımak.\nYerleştirmeler KPSS puan üstünlüğü ve adayların tercih sıralamalarına göre ÖSYM tarafından yapılacak. Ayrıca mülakat uygulanmayacak.\nÖn Lisans Anestezi Teknikeri Nitelik Kodu: 3007\nÖSYM’nin 3007 nitelik koduna göre aşağıdaki ön lisans programlarından mezun olanlar başvuru yapabilecek:\nAnestezi\nAnestezi Teknikerliği\nBu pozisyonlarda adayların 2026 KPSS P93 puanları kullanılacak.\nLise Anestezi Teknisyeni Nitelik Kodu: 2089\nLise düzeyinde anestezi teknisyeni pozisyonlarına, Anestezi ve Reanimasyon alanının Anestezi Teknisyenliği dalından mezun olan adaylar tercih yapabilecek.\nYerleştirmelerde 2026 KPSS P94 puanı esas alınacak.\nGeçmiş Yıllarda Anestezi KPSS Atama Puanları Kaç Oldu?\nÖSYM tarafından açıklanan KPSS 2025/4 ve KPSS 2025/5 yerleştirme sonuçları, anestezi branşında önceki atamalarda oluşan taban puanlar hakkında önemli bilgiler veriyor.\nAtama dönemi\nMezuniyet\nKontenjan\nEn düşük KPSS\nEn yüksek KPSS\n2025/4\nÖn lisans\n146\n90,35905\n96,16115\n2025/5\nÖn lisans\n166\n89,83611\n95,66939\n2025/4\nLise\n4\n90,70930\n96,32098\n2025/5\nLise\n5\n86,88841\n89,69501\nKPSS 2025/4 yerleştirmelerinde ön lisans düzeyinde en düşük puan İstanbul Gaziosmanpaşa Eğitim ve Araştırma Hastanesinde oluştu.\nKPSS 2025/5 döneminde ise İstanbul Mehmet Akif Ersoy Göğüs Kalp ve Damar Cerrahisi Eğitim ve Araştırma Hastanesi 89,83611 puanla kapattı.\nLise mezunu anestezi teknisyenlerinde son yerleştirmede en düşük puan 86,88841 olarak İstanbul Kartal Dr. Lütfi Kırdar Şehir Hastanesinde oluştu.\nAnestezi Teknikeri Kontenjanı Yüzde 106 Arttı\nSağlık Bakanlığının önceki iki ataması ile yeni alım karşılaştırıldığında ön lisans anestezi teknikerliği kontenjanlarındaki artış daha net görülüyor.\nAtama dönemi\nÖn lisans\nLise\nToplam\nKPSS 2025/4\n146\n4\n150\nKPSS 2025/5\n166\n5\n171\nKPSS 2026/3\n343\n7\n350\nÖn lisans anestezi teknikeri kontenjanı bir önceki yerleştirmeye kıyasla yüzde 106,6 arttı.\nToplam anestezi personeli kontenjanı ise 171’den 350’ye yükseldi.\nBu artışın özellikle önceki alımlarda taban puanların hemen altında kalan adaylar açısından yeni fırsatlar oluşturabileceği değerlendiriliyor.\n2026 Anestezi Atama Puanları Kaç Olacak?\nGeçmiş yerleştirme sonuçları, yeni kontenjan artışı ve kurumlara göre kadro dağılımları dikkate alındığında ön lisans düzeyinde taban puanların önceki atamaların altına gerilemesi mümkün görünüyor.\nİşin Olsa’nın tahmini puan senaryoları şöyle:\nPozisyon ve tercih grubu\nTahmini KPSS kapanış puanı\nÖn lisans – Türkiye geneli en düşük taban puan\n87-90\nÖn lisans – yüksek kontenjanlı hastaneler\n88-92\nÖn lisans – yoğun talep gören hastaneler\n90-94 ve üzeri\nLise – Türkiye geneli en düşük taban puan\n85-91\nBu puanlar ÖSYM tarafından açıklanmış resmi taban puanlar değildir. Yeni KPSS puan dağılımı, adayların branş sıralaması ve tercih yoğunluğu kesin sonuçları değiştirebilir.\nÖzellikle lise düzeyinde yalnızca yedi kişilik kontenjan bulunması nedeniyle puan tahminlerinin belirsizliği daha yüksek.\n85 ve 90 KPSS Puanıyla Anestezi Teknikeri Olunabilir mi?\nÖSYM’nin güncel tercih kılavuzunda anestezi branşı için ayrıca 85 veya 90 puanlık bir başvuru alt sınırı bulunmuyor.\nMezuniyet ve diğer şartları taşıyan adaylar geçerli KPSS puanlarıyla tercih yapabilir. Ancak geçmiş dönemlerde anestezi teknikerliği atamalarının yüksek puanlarla kapattığı göz önünde bulundurulmalı.\n85-90 puan aralığındaki adayların yüksek kontenjanlı hastaneleri ve branş sıralamalarını incelemelerinde yarar bulunuyor.\nSağlık Bakanlığı Anestezi Personeli Tercih Robotu\nİşin Olsa tarafından hazırlanan ücretsiz KPSS 2026/3 Tercih Robotu üzerinden anestezi mezunları kendilerine uygun 350 kişilik kontenjanın tamamını inceleyebilir.\nTercih robotunda;\nİl ve hastane bazında kontenjan sorgulayabilir,\nLise ve ön lisans pozisyonlarını ayrı ayrı inceleyebilir,\n2089 ve 3007 nitelik kodlarına göre arama yapabilir,\nÖSYM tercih kodlarına ulaşabilir,\nKurumların özel şartlarını karşılaştırabilirsiniz.\nSAĞLIK BAKANLIĞI KPSS 2026/3 TERCİH ROBOTUNA GİRİŞ YAPIN\nÖN LİSANS MEZUNLARI İÇİN TERCİH ROBOTU\nSağlık Bakanlığı Personel Alımı Tercihleri Ne Zaman?\nÖSYM’nin açıkladığı takvime göre adaylar 30 Aralık 2026 ile 7 Ocak 2027 tarihleri arasında tercih yapabilecek.\nİşlem\nTarih\nTercih başlangıcı\n30 Aralık 2026 – 11.00\nTercihlerin sona ermesi\n7 Ocak 2027 – 23.59\nSon ödeme günü\n8 Ocak 2027 – 23.59\nTercih adresi\nais.osym.gov.tr\nAdayların tercih robotuyla oluşturdukları listelerini resmi olarak ÖSYM Aday İşlemleri Sistemi üzerinden göndermeleri gerekiyor.\nSağlık Bakanlığı personel alımı sonuçlarını, kesinleşen KPSS taban puanlarını ve yeni kamu personeli alımlarını takip etmek için\nİşin Olsa mobil uygulamasını indirin\nve anlık bildirimleri açmayı unutmayın.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "notified_at": "2026-12-30T22:04:13.580694+00:00",
       "source": "https://www.isinolsa.com/sozlesmeli-personel-alimi/feed/",
-      "status": "pending",
+      "status": "notified",
       "title": "Sağlık Bakanlığı 350 Anestezi Teknikeri ve Teknisyeni Alımı! KPSS Taban Puanları",
       "url": "https://www.isinolsa.com/saglik-bakanligi-350-anestezi-teknikeri-ve-teknisyeni-alimi-kpss-taban-puanlari/"
     },
@@ -24460,20 +24535,26 @@
       "url": "https://www.isinolsa.com/saglik-bakanligi-38-bin-personel-aliminda-ilk-rakamlar-12-966-hemsire-9-678-tekniker-ve-teknisyen/"
     },
     "https://www.isinolsa.com/saglik-bakanligi-590-agiz-ve-dis-sagligi-teknikeri-alimi-kpss-taban-puanlari/": {
-      "checked_at": 0,
+      "attempted_at": 1798668253.6232708,
+      "checked_at": 1798668253.6232708,
       "feed_body": "Sağlık Bakanlığı 59 ilde 590 ağız ve diş sağlığı teknikeri alacak. İl il kontenjanlar, 3011 nitelik kodu ve tahmini KPSS taban puanları.\nSağlık Bakanlığı 59 ilde 590 ağız ve diş sağlığı teknikeri alacak. İl il kontenjanlar, hastane listesi, mezuniyet şartları ve tahmini KPSS taban puanları belli oldu.\nSağlık Bakanlığının 29 bin 61 sözleşmeli personel alımı kapsamında ağız ve diş sağlığı mezunlarına ayrılan kontenjan sayısı önceki döneme göre yaklaşık iki katına çıktı.\nÖSYM tarafından yayımlanan KPSS 2026/3 tercih kılavuzunu inceleyen İşin Olsa Haber Merkezi, ağız ve diş sağlığı teknikeri pozisyonlarında 59 ilde toplam 590 personel istihdam edileceğini belirledi.\nBir önceki atama döneminde 303 kontenjan ayrılan branşta bu yıl 287 ilave kontenjan açılması, özellikle 80-85 KPSS puanına sahip adaylar açısından yeni tercih seçenekleri oluşturuyor.\nSağlık Bakanlığı 590 Ağız ve Diş Sağlığı Teknikeri Alımı\nÖSYM tercih kılavuzunda sağlık teknikeri (ağız diş sağlığı) unvanıyla ilan edilen pozisyonların tamamı ön lisans mezunlarına ayrıldı.\nBaşvuru bilgisi\nAçıklama\nKurum\nSağlık Bakanlığı\nUnvan\nSağlık teknikeri (ağız diş sağlığı)\nKontenjan\n590\nÖğrenim düzeyi\nÖn lisans\nKPSS puan türü\nKPSSP93\nNitelik kodu\n3011\nAlım yapılacak il sayısı\n59\nÖSYM tercih kodu sayısı\n199\nYerleştirme yöntemi\nKPSS puan üstünlüğü\nMülakat\nYok\nAdaylar ağız ve diş sağlığı hastaneleri, ağız ve diş sağlığı merkezleri, devlet hastaneleri ve diğer sağlık kuruluşlarında istihdam edilecek.\nSağlık Bakanlığı Ağız ve Diş Sağlığı Teknikeri İl İl Kontenjan Listesi\n590 kişilik alımda en fazla kontenjan Ankara’ya ayrıldı. Ankara’da 80, İstanbul’da 73, İzmir’de ise 35 ağız ve diş sağlığı teknikeri istihdam edilecek.\nÖSYM kılavuzundan hesapladığımız 59 ilin kontenjan dağılımı şöyle:\nİl\nKontenjan\nAfyonkarahisar\n9\nAksaray\n4\nAnkara\n80\nAntalya\n13\nArdahan\n2\nArtvin\n3\nAydın\n9\nBalıkesir\n11\nBayburt\n3\nBilecik\n5\nBingöl\n4\nBursa\n5\nÇankırı\n5\nÇorum\n8\nDenizli\n12\nDüzce\n10\nEdirne\n7\nErzurum\n10\nEskişehir\n4\nGaziantep\n1\nGiresun\n4\nGümüşhane\n5\nHakkari\n3\nHatay\n16\nIsparta\n2\nİstanbul\n73\nİzmir\n35\nKaraman\n2\nKars\n2\nKırklareli\n6\nKilis\n2\nKocaeli\n25\nKonya\n12\nKütahya\n9\nMalatya\n6\nManisa\n23\nMersin\n16\nMuğla\n10\nMuş\n4\nNevşehir\n2\nNiğde\n3\nOrdu\n10\nOsmaniye\n10\nRize\n8\nSakarya\n11\nSamsun\n16\nSiirt\n4\nSinop\n3\nSivas\n9\nŞanlıurfa\n9\nŞırnak\n11\nTekirdağ\n5\nTokat\n6\nTrabzon\n8\nTunceli\n2\nUşak\n1\nVan\n4\nYozgat\n6\nZonguldak\n2\nToplam\n590\nListede yer almayan diğer 22 il için bu unvanda kontenjan açılmadı.\nEn Fazla Ağız ve Diş Sağlığı Teknikeri Alacak Hastaneler\nKurum bazında yapılan incelemeye göre en yüksek kontenjan İzmir Eğitim Diş Hastanesi bünyesindeki Buca Ağız ve Diş Sağlığı Merkezi için ayrıldı.\nHastane ve sağlık merkezi\nKontenjan\nÖSYM tercih kodu\nİzmir Eğitim Diş Hastanesi (Buca ADSM)\n24\n203024703\nAnkara Mamak ADSM\n15\n203011725\nAnkara Etimesgut ADSM\n10\n203011718\nAnkara 75. Yıl Ağız ve Diş Sağlığı Hastanesi\n9\n203011746\nSivas Ağız ve Diş Sağlığı Hastanesi\n9\n203032263\nAnkara Tepebaşı Ağız ve Diş Sağlığı Hastanesi\n8\n203011760\nAntalya Manavgat Ağız ve Diş Sağlığı Hastanesi\n8\n203012565\nDenizli Ağız ve Diş Sağlığı Hastanesi\n8\n203016303\nDüzce Ağız ve Diş Sağlığı Hastanesi\n8\n203016576\nErzurum ADSM\n8\n203017339\nKocaeli Darıca ADSM\n8\n203027216\nManisa Şehzadeler ADSM\n8\n203028826\nOrdu ADSM\n8\n203030303\nAnkara Sincan Ağız ve Diş Sağlığı Hastanesi\n7\n203012040\nÇorum Şehit Ömer Emiroğlu Ağız ve Diş Sağlığı Hastanesi\n7\n203016100\nHatay Reyhanlı Devlet Hastanesi\n7\n203018879\nİstanbul Küçükçekmece Ağız ve Diş Sağlığı Hastanesi\n7\n203021063\nİstanbul Beylikdüzü ADSM\n7\n203023331\nADSM, ağız ve diş sağlığı merkezini ifade ediyor.\nDiğer sağlık kuruluşlarının tamamına ve 199 farklı ÖSYM tercih koduna İşin Olsa tercih robotu üzerinden ulaşabilirsiniz.\nBuca Ağız ve Diş Sağlığı Merkezi İçin Atama Açıklaması\nİzmir’deki 24 kişilik kontenjana yerleşecek adaylar için ÖSYM kılavuzunda özel bir açıklama bulunuyor.\nAdayların atamaları Buca Ağız ve Diş Sağlığı Merkezinin açılış işlemleri tamamlanıncaya kadar mevcut birime yapılacak. Açılışın ardından İzmir İl Sağlık Müdürlüğünün planlaması doğrultusunda Buca Ağız ve Diş Sağlığı Merkezine atamaları gerçekleştirilecek.\nAğız ve Diş Sağlığı Teknikeri Alımı Nitelik Kodu Nedir?\nSağlık Bakanlığının 590 kişilik ağız ve diş sağlığı teknikeri alımında 3011 nitelik kodu aranıyor.\nBu kod kapsamında aşağıdaki ön lisans programlarından mezun olan adaylar tercih yapabilecek:\nAğız Diş Sağlığı.\nAğız ve Diş Sağlığı.\nDiş Hekimliği-Hijyen.\nDiş Teknik Sekreterliği.\nDiş Protez Teknolojisi ve Diş Protez Teknikerliği mezunları için farklı bir nitelik kodu bulunuyor. Bu programlardan mezun olmak tek başına 3011 kodlu kontenjanlara tercih hakkı sağlamıyor.\nAğız ve Diş Sağlığı Kontenjanları Yüzde 94,7 Arttı\nSağlık Bakanlığının önceki iki atama dönemiyle güncel kontenjanları karşılaştırıldığında ağız ve diş sağlığı mezunlarına ayrılan kadro sayısında önemli bir artış görülüyor.\nYerleştirme dönemi\nKontenjan\nKPSS 2025/4\n397\nKPSS 2025/5\n303\nKPSS 2026/3\n590\nBir önceki atama dönemine göre kontenjan sayısı 287 kişi artarken 2025/4 dönemine kıyasla da 193 ilave kontenjan açıldı.\nAncak bu artış bütün illere aynı oranda yansımadı. Örneğin Ankara’da 2025/5 döneminde 28 olan kontenjan 80’e yükselirken İstanbul’da 115 olan kontenjan 73’e geriledi.\nBu nedenle adayların Türkiye genelindeki toplam artışın yanı sıra tercih etmek istedikleri şehirlerdeki değişimleri de incelemeleri önem taşıyor.\nSağlık Bakanlığı Ağız ve Diş Sağlığı Geçmiş KPSS Taban Puanları\nÖSYM tarafından açıklanan 2025/4 ve 2025/5 yerleştirme sonuçlarına göre ağız ve diş sağlığı teknikeri pozisyonlarında oluşan en düşük ve en yüksek KPSS puanları şöyle:\nAtama dönemi\nKontenjan\nEn düşük KPSS\nEn yüksek KPSS\nKPSS 2025/4\n397\n84,03301\n95,36260\nKPSS 2025/5\n303\n82,97161\n95,15323\n2025/4 yerleştirmesinde en düşük puan İstanbul Beykoz Ağız ve Diş Sağlığı Merkezinde, 2025/5 döneminde ise İstanbul Güngören Ağız ve Diş Sağlığı Merkezinde oluştu.\nHer iki dönemde de bu branşta ilan edilen kontenjanların tamamı doldu.\nİllere Göre Geçmiş KPSS Taban Puanları\n2025/5 yerleştirmesinde bazı illerde oluşan en düşük KPSS puanları ile yeni alımdaki kontenjan değişimlerini aşağıdaki tabloda karşılaştırdık.\nİl\nGeçmiş kontenjan\n2025/5 taban KPSS\n2026/3 kontenjanı\nAnkara\n28\n83,73798\n80\nİstanbul\n115\n82,97161\n73\nİzmir\n12\n83,92982\n35\nKocaeli\n8\n83,88500\n25\nManisa\n2\n85,06923\n23\nMersin\n12\n84,16549\n16\nSamsun\n4\n85,38279\n16\nAntalya\n1\n93,77527\n13\nDenizli\n1\n87,54953\n12\nKonya\n7\n84,80626\n12\nBalıkesir\n4\n83,91618\n11\nAnkara, Manisa, İzmir, Kocaeli ve Samsun’daki kontenjan artışı, bu şehirlerde tercih yapmayı planlayan adaylar için özellikle incelenmesi gereken bir gelişme.\nKPSS 2026/3 Ağız ve Diş Sağlığı Taban Puanları Kaç Olacak?\nGeçmiş iki yerleştirmede Türkiye genelinde oluşan taban puanlar 82,97 ile 84,03 arasında değişti.\nBu dönem kontenjanın 590’a yükselmesi nedeniyle bazı sağlık kuruluşlarında 80-83 puan aralığında yerleştirmeler görülmesi mümkün olabilir.\nİşin Olsa’nın geçmiş atama verilerine ve güncel kontenjanlara dayanan tahmini değerlendirmesi şöyle:\nKPSS puanı\nYerleşme açısından değerlendirme\n75-79,99\nYerleşme ihtimali daha düşük\n80-81,99\nKontenjan artışı olan kurumlar araştırılabilir\n82-84,99\nGeçmiş taban puanlara yakın\n85-89,99\nGeçmiş verilere göre daha geniş tercih seçenekleri\n90 ve üzeri\nGeçmiş puanlara kıyasla avantajlı\nTürkiye genelinde tahmini en düşük KPSS taban puanı: 80-83,5.\nBu aralık resmi bir atama puanı değildir. Yeni sınavın puan dağılımı, aday sayısı, branş sıralaması ve tercih edilen kurumlar sonuçları doğrudan etkileyecek.\nÖzellikle İstanbul’daki kontenjan düşüşü nedeniyle bu ilde ülke genelindeki kadar belirgin bir puan düşüşü gerçekleşmeyebilir.\n70, 75 ve 80 KPSS Puanı Olanlar Tercih Yapabilecek mi?\nÖSYM’nin KPSS 2026/3 tercih kılavuzunda ağız ve diş sağlığı teknikeri alımı için ayrıca 70 veya 75 KPSS alt sınırı belirtilmedi.\nGeçerli 2026 KPSSP93 puanına sahip olan ve ilgili mezuniyet ile diğer başvuru şartlarını taşıyan adaylar tercih yapabilecek.\nAncak geçmiş atama puanlarının 82’nin üzerinde gerçekleştiği unutulmamalı. Tercih hakkının bulunması, yerleşme garantisi anlamına gelmiyor.\nAğız ve Diş Sağlığı Teknikeri Alımı Başvuru Şartları\nAdayların aşağıdaki genel şartları taşımaları gerekiyor:\n657 sayılı Devlet Memurları Kanununda belirtilen genel koşulları taşımak.\n3011 nitelik kodunda belirtilen ön lisans programlarından mezun olmak.\n2026 KPSS ön lisans sınavından P93 puanı almış olmak.\nTercihin ÖSYM’ye gönderildiği tarihte ilgili programdan mezun olmak.\nSözleşmeli personel istihdamına ilişkin kılavuz şartlarını karşılamak.\nGörevini yapmasına engel teşkil eden bir durumunun bulunmaması.\nYerleştirmeler KPSS puanı üstünlüğüne göre yapılacak. Ayrıca yazılı veya sözlü sınav uygulanmayacak.\nSağlık Bakanlığı Ağız ve Diş Sağlığı Tercih Robotu\nİşin Olsa tarafından hazırlanan ücretsiz KPSS 2026/3 Tercih Robotu üzerinden 590 kişilik ağız ve diş sağlığı teknikeri kontenjanının tamamını inceleyebilirsiniz.\nTercih robotunda;\nÖğrenim düzeyini ön lisans olarak seçin.\nSağlık teknikeri (ağız diş sağlığı) unvanını belirleyin.\n3011 nitelik koduyla filtreleme yapın.\nİl ve hastane kontenjanlarını karşılaştırın.\nÖSYM tercih kodlarınızı kontrol edin.\nSAĞLIK BAKANLIĞI KPSS 2026/3 TERCİH ROBOTUNA GİRİŞ YAPIN\nSağlık Bakanlığı Tercih Tarihleri\nİşlem\nBilgi\nTercih başlangıcı\n30 Aralık 2026 – 11.00\nTercihlerin son günü\n7 Ocak 2027 – 23.59\nTercih ücreti\n170 TL\nEn fazla tercih sayısı\n30\nKPSS puan türü\n2026 KPSSP93\nResmi tercih adresi\nais.osym.gov.tr\nAdaylar resmi tercih işlemlerini ÖSYM Aday İşlemleri Sistemi üzerinden gerçekleştirebilecek.\nÖSYM KPSS 2026/3 resmi tercih kılavuzu ve kontenjan tablolarına ulaşmak için tıklayın.\nSağlık Bakanlığı personel alımı, yeni branş analizleri, atama sonuçları ve kesin KPSS taban puanlarından anında haberdar olmak için\nİşin Olsa mobil uygulamasını indirin\nve bildirimleri açmayı unutmayın.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Teknisyen + alan/eğitim pozitif eşleşmesi bulunamadı",
       "source": "https://www.isinolsa.com/sozlesmeli-personel-alimi/feed/",
-      "status": "pending",
+      "status": "rejected",
       "title": "Sağlık Bakanlığı 590 Ağız ve Diş Sağlığı Teknikeri Alımı! KPSS Taban Puanları",
       "url": "https://www.isinolsa.com/saglik-bakanligi-590-agiz-ve-dis-sagligi-teknikeri-alimi-kpss-taban-puanlari/"
     },
     "https://www.isinolsa.com/saglik-bakanligi-610-laboratuvar-teknikeri-ve-teknisyeni-alimi-kpss-taban-puanlari/": {
-      "checked_at": 0,
+      "attempted_at": 1798668255.3286026,
+      "checked_at": 1798668255.3286026,
       "feed_body": "Sağlık Bakanlığı 610 laboratuvar teknikeri ve teknisyeni alacak. KPSS 2026/3 il il kontenjanları, nitelik kodları ve tahmini atama puanları.\nSpot:\nSağlık Bakanlığı 610 laboratuvar teknikeri ve teknisyeni alacak. KPSS 2026/3 il il kontenjan listesi, mezuniyet şartları ve tahmini atama puanları belli oldu.\nSağlık Bakanlığının 29 bin 61 sözleşmeli personel alımında laboratuvar mezunlarına ayrılan kontenjanlar da netleşti. ÖSYM tarafından yayımlanan KPSS 2026/3 tercih kılavuzuna göre Türkiye genelinde 610 laboratuvar personeli istihdam edilecek.\nİşin Olsa tarafından yapılan kontenjan analizinde, alımların büyük bölümünün ön lisans mezunlarına ayrıldığı görülüyor. İstanbul, Rize ve Sakarya ise laboratuvar personeli alımında en fazla kontenjan açılan iller arasında bulunuyor.\nPeki, hangi illerde kaç personel alınacak? Laboratuvar teknikeri ve teknisyeni atama puanları kaç olabilir? Hangi bölüm mezunları tercih yapabilecek?\n610 Laboratuvar Personeli Alınacak\nSağlık Bakanlığı, 657 sayılı Devlet Memurları Kanunu’nun 4/B maddesi ve 663 sayılı KHK’nin 45/A maddesi kapsamında sözleşmeli sağlık personeli istihdam edecek.\nLaboratuvar branşında öğrenim düzeylerine göre kontenjan dağılımı şöyle:\nPozisyon\nMezuniyet\nKontenjan\nKPSS puan türü\nSağlık Teknikeri (Laboratuvar)\nÖn lisans\n605\nP93\nSağlık Teknisyeni (Laboratuvar)\nLise\n5\nP94\nToplam\n610\nToplam kontenjanın yaklaşık yüzde 99,2’si ön lisans mezunlarına ayrıldı. Lise mezunları ise yalnızca dört ilde tercih yapabilecek.\nLaboratuvar Personeli Alımı İl İl Kontenjan Listesi\nÖSYM tercih kılavuzunun ortaöğretim ve ön lisans tablolarından hesaplanan laboratuvar personeli kontenjanları şöyle:\nİl\nÖn lisans\nLise\nToplam\nAdıyaman\n5\n0\n5\nAfyonkarahisar\n4\n0\n4\nAğrı\n4\n0\n4\nAksaray\n1\n0\n1\nAmasya\n1\n0\n1\nAntalya\n17\n0\n17\nArdahan\n2\n0\n2\nArtvin\n2\n0\n2\nAydın\n2\n0\n2\nBalıkesir\n5\n0\n5\nBartın\n1\n0\n1\nBayburt\n4\n0\n4\nBingöl\n17\n0\n17\nBitlis\n4\n0\n4\nBolu\n2\n0\n2\nBurdur\n2\n0\n2\nBursa\n20\n1\n21\nÇankırı\n2\n0\n2\nÇorum\n5\n0\n5\nDenizli\n4\n0\n4\nDüzce\n1\n0\n1\nEdirne\n2\n0\n2\nErzincan\n2\n0\n2\nErzurum\n5\n0\n5\nGaziantep\n2\n0\n2\nGiresun\n1\n0\n1\nGümüşhane\n3\n0\n3\nHakkari\n5\n0\n5\nHatay\n2\n0\n2\nIğdır\n1\n0\n1\nIsparta\n3\n0\n3\nİstanbul\n192\n0\n192\nİzmir\n3\n0\n3\nKahramanmaraş\n9\n0\n9\nKarabük\n2\n0\n2\nKaraman\n2\n0\n2\nKars\n3\n0\n3\nKastamonu\n7\n0\n7\nKırklareli\n2\n0\n2\nKırşehir\n6\n0\n6\nKocaeli\n3\n0\n3\nKonya\n4\n0\n4\nKütahya\n4\n0\n4\nManisa\n7\n0\n7\nMuğla\n6\n0\n6\nMuş\n3\n0\n3\nNevşehir\n2\n0\n2\nNiğde\n2\n0\n2\nOrdu\n13\n0\n13\nOsmaniye\n4\n0\n4\nRize\n56\n2\n58\nSakarya\n56\n1\n57\nSamsun\n5\n0\n5\nSiirt\n16\n0\n16\nSinop\n2\n0\n2\nSivas\n4\n0\n4\nŞanlıurfa\n13\n1\n14\nŞırnak\n4\n0\n4\nTekirdağ\n7\n0\n7\nTokat\n5\n0\n5\nTrabzon\n21\n0\n21\nUşak\n3\n0\n3\nYozgat\n4\n0\n4\nZonguldak\n4\n0\n4\nToplam\n605\n5\n610\nLaboratuvar branşında toplam 64 ilde kontenjan açıldı. İstanbul tek başına 192 kişilik kontenjanla tüm alımların yaklaşık üçte birini oluşturuyor.\nLise Mezunu 5 Laboratuvar Teknisyeni Hangi Hastanelere Alınacak?\nLise mezunlarına ayrılan kontenjanların tamamı şu şekilde:\nHastane\nÖSYM tercih kodu\nKontenjan\nBursa Ali Osman Sönmez Devlet Hastanesi\n103011312\n1\nRize Şehir Hastanesi\n103015022\n2\nSakarya Şehir Hastanesi\n103015190\n1\nŞanlıurfa Siverek Devlet Hastanesi\n103015631\n1\nToplam\n5\nLise düzeyinde kontenjanların sınırlı olması nedeniyle adayların tercih sıralamalarını oluştururken özellikle branş sıralamalarını dikkate almaları önem taşıyor.\nEn Fazla Laboratuvar Teknikeri Alacak Hastaneler\nÖn lisans mezunları için yüksek kontenjan açılan hastanelerden bazıları şöyle:\nHastane\nKontenjan\nRize Şehir Hastanesi\n53\nSakarya Şehir Hastanesi\n40\nTrabzon Şehir Hastanesi\n18\nİstanbul Prof. Dr. Cemil Taşcıoğlu Şehir Hastanesi\n14\nSiirt Eğitim ve Araştırma Hastanesi\n12\nAntalya Konyaaltı Devlet Hastanesi\n10\nİstanbul Kanuni Sultan Süleyman Eğitim ve Araştırma Hastanesi\n10\nBaşakşehir Çam ve Sakura Şehir Hastanesi\n10\nGaziosmanpaşa Eğitim ve Araştırma Hastanesi\n10\nBayrampaşa Devlet Hastanesi\n10\nİstanbul Eğitim ve Araştırma Hastanesi\n10\nBursa Ali Osman Sönmez Devlet Hastanesi\n9\nÖzellikle Rize ve Sakarya şehir hastanelerine ayrılan yüksek kontenjanların yeni atama puanları üzerinde etkili olması beklenebilir.\nAdayların yeni şehir hastanelerinin faaliyete geçiş süreçlerine ilişkin kılavuzda yer alan özel açıklamaları da incelemeleri gerekiyor.\nLaboratuvar Personeli Alımı Başvuru Şartları Neler?\nAdayların öğrenim düzeylerine uygun 2026 KPSS puanına ve başvuracakları pozisyon için gerekli mezuniyet belgesine sahip olmaları gerekiyor.\nGenel olarak adaylardan;\nKamu personeli olabilmek için gerekli genel şartları taşımaları,\nİlgili laboratuvar bölümünden mezun olmaları,\nGeçerli 2026 KPSS puanına sahip olmaları,\nGörevi yapmalarına engel bir durumlarının bulunmaması,\nSözleşmeli personel istihdamına ilişkin mevzuat şartlarını karşılamaları\nisteniyor.\nYerleştirmeler ÖSYM tarafından KPSS puan üstünlüğü ve adayların tercih sıralamaları esas alınarak yapılacak. Ayrıca bir sözlü veya yazılı sınav düzenlenmeyecek.\nÖn Lisans Laboratuvar Teknikeri Nitelik Kodu: 3023\nÖSYM’nin 3023 nitelik koduna göre aşağıdaki ön lisans programlarından mezun olanlar tercih yapabilecek:\nSağlık Laboratuvarı\nTıbbi Laboratuvar\nTıbbi Laboratuar Teknikleri\nTıbbi Laboratuvar Teknikleri\nBu adayların 2026 KPSS P93 puanı kullanılacak.\nLise Laboratuvar Teknisyeni Nitelik Kodu: 2099\nOrtaöğretim düzeyindeki pozisyonlara Tıbbi Laboratuvar alanının Tıbbi Laboratuvar Teknisyenliği dalından mezun olan adaylar başvurabilecek.\nYerleştirmelerde 2026 KPSS P94 puanı esas alınacak.\nGeçmiş Yıllarda Laboratuvar Atama Puanları Kaç Oldu?\nÖSYM’nin KPSS 2025/4 ve KPSS 2025/5 yerleştirme sonuçları incelendiğinde laboratuvar branşında şu taban ve tavan puanların oluştuğu görülüyor:\nAtama dönemi\nMezuniyet\nKontenjan\nEn düşük KPSS\nEn yüksek KPSS\n2025/4\nÖn lisans\n314\n88,30914\n97,68324\n2025/5\nÖn lisans\n439\n87,15220\n96,09979\n2025/4\nLise\n3\n86,09653\n94,83848\n2025/5\nLise\n6\n81,61059\n88,60318\nÖn lisans düzeyinde KPSS 2025/4 atamalarında en düşük puan İstanbul İstinye Devlet Hastanesinde oluşurken, KPSS 2025/5 döneminde İstanbul 2 No’lu Halk Sağlığı Laboratuvarı 87,15220 puanla kapattı.\nLise düzeyinde ise son atamada İstanbul Haseki Eğitim ve Araştırma Hastanesine 81,61059 KPSS puanıyla yerleştirme yapıldı.\n2026 Laboratuvar Teknikeri Atama Puanları Kaç Olacak?\nÖn lisans laboratuvar teknikeri kontenjanı, 2025/5 dönemindeki 439 kişilik alıma kıyasla yaklaşık yüzde 37,8 artarak 605’e yükseldi.\nKontenjan artışı, yüksek sayıda personel alınacak şehir hastaneleri ve önceki atama puanları birlikte değerlendirildiğinde taban puanların gerilemesi mümkün görünüyor.\nİşin Olsa’nın geçmiş yerleştirme verilerine dayalı tahmini puan senaryoları şöyle:\nPozisyon veya tercih grubu\nTahmini kapanış puanı\nÖn lisans – Türkiye geneli en düşük puan\n85-88\nÖn lisans – yüksek kontenjanlı kurumlar\n86-90\nÖn lisans – yoğun talep gören kurumlar\n89-94 ve üzeri\nLise – Türkiye geneli en düşük puan\n81-87\nBunlar resmi atama puanları değil, tercih dönemine yönelik editoryal değerlendirmelerdir. Yeni KPSS puan dağılımı, adayların branş sıralamaları ve tercih davranışları nedeniyle sonuçlar tahminlerin dışında da gerçekleşebilir.\nÖzellikle lise düzeyinde sadece beş kontenjan bulunması, yapılacak puan tahmininin belirsizliğini artırıyor.\n80 ve 85 KPSS Puanıyla Tercih Yapılabilir mi?\nÖSYM’nin KPSS 2026/3 kılavuzunda laboratuvar branşı için ayrıca 60, 70, 80 veya 85 puanlık bir başvuru alt sınırı belirlenmedi.\nGerekli mezuniyet şartlarını karşılayan ve geçerli KPSS puanı bulunan adaylar tercih yapabilir. Ancak tercih yapabilmek, mutlaka bir pozisyona yerleşileceği anlamına gelmiyor.\nSağlık Bakanlığı KPSS 2026/3 Tercih Robotu Yayında\nİşin Olsa tarafından hazırlanan ücretsiz tercih robotu üzerinden 610 laboratuvar personeli kontenjanının tamamını inceleyebilirsiniz.\nTercih robotunda;\nÖğrenim düzeyine göre filtreleme,\n2099 ve 3023 nitelik kodlarına göre arama,\nİl ve hastane bazında kontenjan sorgulama,\nÖSYM tercih kodlarını görüntüleme,\nKurumların özel şartlarını inceleme\nişlemlerini gerçekleştirebilirsiniz.\nSAĞLIK BAKANLIĞI KPSS 2026/3 TERCİH ROBOTUNA GİRİŞ YAPIN\nÖN LİSANS MEZUNLARI İÇİN TERCİH ROBOTU\nSağlık Bakanlığı Personel Alımı Tercihleri Ne Zaman?\nSağlık Bakanlığının 29 bin 61 sözleşmeli personel alımı için adaylar tercihlerini 30 Aralık 2026 ile 7 Ocak 2027 tarihleri arasında gerçekleştirebilecek.\nİşlem\nTarih\nTercih başlangıcı\n30 Aralık 2026 – 11.00\nTercih son günü\n7 Ocak 2027 – 23.59\nSon ödeme günü\n8 Ocak 2027 – 23.59\nTercih adresi\nais.osym.gov.tr\nTercih robotu üzerinden hazırlık yapan adayların resmi tercih işlemlerini mutlaka ÖSYM Aday İşlemleri Sistemi üzerinden tamamlamaları gerekiyor.\nSağlık Bakanlığı personel alımı sonuçlarından, kesinleşen KPSS taban puanlarından ve yeni kamu personeli alım ilanlarından anında haberdar olmak için\nİşin Olsa mobil uygulamasını indirin\nve bildirimleri açmayı unutmayın.",
       "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "notified_at": "2026-12-30T22:04:17.713261+00:00",
       "source": "https://www.isinolsa.com/sozlesmeli-personel-alimi/feed/",
-      "status": "pending",
+      "status": "notified",
       "title": "Sağlık Bakanlığı 610 Laboratuvar Teknikeri ve Teknisyeni Alımı! KPSS Taban Puanları",
       "url": "https://www.isinolsa.com/saglik-bakanligi-610-laboratuvar-teknikeri-ve-teknisyeni-alimi-kpss-taban-puanlari/"
     },
