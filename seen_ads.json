@@ -181,24 +181,24 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/adalar-yonetim-ve-danismanlik-as-1-on-buro-personeli-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/adalet-bakanligi-18-sozlesmeli-muhendis-alacak": {
-      "attempted_at": 1797287392.6301885,
-      "checked_at": 1797287392.6301885,
+      "attempted_at": 1798590968.1067111,
+      "checked_at": 1798590968.1067111,
       "feed_body": "Adalet Bakanlığı, Bilgi İşlem Genel Müdürlüğüne sözlü sınavla 18 sözleşmeli mühendis alacak. KPSS-2026 KPSSP3 puanı 60 ve üzeri olan adaylar 29.12.2026 tarihinde saat 23.59.59’a kadar Kariyer Kapısı üzerinden başvurabilecek. Son başvuru: 29 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Teknisyen + alan/eğitim pozitif eşleşmesi bulunamadı",
+      "rejection_reason": "Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Adalet Bakanlığı 18 sözleşmeli mühendis alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/adalet-bakanligi-18-sozlesmeli-muhendis-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/adalet-bakanligi-22-bilisim-personeli-alacak": {
-      "attempted_at": 1797287391.471838,
-      "checked_at": 1797287391.471838,
+      "attempted_at": 1798590966.6324372,
+      "checked_at": 1798590966.6324372,
       "feed_body": "Adalet Bakanlığı, Bilgi İşlem Genel Müdürlüğü bünyesinde sözlü sınav sonucuna göre 22 sözleşmeli bilişim personeli alacak. Başvurular 15.12.2026-29.12.2026 tarihleri arasında Kariyer Kapısı üzerinden yapılacak. Son başvuru: 29 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Teknisyen + alan/eğitim pozitif eşleşmesi bulunamadı",
+      "rejection_reason": "Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Adalet Bakanlığı 22 bilişim personeli alacak",
@@ -601,12 +601,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/akdeniz-belediyesi-35-isci-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/akdeniz-belediyesi-personel-as-11-beden-iscisi-alacak": {
-      "attempted_at": 1797224571.7287529,
-      "checked_at": 1797224571.7287529,
+      "attempted_at": 1798590925.6249454,
+      "checked_at": 1798590925.6249454,
       "feed_body": "Akdeniz Belediyesi Personel Anonim Şirketi, Mersin’in Akdeniz ilçesinde çalışmak üzere 11 daimi Beden İşçisi alacak. Son başvuru tarihi 14.12.2026; başvurular e-postayla yapılacak. Son başvuru: 14 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Akdeniz Belediyesi Personel A.Ş. 11 beden işçisi alacak",
@@ -1439,8 +1439,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/asfat-1-deniz-proje-yonetimi-uzman-yardimcisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/asfat-1-insaat-isleri-uzmani-alacak": {
-      "attempted_at": 1797287408.7069304,
-      "checked_at": 1797287408.7069304,
+      "attempted_at": 1798590984.7582746,
+      "checked_at": 1798590984.7582746,
       "feed_body": "ASFAT Askeri Fabrika ve Tersane İşletme A.Ş., Ankara’da daimi olarak çalışacak 1 İnşaat İşleri Uzmanı alacak. Başvurular 14.12.2026 tarihinde özgeçmişin ik@asfat.com.tr adresine gönderilmesiyle yapılacak. Son başvuru: 14 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -2121,12 +2121,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/basiskele-kentsel-donusum-ins-san-tic-as-1-isci-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/basiskele-kentsel-donusum-isci-alacak": {
-      "attempted_at": 1797287350.716133,
-      "checked_at": 1797287350.716133,
+      "attempted_at": 1798590927.827898,
+      "checked_at": 1798590927.827898,
       "feed_body": "Başiskele Kentsel Dönüşüm İnş. San. Tic. A.Ş., H.P TOPLAYICI pozisyonu için 2 daimi ve 2 geçici işçi alacak. Başvurular 14-15-16 Aralık 2026 tarihlerinde e-postayla yapılacak. Son başvuru: 17 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Başiskele Kentsel Dönüşüm işçi alacak",
@@ -2683,12 +2683,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/besot-18-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/besot-as-1-arac-filo-uzmani-alacak": {
-      "attempted_at": 1797287405.1141515,
-      "checked_at": 1797287405.1141515,
+      "attempted_at": 1798590981.3291214,
+      "checked_at": 1798590981.3291214,
       "feed_body": "BESOT A.Ş., daimi olarak çalışacak 1(BİR) Araç Filo Uzmanı alacak. Adaylar 15.12.2026 – 17.12.2026 tarihleri arasında özgeçmişlerini info@besot.com.tr adresine iletecek. Son başvuru: 17 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "BESOT A.Ş. 1 Araç Filo Uzmanı alacak",
@@ -3163,12 +3163,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/biruni-universitesi-52-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/biruni-universitesi-ogretim-uyesi-alacak": {
-      "attempted_at": 1797287352.8042142,
-      "checked_at": 1797287352.8042142,
+      "attempted_at": 1798590929.3154302,
+      "checked_at": 1798590929.3154302,
       "feed_body": "Biruni Üniversitesi, Doktor Öğretim Üyesi, Doçent ve Profesör kadrolarına öğretim üyesi alacak. Başvurular 23.12.2026 tarihine kadar İnsan Kaynakları Direktörlüğüne şahsen veya posta yoluyla yapılabilecek. Son başvuru: 23 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: Akademik Personel",
+      "rejection_reason": "Hedef dışı ilan türü: Akademik Personel; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Biruni Üniversitesi öğretim üyesi alacak",
@@ -3919,12 +3919,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/bursa-teknik-universitesi-14-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/bursa-teknik-universitesi-2-destek-personeli-alacak": {
-      "attempted_at": 1797287355.4530196,
-      "checked_at": 1797287355.4530196,
+      "attempted_at": 1798590930.8513806,
+      "checked_at": 1798590930.8513806,
       "feed_body": "Bursa Teknik Üniversitesi, Ortaöğretim (Lise ve dengi) mezunu 2 kadın Destek Personeli alacak. 2026 yılı KPSS(P94)’ten en az 70 puan şartı aranan alımda başvurular 28.12.2026 tarihinde saat 13:00'te sona erecek. Son başvuru: 28 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Teknisyen + alan/eğitim pozitif eşleşmesi bulunamadı",
+      "rejection_reason": "Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Bursa Teknik Üniversitesi 2 Destek Personeli alacak",
@@ -3979,12 +3979,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/bursa-yenisehir-belediyesi-1-beden-iscisi-alacak-4"
     },
     "https://devlet.tc/tr/kamu-ilanlari/bursa-yenisehir-belediyesi-1-beden-iscisi-alacak-5": {
-      "attempted_at": 1797287410.5137606,
-      "checked_at": 1797287410.5137606,
+      "attempted_at": 1798590986.4862533,
+      "checked_at": 1798590986.4862533,
       "feed_body": "Bursa Yenişehir Belediyesi Personel Hizmetleri Ltd. Şti., 5 ay 29 gün süreyle çalışacak 1 Beden İşçisi alacak. Başvurular 14.12.2026-17.12.2026 tarihlerinde Matay Spor Komp. adresinde alınacak. Son başvuru: 17 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Bursa Yenişehir Belediyesi 1 beden işçisi alacak",
@@ -5103,12 +5103,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/darica-kent-insaat-as-14-isci-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/darica-kent-insaat-as-2-yuk-tasima-soforu-alacak": {
-      "attempted_at": 1797287403.3310397,
-      "checked_at": 1797287403.3310397,
+      "attempted_at": 1798590979.2504811,
+      "checked_at": 1798590979.2504811,
       "feed_body": "Son başvuru: 17 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Darıca Kent İnşaat A.Ş. 2 yük taşıma şoförü alacak",
@@ -5871,12 +5871,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/ebton-insaat-san-ve-tica-s-1-beden-iscisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/eceabat-belediye-sirketi-1-gecici-isci-alacak": {
-      "attempted_at": 1797287399.7149177,
-      "checked_at": 1797287399.7149177,
+      "attempted_at": 1798590975.5055358,
+      "checked_at": 1798590975.5055358,
       "feed_body": "Eceabat Belediye Şirketi, Muhasebe Meslek Elemanı pozisyonunda geçici olarak çalışacak 1 kişi alacak. Başvurular 17.12.2026 tarihinde sona erecek. Son başvuru: 17 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Eceabat Belediye Şirketi 1 geçici işçi alacak",
@@ -7011,12 +7011,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/espark-1-bilgisayar-programcisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/espark-1-daimi-egitmen-alacak": {
-      "attempted_at": 1797287401.5774603,
-      "checked_at": 1797287401.5774603,
+      "attempted_at": 1798590977.0194485,
+      "checked_at": 1798590977.0194485,
       "feed_body": "ESPARK, Kent Tarihi, Tanıtım ve Turizm Dairesi Başkanlığında görevlendirmek üzere 1 daimi Eğitmen alacak. Özgeçmişler 15.12.2026 - 17.12.2026 tarihleri arasında e-postayla gönderilecek. Son başvuru: 18 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "ESPARK 1 daimi Eğitmen alacak",
@@ -8319,12 +8319,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/goreme-belediyesi-1-beden-iscisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/goynucek-sydv-6-gecici-isci-alacak": {
-      "attempted_at": 1797287406.9245203,
-      "checked_at": 1797287406.9245203,
+      "attempted_at": 1798590983.372232,
+      "checked_at": 1798590983.372232,
       "feed_body": "Göynücek Sosyal Yardımlaşma ve Dayanışma Vakfı, VEFA PROJESİ Temizlik ve Bakım Personeli olarak 6 geçici işçi alacak. Başvurular 15.12.2026 - 21.12.2026 tarihleri arasında alınacak. Son başvuru: 21 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Göynücek SYDV 6 geçici işçi alacak",
@@ -9027,12 +9027,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/icisleri-bakanligi-60-kaymakam-adayi-alacak-2"
     },
     "https://devlet.tc/tr/kamu-ilanlari/icisleri-bakanligi-personel-aliminda-sureyi-uzatti": {
-      "attempted_at": 1797287360.8920312,
-      "checked_at": 1797287360.8920312,
+      "attempted_at": 1798590932.228698,
+      "checked_at": 1798590932.228698,
       "feed_body": "İçişleri Bakanlığı, merkez ve taşra teşkilatı için 4/B sözleşmeli personel alımında başvuru süresini uzattı. Başvurular 18 Aralık 2026 tarihinde saat 16.00'ya kadar e-Devlet üzerinden yapılabilecek. Son başvuru: 18 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Teknisyen + alan/eğitim pozitif eşleşmesi bulunamadı",
+      "rejection_reason": "Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "İçişleri Bakanlığı personel alımında süreyi uzattı",
@@ -9277,12 +9277,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/inonu-belediyesi-1-minibus-soforu-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/inonu-universitesi-akademik-personel-alacak": {
-      "attempted_at": 1797287361.840576,
-      "checked_at": 1797287361.840576,
+      "attempted_at": 1798590934.2478292,
+      "checked_at": 1798590934.2478292,
       "feed_body": "İnönü Üniversitesi Doktor Öğretim Üyesi, Doçent, Profesör ve Öğretim Görevlisi alacak. Her iki ilan için son başvuru tarihi 23.12.2026; öğretim üyesi başvuruları çevrim içi, öğretim görevlisi başvuruları şahsen veya posta ile yapılacak. Son başvuru: 23 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: Akademik Personel",
+      "rejection_reason": "Hedef dışı ilan türü: Akademik Personel; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "İnönü Üniversitesi akademik personel alacak",
@@ -9517,8 +9517,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/iski-5-mufettis-yardimcisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/iskur-2027-ulusal-staj-programi-basvurularini-uzatti": {
-      "attempted_at": 1797287363.6170971,
-      "checked_at": 1797287363.6170971,
+      "attempted_at": 1798590935.8980114,
+      "checked_at": 1798590935.8980114,
       "feed_body": "2027 Ulusal Staj Programı başvuruları 11 Ocak 2027 tarihi saat 23:59'a kadar ulusalstajprogrami.iskur.gov.tr üzerinden yapılabilecek. Son başvuru: 11 Ocak 2027.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -10357,12 +10357,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/istanbul-gelisim-universitesi-akademik-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/istanbul-halk-ekmek-daimi-isci-alacak": {
-      "attempted_at": 1797287365.2465987,
-      "checked_at": 1797287365.2465987,
+      "attempted_at": 1798590937.0960476,
+      "checked_at": 1798590937.0960476,
       "feed_body": "İstanbul Halk Ekmek, 2 Ücret ve Yan Haklar Uzmanı, 2 Kalite Kontrol Teknikeri/Uzman Yardımcısı ve 1 Kıdemli Pazarlama Uzmanı alacak. Başvurular 14.12.2026 - 21.12.2026 tarihleri arasında internet üzerinden yapılacak. Son başvuru: 21 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "İstanbul Halk Ekmek daimi işçi alacak",
@@ -11411,48 +11411,48 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/kapadokya-universitesi-akademik-personel-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/kar-en-enerji-1-greyder-operatoru-alacak": {
-      "attempted_at": 1797287397.9323573,
-      "checked_at": 1797287397.9323573,
+      "attempted_at": 1798590973.9954903,
+      "checked_at": 1798590973.9954903,
       "feed_body": "KAR-EN Enerji, Bingöl’ün Karlıova ilçesinde 1 geçici Greyder Operatörü alacak. Erkek adaylar için açılan ilana başvurular 18/12/2026 tarihinde sona erecek. Son başvuru: 18 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "KAR-EN Enerji 1 Greyder Operatörü alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/kar-en-enerji-1-greyder-operatoru-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/kar-en-enerji-uretimi-1-buro-iscisi-alacak": {
-      "attempted_at": 1797287396.1412818,
-      "checked_at": 1797287396.1412818,
+      "attempted_at": 1798590972.5151024,
+      "checked_at": 1798590972.5151024,
       "feed_body": "KAR-EN Enerji Üretimi, Karlıova’da çalıştırılmak üzere 1 daimi Büro işçisi alacak. Başvurular 18/12/2026 tarihinde sona erecek; mülakat KARLIOVA BELEDİYE BAŞKANLIĞI’nda yapılacak. Son başvuru: 18 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "KAR-EN Enerji Üretimi 1 büro işçisi alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/kar-en-enerji-uretimi-1-buro-iscisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/kara-kuvvetleri-komutanligi-sozlesmeli-er-alacak": {
-      "attempted_at": 1797287367.0328546,
-      "checked_at": 1797287367.0328546,
+      "attempted_at": 1798590939.0657403,
+      "checked_at": 1798590939.0657403,
       "feed_body": "Kara Kuvvetleri Komutanlığının 2026 Yılı (2026/3 Dönem) sözleşmeli er alımına başvurular 28 Aralık 2026 saat 23.59'a kadar e-Devlet üzerinden yapılacak. 250 (ikiyüzelli) TL sınav ücreti 29 Aralık 2026 saat 23.30'a kadar ödenecek. Son başvuru: 28 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: Güvenlik ve Asker",
+      "rejection_reason": "Hedef dışı ilan türü: Güvenlik ve Asker; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Kara Kuvvetleri Komutanlığı sözleşmeli er alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/kara-kuvvetleri-komutanligi-sozlesmeli-er-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/kara-kuvvetleri-komutanligi-uzman-erbas-alacak": {
-      "attempted_at": 1797287368.8295226,
-      "checked_at": 1797287368.8295226,
+      "attempted_at": 1798590940.4327276,
+      "checked_at": 1798590940.4327276,
       "feed_body": "Millî Savunma Bakanlığı, Kara Kuvvetleri Komutanlığı 2026 Yılı (2026/5 Dönem) Uzman Erbaş Temini için başvuruları açtı. Başvurular 28 Aralık 2026 (saat 23.59'a kadar) e-Devlet girişiyle yapılacak; sınav ücreti 250 (ikiyüzelli) TL. Son başvuru: 28 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: Güvenlik ve Asker",
+      "rejection_reason": "Hedef dışı ilan türü: Güvenlik ve Asker; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Kara Kuvvetleri Komutanlığı uzman erbaş alacak",
@@ -13384,6 +13384,18 @@
       "title": "Kütahya Sağlık Bilimleri Üniversitesi 29 personel alacak",
       "url": "https://devlet.tc/tr/kamu-ilanlari/kutahya-saglik-bilimleri-universitesi-29-personel-alacak"
     },
+    "https://devlet.tc/tr/kamu-ilanlari/kutahya-saglik-bilimleri-universitesi-ogretim-uyesi-alacak": {
+      "attempted_at": 1798590920.179016,
+      "checked_at": 1798590920.179016,
+      "feed_body": "Profesör, doçent ve doktor öğretim üyesi adayları başvuru belgelerini şahsen veya postayla teslim edebilecek. İstenen USB bellek sayısı kadroya göre değişiyor. Son başvuru: 13 Ocak 2027.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Hedef dışı ilan türü: Akademik Personel",
+      "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
+      "status": "rejected",
+      "title": "Kütahya Sağlık Bilimleri Üniversitesi öğretim üyesi alacak",
+      "url": "https://devlet.tc/tr/kamu-ilanlari/kutahya-saglik-bilimleri-universitesi-ogretim-uyesi-alacak"
+    },
     "https://devlet.tc/tr/kamu-ilanlari/kutahya-tavsanli-ogretmenevi-1-kahvalti-elemani-alacak": {
       "attempted_at": 1797967009.6539295,
       "checked_at": 1797967009.6539295,
@@ -14567,12 +14579,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/mihaliccik-belediyesi-1-beden-iscisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/mihaliccik-belediyesi-2-gecici-1-daimi-isci-alacak": {
-      "attempted_at": 1797224570.0420299,
-      "checked_at": 1797224570.0420299,
+      "attempted_at": 1798590924.98028,
+      "checked_at": 1798590924.98028,
       "feed_body": "Mihalıççık Belediyesi Personel Limited Şirketi, Beden İşçisi (Genel) pozisyonunda 2 geçici ve 1 daimi işçi alacak. En az ilkokul mezuniyeti aranan alımda son başvuru tarihi 15.12.2026. Son başvuru: 16 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Mihalıççık Belediyesi 2 geçici, 1 daimi işçi alacak",
@@ -18437,12 +18449,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/sosyal-guvenlik-kurumu-50-mufettis-yardimcisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/sosyal-hizmetler-kanunu-kapsaminda-personel-alimi-basladi": {
-      "attempted_at": 1797287370.6023118,
-      "checked_at": 1797287370.6023118,
+      "attempted_at": 1798590941.9702597,
+      "checked_at": 1798590941.9702597,
       "feed_body": "2828 sayılı Sosyal Hizmetler Kanunu kapsamında istihdam hakkı bulunanlar, 2026 Yılı III. Dönem tercihlerini 10 – 25 Aralık 2026 tarihleri arasında E-Devlet Kapısı üzerinden yapabilecek. Tercihler 25 Aralık 2026 gecesi, saat 23:59’da sona erecek. Son başvuru: 25 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: Diğer",
+      "rejection_reason": "Hedef dışı ilan türü: Diğer; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Sosyal Hizmetler Kanunu kapsamında personel alımı başladı",
@@ -18569,8 +18581,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/suleymanpasa-belediyesi-personel-as-isci-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/sulkon-insaat-1-mimar-alacak": {
-      "attempted_at": 1797287372.4259987,
-      "checked_at": 1797287372.4259987,
+      "attempted_at": 1798590943.3469813,
+      "checked_at": 1798590943.3469813,
       "feed_body": "Sulkon İnşaat, daimi Mimar pozisyonu için 1 kişi alacak. En az 3 yıl deneyim şartı aranan ilana başvurular 14.12.2026 tarihinde sona erecek. Son başvuru: 14 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -18941,8 +18953,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/tavsanli-belediyesi-personel-ltd-sti-1-ic-mimar-iscisi-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/tavsanli-gida-as-gecici-isci-alacak": {
-      "attempted_at": 1797287374.2311115,
-      "checked_at": 1797287374.2311115,
+      "attempted_at": 1798590944.8754635,
+      "checked_at": 1798590944.8754635,
       "feed_body": "Tavşanlı Gıda Sanayi ve Ticaret Anonim Şirketi, Tavşanlı’da 17 Beden İşçisi (Temizlik) ve 13 Özel Güvenlik Görevlisi alacak. Başvurular 14.12.2026 saat 17:00’ye kadar belediyenin internet sitesinden yapılacak. Son başvuru: 14 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -19205,12 +19217,12 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/tekirdag-su-ve-kanalizasyon-idaresi-4-isci-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/tekman-sydv-1-sosyal-yardim-ve-inceleme-gorevlisi-alacak": {
-      "attempted_at": 1797287376.0084214,
-      "checked_at": 1797287376.0084214,
+      "attempted_at": 1798590947.0342572,
+      "checked_at": 1798590947.0342572,
       "feed_body": "Tekman Sosyal Yardımlaşma ve Dayanışma Vakfı, 1 daimi sosyal yardım ve inceleme görevlisi alacak. Lisans mezunu adaylar 18.12.2026 tarihine kadar çevrim içi başvuru yapacak ve evraklarını şahsen teslim edecek. Son başvuru: 18 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
-      "rejection_reason": "Hedef dışı ilan türü: İşçi",
+      "rejection_reason": "Hedef dışı ilan türü: İşçi; Başvuru süresi dolmuş",
       "source": "https://devlet.tc/tr/kamu-ilanlari/rss.xml",
       "status": "rejected",
       "title": "Tekman SYDV 1 sosyal yardım ve inceleme görevlisi alacak",
@@ -20619,8 +20631,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/yeditepe-yapi-3-daimi-isci-alacak-2"
     },
     "https://devlet.tc/tr/kamu-ilanlari/yeditepe-yapi-as-1-bakim-ve-onarim-personeli-alacak": {
-      "attempted_at": 1797287377.7997248,
-      "checked_at": 1797287377.7997248,
+      "attempted_at": 1798590948.5710635,
+      "checked_at": 1798590948.5710635,
       "feed_body": "Yeditepe Yapı Dan. İnş. San ve Tic. A.Ş., Çekmeköy’de daimi ve tam zamanlı çalışacak 1 tarım aletleri bakım ve onarım personeli alacak. Başvurular 13.12.2026 tarihine kadar yalnızca e-posta yoluyla kabul edilecek. Son başvuru: 13 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -20811,8 +20823,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/yesil-cal-turizm-5-gecici-garson-alacak"
     },
     "https://devlet.tc/tr/kamu-ilanlari/yesil-cubuk-as-37-daimi-isci-alacak": {
-      "attempted_at": 1797287394.40684,
-      "checked_at": 1797287394.40684,
+      "attempted_at": 1798590970.3475003,
+      "checked_at": 1798590970.3475003,
       "feed_body": "Yeşil Çubuk A.Ş., Beden İşçisi, Aşçı, Barista, İnşaat Mühendisi, Harita Mühendisi, Bilgisayar Mühendisi ve Şehir Plancısı olmak üzere 37 daimi işçi alacak. Başvurular 14.12.2026 tarihinde, mülakat ise 15.12.2026 tarihinde yapılacak. Son başvuru: 14 Aralık 2026.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -21145,8 +21157,8 @@
       "url": "https://devlet.tc/tr/kamu-ilanlari/zafer-kalkinma-ajansi-2-uzman-personel-alacak-2"
     },
     "https://devlet.tc/tr/kamu-ilanlari/zeytinburnu-belediyesi-30-zabita-memuru-alacak": {
-      "attempted_at": 1797287379.5526562,
-      "checked_at": 1797287379.5526562,
+      "attempted_at": 1798590950.7173893,
+      "checked_at": 1798590950.7173893,
       "feed_body": "Zeytinburnu Belediye Başkanlığı, 27 erkek ve 3 kadın Zabıta Memuru alacak. Herhangi bir önlisans programından mezun ve 2026 KPSS P93 puanı en az 70 olan adaylar, 11/01/2027 - 13/01/2027 tarihleri arasında şahsen başvurabilecek. Son başvuru: 13 Ocak 2027.",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -22435,8 +22447,8 @@
       "url": "https://www.isinolsa.com/ankara-haci-bayram-veli-universitesi-60-kpss-ile-mulakatsiz-13-personel-alimi-yapacak/"
     },
     "https://www.isinolsa.com/ataturk-universitesi-60-kpss-ile-mulakatsiz-personel-alacak-lise-ve-lisans-mezunlarina-5-kontenjan/": {
-      "attempted_at": 1797287385.2412543,
-      "checked_at": 1797287385.2412543,
+      "attempted_at": 1798590958.1497738,
+      "checked_at": 1798590958.1497738,
       "feed_body": "Atatürk Üniversitesi 60 KPSS ile mülakatsız 3 psikolog ve 2 destek personeli alacak. Başvurular 14-28 Aralık 2026 tarihleri arasında yapılacak.\nAtatürk Üniversitesi, hastanesi bünyesinde görevlendirmek üzere 3 psikolog ve 2 destek personeli alacak. Kadın ve erkek adayların başvurabileceği alımlarda 60 KPSS puanı aranacak. Yerleştirmeler yazılı ve sözlü sınav yapılmadan gerçekleştirilecek.\nAtatürk Üniversitesi Rektörlüğünün 14 Aralık 2026 tarihli sözleşmeli personel alım ilanına göre üniversite bünyesine toplam 5 personel alınacak.\n657 sayılı Devlet Memurları Kanunu’nun 4/B maddesi kapsamında istihdam edilecek personelin giderleri üniversitenin özel bütçesinden karşılanacak. Başvurular 14-28 Aralık 2026 tarihleri arasında Kariyer Kapısı üzerinden alınacak.\nAtatürk Üniversitesi personel alımı kontenjan dağılımı\nAlınacak personelin tamamı Erzurum’da bulunan Atatürk Üniversitesi Sağlık Araştırma ve Uygulama Merkezi Müdürlüğü bünyesinde görevlendirilecek.\nİlan kodu\nPozisyon\nMezuniyet\nKontenjan\nKPSS\nPSK 01\nPsikolog\nLisans\n3\nP3 – 60\nDP 01\nDestek personeli\nLise\n2\nP94 – 60\nToplam\n5\nHer iki pozisyon için de kadın ve erkek adaylar başvuru yapabilecek.\nGenel başvuru şartları neler?\nAtatürk Üniversitesi sözleşmeli personel alımına başvuracak adayların aşağıdaki şartları taşımaları gerekiyor:\n657 sayılı Devlet Memurları Kanunu’nun 48. maddesinde belirtilen şartları taşımak.\n7315 sayılı Kanun kapsamında yapılacak arşiv araştırması olumlu sonuçlanmak.\n2026 KPSS’den başvurulan pozisyon için gerekli puanı almış olmak.\nErkek adaylar için askerlik görevini tamamlamış, muaf veya tecilli olmak.\nBaşvurulan pozisyona ilişkin görevleri sürekli yapmaya engel sağlık sorunu bulunmamak.\nNöbet usulü çalışmaya engel durumu bulunmamak.\nKanun Hükmünde Kararname (KHK) ile kamu görevinden çıkarılmamış olmak.\nHerhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almamak.\nSözleşmeli personelin yeniden istihdamına ilişkin bir yıllık bekleme süresi hükümlerine aykırı durumda bulunmamak.\nYerleştirmeye hak kazanan adaylardan görevlerini yapmaya engel fiziksel veya zihinsel bir sağlık sorunu bulunmadığını gösteren sağlık belgesi istenecek.\nLise mezunu 2 destek personeli alınacak\nDP 01 ilan koduyla gerçekleştirilecek destek personeli alımına kadın ve erkek adaylar başvurabilecek.\nAdaylarda aranacak özel şartlar şöyle:\nOrtaöğretim kurumlarının Hasta ve Yaşlı Hizmetleri alanı ve dallarından mezun olmak.\n2026 KPSS P94 puan türünden en az 60 puan almış olmak.\nSon başvuru tarihi itibarıyla 35 yaşını doldurmamış olmak.\nİhtiyaç halinde vardiyalı çalışma düzenine uyum sağlayabilmek.\nDestek personeli alımı belirli bir meslek lisesi alanına yönelik gerçekleştirileceği için herhangi bir lise bölümünden mezun olmak başvuru için yeterli olmayacak.\n60 KPSS ile 3 psikolog alımı yapılacak\nPSK 01 ilan koduyla gerçekleştirilecek psikolog alımında adayların psikoloji lisans mezuniyetinin yanı sıra yüksek lisans şartını da karşılamaları gerekiyor.\nBaşvuru şartları:\nFakültelerin Psikoloji lisans programından mezun olmak.\nKlinik Psikoloji alanında yüksek lisans yapmış olmak.\n2026 KPSS P3 puan türünden en az 60 puan almak.\nPsikolog pozisyonuna başvuracak adaylar, Klinik Psikoloji alanında yüksek lisans yaptıklarını gösteren belgeyi Kariyer Kapısı üzerindeki Ek Dosya alanına yükleyecek.\nDestek personeli için belirlenen 35 yaş sınırı, psikolog pozisyonunun özel şartları arasında yer almıyor.\nYazılı ve sözlü sınav yapılmadan 20 kişilik liste oluşturulacak\nAtatürk Üniversitesi, sözleşmeli personel alımında mülakat veya yazılı sınav gerçekleştirmeyecek. Genel ve özel başvuru şartlarını taşıyan adaylar, 2026 KPSS puanlarına göre en yüksek puandan başlanarak sıralanacak.\nİlan edilen kontenjanın üç katı kadar yedek aday belirlenecek.\nPozisyon\nAsıl aday\nYedek aday\nPsikolog\n3\n9\nDestek personeli\n2\n6\nToplam\n5\n15\nYeterli sayıda uygun aday bulunması halinde toplam 20 kişilik asıl ve yedek aday listesi oluşturulacak.\nKPSS puanlarının eşit olması durumunda mezuniyet tarihi daha önce olan adaya, eşitliğin devam etmesi halinde ise yaşı büyük olan adaya öncelik verilecek.\n60 KPSS puanı başvuru için belirlenen asgari sınır olup yerleştirme taban puanları, adayların başvurularının değerlendirilmesi sonucunda oluşacak.\nBaşvuru için gerekli belgeler\nBaşvuru sırasında aşağıdaki bilgiler e-Devlet üzerinden otomatik olarak sisteme aktarılacak:\nDiploma veya geçici mezuniyet bilgisi.\n2026 KPSS sonuç bilgisi.\nErkek adayların askerlik durumuna ilişkin bilgiler.\nKimlik bilgileri.\nAdli sicil kaydı.\nPsikolog adaylarının Klinik Psikoloji yüksek lisans belgelerini ayrıca yüklemeleri gerekiyor.\nMezuniyet denkliği bulunan adaylar denklik belgelerini, pozisyona ilişkin diğer belgeleri bulunan adaylar ise ilgili evrakları Kariyer Kapısı sistemindeki Diğer Belgeleriniz bölümüne yükleyecek.\nİlan tarihinden sonra alınan sertifika belgeleri geçerli sayılmayacak.\nAtatürk Üniversitesi personel alımı başvuruları ne zaman?\nAtatürk Üniversitesi 5 sözleşmeli personel alımı başvuruları 14 Aralık 2026 Pazartesi günü saat 09.00’da başlayacak.\nBaşvuru bilgisi\nTarih ve açıklama\nİlan tarihi\n14 Aralık 2026\nBaşvuru başlangıcı\n14 Aralık 2026, 09.00\nSon başvuru tarihi\n28 Aralık 2026\nSon başvuru saati\n13.00\nBaşvuru yöntemi\nKariyer Kapısı\nAdaylar e-Devlet üzerinden Atatürk Üniversitesi – Kariyer Kapısı Kamu İşe Alım hizmetini kullanarak veya doğrudan Kariyer Kapısı üzerinden başvurularını gerçekleştirebilecek.\nHer aday yalnızca bir pozisyona başvurabilecek. Birden fazla pozisyona başvurduğu tespit edilen adayların başvuruları iptal edilecek.\nŞahsen, posta, faks veya elektronik posta yoluyla yapılan başvurular kabul edilmeyecek.\nBaşvuru işlemini tamamlayan adayların sistemde işlemin başarıyla gerçekleştirildiğini belirten onay mesajını kontrol etmeleri gerekiyor.\nBelgelenen sistem genelindeki teknik kesintiler dışında başvuru süresi uzatılmayacak.\nYerleştirme sonuçları Atatürk Üniversitesinin resmi internet sitesi ve Kariyer Kapısı üzerinden açıklanacak. Adaylara ayrıca yazılı tebligat yapılmayacak.\nİLANIN TAM METNİ BURADA",
       "feed_pdf_urls": [
         "https://www.isinolsa.com/wp-content/uploads/2026/12/Ataturk-Universitesi-Rektorlugu-5-personel-alimi.pdf"
@@ -22749,8 +22761,8 @@
       "url": "https://www.isinolsa.com/elazig-il-ozel-idaresi-60-kpss-ile-3-personel-alacak-kadrolar-ve-takvim-aciklandi/"
     },
     "https://www.isinolsa.com/gazi-universitesi-60-kpss-ile-mulakatsiz-20-personel-alacak-lise-on-lisans-ve-lisans-mezunlarina/": {
-      "attempted_at": 1797287389.1891756,
-      "checked_at": 1797287389.1891756,
+      "attempted_at": 1798590960.7027462,
+      "checked_at": 1798590960.7027462,
       "feed_body": "Gazi Üniversitesi 60 KPSS ile mülakatsız 20 personel alacak. Lise, ön lisans ve lisans mezunları 14-29 Aralık 2026 tarihleri arasında başvurabilecek.\nGazi Üniversitesi, bünyesinde ve Tıp Fakültesi Hastanesinde görevlendirmek üzere 20 sözleşmeli personel alacak. Bütün pozisyonlarda 60 KPSS puanı aranırken adaylar yazılı ve sözlü sınav yapılmadan yerleştirilecek.\nGazi Üniversitesi Rektörlüğü tarafından 14 Aralık 2026 tarihli sözleşmeli personel alım ilanı yayımlandı. Üniversitenin çeşitli birimleri ile Tıp Fakültesi Hastanesindeki personel ihtiyacının karşılanması amacıyla yedi farklı pozisyonda alım yapılacak.\n657 sayılı Devlet Memurları Kanunu’nun 4/B maddesi kapsamında istihdam edilecek personelin giderleri özel bütçeden karşılanacak. Başvurular 14-29 Aralık 2026 tarihleri arasında Kariyer Kapısı üzerinden alınacak.\nGazi Üniversitesi 20 personel alımı kontenjan dağılımı\nÜniversite, lise, ön lisans ve lisans mezunu adaylar arasından toplam 20 sözleşmeli personel istihdam edecek.\nİlan No\nPozisyon\nCinsiyet\nKontenjan\n1\nDestek personeli (Hastane temizlik hizmetleri)\nErkek\n6\n2\nDestek personeli (Temizlik hizmetleri)\nErkek\n3\n3\nDiğer sağlık personeli (Perfüzyonist)\nKadın/Erkek\n2\n4\nBilgisayar mühendisi\nKadın/Erkek\n1\n5\nKoruma ve güvenlik görevlisi\nErkek\n4\n6\nİnşaat teknikeri\nKadın/Erkek\n1\n7\nSağlık teknikeri (İlk ve acil yardım)\nKadın/Erkek\n3\nToplam\n20\nMezuniyete göre kontenjan ve KPSS şartları\nEğitim seviyesi\nKPSS puan türü\nAsgari puan\nKontenjan\nLise\nP94\n60\n9\nÖn lisans\nP93\n60\n8\nLisans\nP3\n60\n3\nToplam\n20\nAlımların tamamında 2026 yılı KPSS sonuçları kullanılacak.\nPersonel alımı genel başvuru şartları\nGazi Üniversitesine başvuracak adayların aşağıdaki genel şartları taşımaları gerekiyor:\n657 sayılı Devlet Memurları Kanunu’nun 48. maddesinin (A) bendinde belirtilen şartları taşımak.\nKanun Hükmünde Kararnameler ile kamu görevinden çıkarılmamış olmak.\nHerhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almamak.\n657 sayılı Kanun’un 4/B maddesinde belirtilen yeniden istihdam sınırlamalarına aykırı durumda bulunmamak.\nDaha önce sözleşmeli personel olarak görev yapan adaylardan sözleşmesi hizmet sözleşmesi esaslarına aykırı hareket nedeniyle kurumunca feshedilenler, belirlenen istisnalar dışında sözleşmesini tek taraflı feshedenler veya sözleşmesini yenilemeyenler için ilgili bir yıllık bekleme süresi hükümleri uygulanacak.\nAdaylarda aranacak özel şartlar\nBaşvuru yapılacak pozisyon için belirlenen öğrenim düzeyinden mezun olmak, gerekli nitelikleri taşımak ve 2026 KPSS’nin ilgili puan türünden en az 60 puan almış olmak gerekiyor.\nVardiyalı çalışma şartı bulunan pozisyonlarda, 657 sayılı Kanun’un 53. maddesi hükümleri saklı kalmak kaydıyla 24 saat esasına göre çalışmaya engel sağlık sorununun bulunmaması aranacak.\nYurt dışından alınan diplomalar için YÖK tarafından onaylanmış denklik belgesi istenecek.\nİlanda aranan sertifika, belge ve hizmet süresi şartlarının Resmi Gazete’deki ilan tarihinden önce sağlanmış olması gerekiyor. İlan tarihinden sonra alınan belge ve sertifikalar değerlendirmeye alınmayacak.\nHerhangi bir lise mezunu 9 temizlik personeli alınacak\nGazi Üniversitesi, hastanede görevlendirilmek üzere 6, diğer üniversite birimlerinde görevlendirilmek üzere 3 olmak üzere toplam 9 destek personeli alacak.\nHer iki pozisyon için adaylarda şu şartlar aranacak:\nErkek aday olmak.\nLise veya dengi okul mezunu olmak.\n2026 KPSS P94 puan türünden en az 60 puan almak.\n1 Ocak 1991 ve sonrasında doğmuş olmak.\nVardiyalı sistemde çalışmaya engel durumu bulunmamak.\nYükseköğretim kurumlarında aktif örgün eğitim öğrencisi olarak kayıtlı bulunmamak.\nBelirli bir lise bölümü şartı bulunmuyor.\nTemizlik personelinin görevleri neler olacak?\nDestek personeli olarak istihdam edilecek adaylar, hizmetli kadrosuna ait görevlerin tamamını yerine getirecek.\nGörevlendirildikleri birimlere göre temizlik personelinin sorumlulukları arasında şunlar bulunacak:\nHastane ve üniversitenin açık ve kapalı alanlarının temizlenmesi.\nTuvalet, laboratuvar, derslik, yatakhane, sosyal tesis ve bahçelerin hijyeninin sağlanması.\nAtıkların ve geri dönüşüm malzemelerinin toplanması, sınıflandırılması ve taşınması.\nMalzeme, demirbaş ve diğer eşyaların yüklenmesi, boşaltılması ve taşınması.\nKar temizliği ve bahçe bakımından sonra oluşan atıkların toplanması.\nKurum içi ve dışındaki evrakların ilgili birimlere ulaştırılması.\nİkramların hazırlanması ve servis edilmesi.\nİş sağlığı ve güvenliği kurallarına uygun çalışılması.\nHastane temizlik personeli, bunlara ek olarak çamaşırların toplanması, yıkanması, kurutulması, ütülenmesi, sınıflandırılması, dağıtılması ve gerektiğinde depolanması gibi görevleri de yerine getirecek.\n4 koruma ve güvenlik görevlisi alınacak\nÜniversite bünyesinde istihdam edilecek 4 erkek güvenlik görevlisi için ön lisans mezuniyeti şartı aranıyor.\nBaşvuru yapabilecek bölümler şunlar:\nÖzel Güvenlik ve Koruma\nSavunma ve Güvenlik\nGüvenlik\nKamu Güvenlik ve Asayişin Sağlanması\nGüvenlik ve Koruma\nAdayların ilgili bölümlerden mezun olmalarının yanı sıra aşağıdaki şartları taşımaları gerekiyor:\n2026 KPSS P93 puan türünden en az 60 puan almak.\n1 Ocak 1991 ve sonrasında doğmuş olmak.\nEn az 175 cm boyunda olmak.\nBoy ve kilo şartlarını güncel tarihli sağlık raporuyla belgelemek.\nÖzel güvenlik temel eğitimini başarıyla tamamlamış olmak.\nSon başvuru tarihi itibarıyla geçerli silahlı veya silahsız özel güvenlik görevlisi kimlik kartına sahip olmak.\n5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun’un 10. maddesinde belirtilen şartları taşımak.\nHaftanın 7 günü, 24 saat esasına göre açık ve kapalı alanlarda vardiyalı çalışabilmek.\nGüvenlik görevlisi boy ve kilo şartları\nAdayların kilosu, santimetre cinsinden boy uzunluğunun son iki rakamından 13 kilogram fazla veya 17 kilogram eksik olacak şekilde belirlenen sınırların dışında olmamalı.\nİlandaki hesaplama yöntemine göre örnek boy-kilo aralıkları şöyle:\nBoy\nEn az kilo\nEn fazla kilo\n175 cm\n58 kg\n88 kg\n180 cm\n63 kg\n93 kg\n185 cm\n68 kg\n98 kg\n190 cm\n73 kg\n103 kg\n195 cm\n78 kg\n108 kg\nSilahlı güvenlik kimlik kartının yanı sıra geçerli silahsız güvenlik kimlik kartına sahip adaylar da diğer şartları karşılamaları halinde başvurabilecek.\n2 perfüzyonist alımı yapılacak\nDiğer sağlık personeli unvanıyla istihdam edilecek 2 perfüzyonist için kadın ve erkek adaylar başvurabilecek.\nBaşvuru şartları:\nPerfüzyon lisans programından mezun olmak.\n2026 KPSS P3 puan türünden en az 60 puan almak.\nVardiyalı sistemde çalışmaya engel durumu bulunmamak.\n1 bilgisayar mühendisi alınacak\nBilgisayar mühendisi pozisyonuna başvuracak kadın ve erkek adayların 2026 KPSS P3 puan türünden en az 60 puan almış olmaları gerekiyor.\nBaşvuru yapabilecek lisans bölümleri:\nBilgisayar Mühendisliği\nBilgisayar Bilimleri Mühendisliği\nBilgisayar Bilimi ve Mühendisliği\nBilişim Sistemleri Mühendisliği\nBilgisayar ve Enformatik Mühendisliği\nKontrol ve Bilgisayar Mühendisliği\nYazılım Mühendisliği\nBilgisayar ve Yazılım Mühendisliği\nYapay Zeka Mühendisliği\n1 inşaat teknikeri alımı yapılacak\nİnşaat teknikeri pozisyonu için kadın ve erkek adaylar başvurabilecek.\nİnşaat, İnşaat Teknikerliği veya İnşaat Teknolojisi ön lisans programlarından mezun olmak ve 2026 KPSS P93 puan türünden en az 60 puan almış olmak gerekiyor.\n3 sağlık teknikeri alınacak\nİlk ve acil yardım alanında istihdam edilecek 3 sağlık teknikeri için aşağıdaki ön lisans programlarından mezun olmak gerekiyor:\nAcil Bakım Teknikerliği\nAcil Yardım Teknikerliği\nAmbulans ve Acil Bakım Teknikerliği\nParamedik\nAcil Yardım\nAmbulans ve Acil Bakım\nİlk ve Acil Yardım\nKadın ve erkek adayların başvurabileceği pozisyonda 2026 KPSS P93 puan türünden en az 60 puan almak ve vardiyalı çalışmaya engel durumu bulunmamak şartları aranacak.\nMülakatsız alımda 80 kişilik asıl ve yedek liste oluşturulacak\nGazi Üniversitesi, personel alımında yazılı veya sözlü sınav gerçekleştirmeyecek.\nBaşvurusu geçerli olan adaylar, ilgili KPSS puan türüne göre en yüksek puanlı adaydan başlanarak sıralanacak. İlan edilen kontenjan kadar asıl, kontenjanın üç katı kadar yedek aday belirlenecek.\nPozisyon\nAsıl\nYedek\nHastane temizlik personeli\n6\n18\nTemizlik personeli\n3\n9\nPerfüzyonist\n2\n6\nBilgisayar mühendisi\n1\n3\nGüvenlik görevlisi\n4\n12\nİnşaat teknikeri\n1\n3\nSağlık teknikeri\n3\n9\nToplam\n20\n60\nYeterli sayıda uygun aday bulunması halinde 20 asıl ve 60 yedek olmak üzere toplam 80 kişilik liste oluşturulacak.\nKPSS puanlarının eşit olması durumunda önce mezuniyet tarihi daha eski olan adaya, eşitliğin devam etmesi halinde yaşı büyük olan adaya öncelik verilecek. Bu kriterlerin de eşit olması durumunda kura yöntemine başvurulacak.\n60 KPSS puanı başvuru alt sınırı olup kesin yerleştirme taban puanları başvuruların değerlendirilmesi sonucunda oluşacak.\nBaşvuru için gerekli belgeler\nBaşvuru sırasında aşağıdaki bilgiler e-Devlet üzerinden otomatik olarak sisteme aktarılacak:\nDiploma veya geçici mezuniyet bilgisi.\n2026 KPSS sonuç bilgisi.\nErkek adayların terhis veya askerlikten muafiyet bilgisi.\nKimlik bilgileri.\nAdli sicil kaydı.\nAdayların barkodlu nüfus kayıt örneğini e-Devlet üzerinden alarak başvuru sistemine yüklemeleri gerekiyor. Başvurulan pozisyon için aranan özel niteliklere ilişkin belgelerin de eksiksiz sunulması gerekiyor.\nYerleşen adaylardan istenecek belgeler\n1 adet fotoğraf.\nTam teşekküllü devlet hastanesinden veya üniversite tıp fakültesi hastanesinden alınan, başvurulan pozisyonda çalışmaya engel durum bulunmadığını gösteren sağlık kurulu raporu.\nBarkodlu SGK hizmet dökümü.\nAtanmaya hak kazanan adaylar hakkında arşiv araştırması yapılacak. Sonucun olumlu olması halinde adaylar hizmet sözleşmesi imzalamaya davet edilecek.\nGazi Üniversitesi personel alımı başvuruları ne zaman?\nBaşvurular 14 Aralık 2026 Pazartesi günü saat 09.00’da başlayacak ve 29 Aralık 2026 Salı günü saat 13.00’te sona erecek.\nBaşvuru bilgisi\nTarih ve açıklama\nİlan tarihi\n14 Aralık 2026\nBaşvuru başlangıcı\n14 Aralık 2026, 09.00\nSon başvuru\n29 Aralık 2026, 13.00\nBaşvuru yöntemi\nKariyer Kapısı\nSonuçların açıklanması\nBaşvuru bitiminden itibaren en geç 15 iş günü\nŞahsen veya posta yoluyla yapılan başvurular kabul edilmeyecek.\nHer aday yalnızca bir pozisyona başvurabilecek. Birden fazla pozisyona başvuran adayların bütün başvuruları geçersiz sayılacak.\nBaşvuru süresi, sistem genelinde meydana gelen ve belgelenen teknik kesintiler dışında uzatılmayacak. Böyle bir kesinti yaşanması durumunda idare tarafından son başvuru gününün bitimine kadar ek süre tanınabilecek.\nYerleştirme sonuçları Gazi Üniversitesi Personel Daire Başkanlığının internet sitesi ve Kariyer Kapısı üzerinden duyurulacak. Adaylara ayrıca tebligat yapılmayacak.\nİLANIN TAM METNİ BURADA",
       "feed_pdf_urls": [
         "https://www.isinolsa.com/wp-content/uploads/2026/12/Gazi-Universitesi-Rektorlugu-20-personel-alimi.pdf"
@@ -23106,6 +23118,20 @@
       "title": "MAKÜ KPSS Puanı Olmadan da Bilişim Personeli Alacak! Şartlar Açıklandı",
       "url": "https://www.isinolsa.com/maku-kpss-puani-olmadan-da-bilisim-personeli-alacak-sartlar-aciklandi/"
     },
+    "https://www.isinolsa.com/malatya-turgut-ozal-universitesi-3-guvenlik-gorevlisi-alacak/": {
+      "attempted_at": 1798590920.8619375,
+      "checked_at": 1798590920.8619375,
+      "feed_body": "Malatya Turgut Özal Üniversitesi, 3 erkek koruma ve güvenlik görevlisini yazılı ve sözlü sınav yapmadan, KPSS puan sırasına göre alacak. Ön lisans mezunlarına açık sözleşmeli alım için başvurular 30 Aralık 2026 ile 13 Ocak 2027 arasında Kariyer Kapısı üzerinden yapılacak. Adaylarda 2026 KPSS P93 puanı, geçerli özel güvenlik kimlik kartı ve en az 170 cm […]\nMalatya Turgut Özal Üniversitesi, 3 erkek koruma ve güvenlik görevlisini yazılı ve sözlü sınav yapmadan, KPSS puan sırasına göre alacak. Ön lisans mezunlarına açık sözleşmeli alım için başvurular 30 Aralık 2026 ile 13 Ocak 2027 arasında Kariyer Kapısı üzerinden yapılacak.\nAdaylarda 2026 KPSS\nP93\npuanı, geçerli özel güvenlik kimlik kartı ve en az\n170 cm\nboy şartı aranıyor. Seçilen personel, 657 sayılı Kanun’un 4/B maddesi kapsamında üniversitenin birimlerinde vardiyalı olarak çalışacak.\nKontenjan Bilgileri\nİlan kodu:\nKGG 01\nUnvan:\nKoruma ve güvenlik görevlisi\nKontenjan:\n3 (erkek)\nGörev yeri:\nÜniversitenin tüm birimleri\nÖğrenim:\nHerhangi bir ön lisans programı\nPuan türü:\n2026 KPSS P93\nİlanda taban KPSS puanı belirtilmedi, sıralama en yüksek puandan başlayacak.\nBaşvuru Takvimi\nBaşvuru başlangıcı:\n30 Aralık 2026 Çarşamba\nSon başvuru:\n13 Ocak 2027 Çarşamba, saat 17.00\nÖn değerlendirme sonucu:\n25 Ocak 2027\nNihai sonuç:\n1 Şubat 2027\nÜniversite, zorunlu hallerde takvimi değiştirebilecek.\nBaşvuru Nasıl Yapılacak?\ne-Devlet üzerinden Malatya Turgut Özal Üniversitesi’nin Kariyer Kapısı hizmetine veya\nKariyer Kapısı işe alım sayfasına\ngirin.\nSistemin otomatik çektiği kimlik, iletişim, fotoğraf, adli sicil, öğrenim, askerlik, ikametgah ve KPSS bilgilerini kontrol edin. Hatalı bilgilerin başvurudan önce düzeltilmesi gerekiyor.\nÖğrenim bilgisi gelmiyorsa veya hatalıysa “Beyan” başlığı altındaki alanları doldurun ve istenen belgeyi ekleyin.\nİstenen bütün belgeleri yükleyip başvuruyu 13 Ocak saat 17.00’den önce tamamlayın.\nÖğrenimi denklik gerektiren adaylar, diploma yerine YÖK onaylı denklik belgesini ekleyecek. Elden veya postayla yapılan başvurular kabul edilmeyecek.\nGenel Şartlar\n657 sayılı Devlet Memurları Kanunu’nun 48’inci maddesindeki genel şartları taşımak\nHerhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı almamak\nGörevini devamlı yapmasına engel olabilecek genel sağlık sorunu bulunmamak\n7315 sayılı Kanun uyarınca yapılacak arşiv araştırması olumlu sonuçlanmak\n2026 KPSS (B) Grubu sınavına girmiş olmak\nKanun hükmünde kararname ile kamu görevinden çıkarılanlar başvuru yapamayacak.\nGüvenlik Görevlisi Adaylarında Aranan Özel Şartlar\n5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun’un 10’uncu maddesindeki şartları taşımak\nGörevi devamlı yapmaya engel olabilecek bedensel engel, şaşılık, körlük, topallık, işitme kaybı, yüzde sabit iz, uzuv eksikliği, kekemelik ve benzeri bir engeli bulunmamak\nSilahlı veya silahsız\nözel güvenlik görevlisi kimlik kartına\nsahip olmak\n“Özel Güvenlik Görevlisi Olarak Çalışır” ibareli, süresi geçmemiş\nsağlık kurulu raporu\nbulunmak\n170 cm’den kısa olmamak\nİlandaki boy-kilo oranına uymak\nBaşvuru süresi içinde resmi sağlık kuruluşundan alınmış, boy ve kiloyu açıkça gösteren\nbeden kitle endeksi belgesi\nsunmak\nKimlik kartının hem son başvuru tarihinde hem de yerleşen adayların belgeyi teslim edeceği tarihte geçerli olması gerekiyor. Atanmaya hak kazananlardan ayrıca iç ve dış mekanda, gece ve vardiyalı çalışmaya engeli olmadığını gösteren sağlık kurulu raporu istenecek.\nBoy ve Kilo Şartı Nasıl Hesaplanıyor?\nAdayın kilosu, boyunun son iki rakamından en fazla\n15 fazla\n, en çok\n13 eksik\nolabilir. İlandaki kurala göre bazı boylar için kabul edilen aralık şöyle:\nBoy\nEn az kilo\nEn fazla kilo\n170 cm\n57\n85\n175 cm\n62\n90\n180 cm\n67\n95\n185 cm\n72\n100\n60 Yedek Aday Belirlenecek\nÜniversite 3 asıl adayın yanında, kontenjanın\n20 katı\nkadar yedek belirleyecek. Bu oran\n60 yedek\nanlamına geliyor. Asıl adayların başvurmaması, vazgeçmesi veya şartları taşımaması halinde yedekler sırayla çağrılacak.\nPuan eşitliğinde önce mezun olan aday, eşitlik sürerse yaşı büyük olan aday öne geçecek. Bunlar da aynıysa kura çekilecek.\nArşiv araştırması olumlu sonuçlanan asıl adaylara göreve başlamaları için\n15 gün\n, yedeklere\n10 gün\nsüre tanınacak. Bu sürede başlamayanlar hakkından vazgeçmiş sayılacak.\nİLANIN TAM METNİ BURADA",
+      "feed_pdf_urls": [
+        "https://www.isinolsa.com/wp-content/uploads/2026/12/Malatya-Turgut-Ozal-Universitesi-Personel-Alim-Ilani.pdf"
+      ],
+      "filter_id": "dabceb2baf083817",
+      "rejection_reason": "Teknisyen + alan/eğitim pozitif eşleşmesi bulunamadı",
+      "source": "https://www.isinolsa.com/sozlesmeli-personel-alimi/feed/",
+      "status": "rejected",
+      "title": "Malatya Turgut Özal Üniversitesi 3 Güvenlik Görevlisi Alacak",
+      "url": "https://www.isinolsa.com/malatya-turgut-ozal-universitesi-3-guvenlik-gorevlisi-alacak/"
+    },
     "https://www.isinolsa.com/marmara-universitesi-10-sozlesmeli-personel-alacak-muhendis-ve-tekniker/": {
       "attempted_at": 1797983495.0999527,
       "checked_at": 1797983495.0999527,
@@ -23241,8 +23267,8 @@
       "url": "https://www.isinolsa.com/nvi-45-ilde-368-personel-alimi-il-il-kontenjan-ve-basvuru-sartlari/"
     },
     "https://www.isinolsa.com/ogm-mulakatsiz-76-guvenlik-gorevlisi-alacak-lise-mezunu-olmak-yeterli/": {
-      "attempted_at": 1797287390.4831998,
-      "checked_at": 1797287390.4831998,
+      "attempted_at": 1798590964.6886692,
+      "checked_at": 1798590964.6886692,
       "feed_body": "OGM 76 güvenlik görevlisi alacak. Lise mezunu kadın ve erkek adaylar 70 KPSS puanıyla mülakatsız alıma 14-28 Aralık 2026 tarihleri arasında başvurabilecek.\nTarım ve Orman Bakanlığı Orman Genel Müdürlüğü (OGM), lise mezunu kadın ve erkek adaylar arasından 76 sözleşmeli koruma ve güvenlik görevlisi alacak. Yazılı ve sözlü sınav yapılmadan gerçekleştirilecek alım için başvurular 14-28 Aralık 2026 tarihleri arasında alınacak.\nOrman Genel Müdürlüğü hizmet birimlerinde istihdam edilmek üzere yeni personel alım ilanı hazırlandı. 657 sayılı Devlet Memurları Kanunu’nun 4/B maddesi kapsamında yapılacak alımlarda 2026 KPSS puan sıralaması esas alınacak.\nAdayların lise veya dengi okulların herhangi bir alanından mezun olmaları, en az\n70 KPSS puanına\nsahip olmaları ve ilanda belirtilen diğer şartları karşılamaları gerekiyor.\nOGM 76 güvenlik görevlisi alımı kontenjan dağılımı\nOrman Genel Müdürlüğü bünyesine alınacak personelin tamamı Ankara’da görevlendirilecek. Kadın ve erkek adaylar için ayrı kontenjanlar belirlendi.\nCinsiyet\nAsıl\nYedek\nGörev yeri\nErkek\n70\n70\nAnkara\nKadın\n6\n6\nAnkara\nToplam\n76\n76\nAnkara\nAlımlar silahlı koruma ve güvenlik görevlisi pozisyonunda gerçekleştirilecek.\nBaşvuru şartları neler?\nOrman Genel Müdürlüğü tarafından yayımlanan ilan kapsamında adaylardan aşağıdaki genel şartlar aranacak:\n657 sayılı Devlet Memurları Kanunu’nun 48. maddesinin birinci fıkrasının (A) bendinin 4, 5, 6 ve 7 numaralı alt bentlerinde belirtilen şartları taşımak.\n2026 yılında gerçekleştirilen ortaöğretim KPSS P94 puan türünden en az 70 puan almak.\nSon başvuru tarihi itibarıyla ilanda belirtilen genel ve özel şartların tamamını karşılamak ve gerekli geçerli belgelere sahip olmak.\nDaha önce 4/B kapsamında çalışmış ve hizmet sözleşmesi sona ermiş adaylar için ilgili mevzuattaki yeniden istihdam ve bekleme süresi hükümlerine uygun olmak.\nKanun Hükmünde Kararname (KHK) ile kamu görevinden çıkarılmamış olmak.\nGüvenlik soruşturması ve arşiv araştırması olumlu sonuçlanmak.\nSon başvuru tarihinden sonra belge tamamlama veya yenileme talepleri kabul edilmeyecek.\nHerhangi bir lise bölümünden mezun olmak yeterli\nGüvenlik görevlisi alımında belirli bir lise bölümü şartı bulunmuyor. Lise veya dengi okulların herhangi bir alanından mezun olan adaylar diğer koşulları karşılamaları halinde başvurabilecek.\nAdaylarda aranacak özel şartlar şöyle:\nLise veya dengi okul mezunu olmak.\nYükseköğretim kurumlarında aktif örgün eğitim öğrencisi olarak kayıtlı bulunmamak.\nLise düzeyinin üzerinde bir öğrenim programından mezun olmamak.\n5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun’un 10. maddesinde belirtilen şartları taşımak.\nSon başvuru tarihi itibarıyla geçerli silahlı özel güvenlik görevlisi kimlik kartına sahip olmak.\nHaftanın 7 günü, 24 saat esasına göre vardiyalı olarak açık ve kapalı alanlarda çalışmaya engel durumu bulunmamak.\nGüvenlik görevlisi olarak çalışmaya engel sağlık sorunu bulunmamak.\nBelirlenen boy ve kilo şartlarını karşılamak.\n29 Aralık 1991 ve sonrasında doğmuş olmak.\nÖn lisans veya lisans mezunu olan adaylar, lise KPSS puanları bulunsa dahi ilan kapsamında başvuru yapamayacak.\nKadın ve erkek adaylar için yaş, boy ve kilo şartları\nOGM, güvenlik görevlisi alımında kadın ve erkek adaylar için farklı asgari boy sınırları belirledi.\nBaşvuru şartı\nKadın\nErkek\nAsgari boy\n160 cm\n170 cm\nKilo farkı\nEn fazla ±20 kg\nEn fazla ±20 kg\nDoğum tarihi\n29 Aralık 1991 ve sonrası\n29 Aralık 1991 ve sonrası\nKPSS P94\n70\n70\nAdayların kilogram cinsinden ağırlığının, santimetre cinsinden boy uzunluğunun son iki rakamından 20 kilogram fazla veya eksik olmaması gerekiyor.\nBoy ve kilo hesaplama tablosu\nBoy uzunluğu\nEn az kilo\nEn fazla kilo\n160 cm\n40 kg\n80 kg\n165 cm\n45 kg\n85 kg\n170 cm\n50 kg\n90 kg\n175 cm\n55 kg\n95 kg\n180 cm\n60 kg\n100 kg\n185 cm\n65 kg\n105 kg\n190 cm\n70 kg\n110 kg\n160 ve 165 cm boyundaki erkek adaylar, kilo şartını karşılasalar bile asgari boy şartını sağlayamadıkları için başvuramayacak.\nAtanmaya hak kazananlardan sağlık kurulu raporu istenecek\nYerleştirme sonucunda atanmaya hak kazanan adayların tam teşekküllü devlet veya üniversite hastanelerinden sağlık kurulu raporu almaları gerekecek.\nSağlık kurulu raporunda şu muayenelerin bulunması isteniyor:\nKulak Burun Boğaz Hastalıkları,\nGöz Hastalıkları,\nOrtopedi ve Travmatoloji,\nRuh Sağlığı ve Hastalıkları.\nRaporda adayın boy ve kilo bilgilerinin de yer alması gerekiyor. Bu bilgilerin raporda bulunmaması halinde aile hekiminden alınmış imzalı ve onaylı boy-kilo belgesi ayrıca talep edilecek.\nAnkara’da en az 4 yıllık görev süresi\nİlana başvuracak adayların görev yeri konusunda da önemli bir koşulu dikkate almaları gerekiyor.\n657 sayılı Kanun’un 4/B maddesi kapsamında istihdam edilecek sözleşmeli personel, sağlık ve can güvenliği sebepleri dışında üç yıl süreyle başka bir yere atanamayacak.\nÜç yıllık çalışma süresinin ardından memur kadrosuna atanan personel ise aynı yerde en az bir yıl daha görev yapmakla yükümlü olacak.\nYazılı ve sözlü sınav yapılmayacak\nOrman Genel Müdürlüğü, 76 güvenlik görevlisinin belirlenmesi için herhangi bir yazılı veya sözlü sınav gerçekleştirmeyecek.\nBaşvurusu geçerli olan adaylar, 2026 KPSS P94 puanları üzerinden en yüksek puandan başlanarak sıralanacak.\nErkek adaylardan 70 asıl ve 70 yedek, kadın adaylardan ise 6 asıl ve 6 yedek olmak üzere toplam 152 kişilik asıl ve yedek aday listesi oluşturulacak.\nKPSS puanlarının eşit olması durumunda sırasıyla;\nDiploma notu yüksek olana,\nMezuniyet tarihi daha önce olana,\nYaşı büyük olana\nöncelik verilecek.\n70 KPSS puanı başvuru için belirlenen asgari sınır olup yerleştirme taban puanı, adayların başvuru sıralamasına göre oluşacak.\nBaşvuru için hangi belgeler gerekiyor?\nKPSS puanı, mezuniyet, adli sicil, askerlik ve kimlik bilgileri ilgili kurumların sistemlerinden elektronik ortamda alınacak.\nAdayların başvuru sırasında dikkat etmesi gereken işlemler şunlar:\nGeçerli silahlı özel güvenlik görevlisi kimlik kartının ön ve arka yüzünü PDF veya JPEG formatında yüklemek.\nMezuniyet bilgileri otomatik olarak gelmeyen adayların onaylı diploma örneğini veya mezuniyet belgesini PDF formatında yüklemesi.\ne-Devlet sistemindeki iletişim bilgilerinin güncel olması.\nBaşvuru tamamlandıktan sonra Kariyer Kapısı üzerinden Başvuru Alındı ibaresinin kontrol edilmesi.\nAday Başvuru Bilgileri formunun yazdırılması.\nBaşvuru Alındı ibaresi bulunmayan başvurular geçersiz sayılacak.\nYerleştirmeye hak kazanan adaylardan atama aşamasında istenecek diğer belgeler, teslim tarihleri ve teslim yerleri OGM tarafından ayrıca açıklanacak.\nOGM güvenlik görevlisi alımı başvuruları başladı\nOrman Genel Müdürlüğünün 76 sözleşmeli güvenlik görevlisi alımı için başvuru takvimi şöyle:\nBaşvuru başlangıcı:\n14 Aralık 2026\nSon başvuru tarihi:\n28 Aralık 2026\nSon başvuru saati:\n23.59\nBaşvuru yöntemi:\nElektronik ortamda\nBaşvuru adresi:\nKariyer Kapısı\nAdaylar e-Devlet üzerinden Orman Genel Müdürlüğü – Kariyer Kapısı Kamu İşe Alım hizmetini kullanarak başvurularını tamamlayabilecek.\nŞahsen, posta veya dilekçe yoluyla yapılan başvurular kabul edilmeyecek. Başvuru süresi uzatılmayacak.\nYerleştirme sonuçları Orman Genel Müdürlüğünün resmi internet sitesi ve Kariyer Kapısı üzerinden açıklanacak.\nKariyer Kapısı başvuru ekranı\nOrman Genel Müdürlüğü resmi internet sitesi\nResmi Gazete ilanları\nİlan numarası: 12830/1-1",
       "feed_pdf_urls": [],
       "filter_id": "dabceb2baf083817",
@@ -23287,6 +23313,18 @@
       "status": "notified",
       "title": "Sağlık Bakanlığı 1950 Personel Alacak! Diğer Hizmet Sınıfları Hangi Kadroları Kapsıyor?",
       "url": "https://www.isinolsa.com/saglik-bakanligi-1950-personel-alacak-diger-hizmet-siniflari-hangi-kadrolari-kapsiyor/"
+    },
+    "https://www.isinolsa.com/saglik-bakanligi-2-bin-554-tibbi-sekreter-alimi-taban-kpss-puanlari-kac-olacak/": {
+      "attempted_at": 1798590924.106462,
+      "checked_at": 1798590924.106462,
+      "feed_body": "Sağlık Bakanlığı 2 bin 554 tıbbi sekreter alacak. Lise ve ön lisans kontenjanları, KPSS taban puanları, nitelik kodları ve tercih tarihleri.\nSağlık Bakanlığı 2 bin 554 tıbbi sekreter alacak. Lise ve ön lisans kontenjanları, KPSS şartları, nitelik kodları ve geçmiş atama puanları belli oldu.\nSağlık Bakanlığında tıbbi sekreter olarak görev yapmak isteyen binlerce adayın beklediği kontenjanlar açıklandı. ÖSYM tarafından yayımlanan KPSS 2026/3 tercih kılavuzuna göre 29 bin 61 sözleşmeli personel alımının 2 bin 554’ü tıbbi sekreterlik pozisyonlarına ayrıldı.\nÖzellikle Tıbbi Dokümantasyon ve Sekreterlik bölümü mezunlarına ayrılan kontenjanın önceki atama dönemlerine göre önemli ölçüde artması, gözleri yeniden KPSS taban puanlarına çevirdi.\nPeki, tıbbi sekreter alımında kimler tercih yapabilecek? 80, 85 ve 90 KPSS puanıyla atanma ihtimali ne olacak?\n2 Bin 554 Tıbbi Sekreter Alımı Kontenjan Dağılımı\nSağlık Bakanlığı, lise ve ön lisans düzeyinde iki farklı unvanla tıbbi sekreter istihdam edecek.\nÖğrenim düzeyi\nUnvan\nKontenjan\nLise\nSağlık Teknisyeni (Tıbbi Sekreter)\n21\nÖn lisans\nSağlık Teknikeri (Tıbbi Sekreter)\n2.533\nToplam\n2.554\nTıbbi sekreterlik kontenjanlarının yaklaşık yüzde 99’u ön lisans mezunlarına ayrıldı.\nAyrıca tıbbi sekreterlik, 9 bin 582 ön lisans mezunu personel alımında en fazla kontenjan ayrılan branş oldu.\nTıbbi Sekreter Alımı Başvuru Şartları Nelerdir?\nSağlık Bakanlığına tıbbi sekreter olarak yerleşmek isteyen adayların genel olarak aşağıdaki şartları karşılaması gerekiyor:\nTürkiye Cumhuriyeti vatandaşı olmak.\n657 sayılı Devlet Memurları Kanunu’nda belirtilen genel şartları taşımak.\nİlgili lise veya ön lisans programından mezun olmak.\nÖğrenim düzeyine uygun 2026 KPSS puanına sahip olmak.\nGörevini yapmasına engel bir sağlık sorunu bulunmamak.\nKamu haklarından mahrum olmamak.\nKılavuzda belirtilen diğer genel ve özel şartları taşımak.\nTercih kılavuzuna göre 65 yaşını doldurmuş olanlar tercih yapamayacak. Mevcut sözleşmeli personelin de ilgili mevzuattaki sınırlamaları ve istisnaları kontrol etmesi gerekiyor.\nLise ve Ön Lisans Tıbbi Sekreter Nitelik Kodları\nÖSYM, tıbbi sekreterlik pozisyonlarında 2101 ve 3047 olmak üzere iki farklı nitelik kodu kullanıyor.\n2101 Nitelik Kodu: Lise Mezunları\nAşağıdaki alan ve dallardan birinden mezun olan adaylar tercih yapabilecek:\nBüro Yönetimi Alanı – Tıp Sekreterliği Dalı\nSağlık Hizmetleri Sekreterliği Alanı – Tıbbi Sekreterlik Dalı\nAdayların 2026 KPSS P94 puanına sahip olması gerekiyor.\n3047 Nitelik Kodu: Ön Lisans Mezunları\nÜniversitelerin iki yıllık Tıbbi Dokümantasyon ve Sekreterlik programından mezun olan adaylar tercih yapabilecek.\nBu pozisyonlarda 2026 KPSS P93 puanı kullanılacak.\nNitelik kodu\nKPSS puan türü\nKontenjan\n2101\nP94\n21\n3047\nP93\n2.533\nTıbbi sekreterlik veya hasta kabul sertifikasına sahip olmak tek başına yeterli olmayacak. Adayların ÖSYM tarafından belirtilen diploma şartını karşılaması gerekiyor.\nTıbbi Sekreter Alımında En Az Kaç KPSS Puanı Gerekiyor?\nKPSS 2026/3 tercih kılavuzunda tıbbi sekreter pozisyonları için 60, 65 veya 70 gibi ayrı bir asgari KPSS puan şartı belirlenmedi.\nMezuniyet şartlarını karşılayan ve ilgili 2026 KPSS puanına sahip adaylar tercih yapabilecek.\nAncak tercih yapabilmek ile bir pozisyona yerleşebilmek aynı anlama gelmiyor. Atamalar, adayların KPSS puanları ve tercih sıraları dikkate alınarak gerçekleştirilecek. Adaylara ayrıca yazılı veya sözlü sınav uygulanmayacak.\nGeçmiş Yıllarda Tıbbi Sekreter Atama Puanları Kaç Oldu?\nÖSYM’nin 2025 yılında gerçekleştirdiği iki ayrı Sağlık Bakanlığı yerleştirmesinde toplam 1.892 tıbbi sekreter kontenjanı açılmıştı.\nAtama dönemi\nÖğrenim düzeyi\nKontenjan\nEn düşük KPSS puanı\nKPSS 2025/4\nLise\n71\n72,64\nKPSS 2025/4\nÖn lisans\n416\n87,25\nKPSS 2025/5\nLise\n35\n72,12722\nKPSS 2025/5\nÖn lisans\n1.370\n84,82280\nKPSS 2026/3\nLise\n21\nHenüz belli değil\nKPSS 2026/3\nÖn lisans\n2.533\nHenüz belli değil\n2025 yılının ekim ayında gerçekleştirilen KPSS 2025/5 yerleştirmesinde en düşük ön lisans tıbbi sekreter atama puanı İstanbul İstinye Devlet Hastanesinde oluşmuştu.\nLise düzeyinde ise en düşük puan, Şanlıurfa Balıklıgöl Devlet Hastanesinin Şanlıurfa Şehir Hastanesi açıklamasıyla açılan pozisyonunda oluştu.\nÖn Lisans Kontenjanı Yüzde 85 Arttı!\nYeni tercih kılavuzunda Tıbbi Dokümantasyon ve Sekreterlik mezunları için önemli bir fırsat oluştu.\nAtama dönemi\nÖn lisans\nLise\nToplam\n2025/4\n416\n71\n487\n2025/5\n1.370\n35\n1.405\n2026/3\n2.533\n21\n2.554\nÖn lisans düzeyinde bir önceki alıma göre 1.163 ilave kontenjan açıldı.\nÜstelik 2026/3 döneminde tek seferde açılan tıbbi sekreter kontenjanı, 2025 yılındaki iki atamanın toplamından 662 kişi daha fazla oldu.\nLise mezunlarında ise kontenjan sayısı bir önceki döneme göre yüzde 40 azaldı.\n2026 Tıbbi Sekreter Taban KPSS Puanları Kaç Olabilir?\nKontenjan artışı, ön lisans düzeyinde taban puanların gerilemesi ihtimalini güçlendiriyor. Ancak yeni KPSS puanlarının kullanılacak olması ve adayların tercih eğilimleri nedeniyle kesin bir puan öngörmek mümkün değil.\nİşin Olsa olarak geçmiş atamalar ve güncel kontenjanlar üzerinden yaptığımız değerlendirmeye göre olası taban puan senaryoları şöyle:\nÖğrenim düzeyi\nTahmini taban puan aralığı\nÖn lisans\n80-87\nLise\n72-81\nBu aralıklar kesinleşmiş atama puanları değil, editöryal tahminlerdir. Bazı hastanelerde taban puanlar belirtilen aralıkların üzerinde veya altında oluşabilir.\n80, 85 ve 90 KPSS Puanı Alanlar Atanabilir mi?\nÖn lisans mezunları açısından olası tercih senaryoları şöyle değerlendirilebilir:\nKPSS P93 puanı\nTercih değerlendirmesi\n90 ve üzeri\nGeçmiş taban puanlara göre avantajlı\n85-89,99\nBirçok pozisyon için değerlendirilebilir\n80-84,99\nKontenjan artışı nedeniyle fırsat oluşabilir\n75-79,99\nYerleşme ihtimali daha belirsiz\n75 altı\nGeçmiş sonuçlara göre daha yüksek rekabet riski\nÖzellikle 80-85 puan aralığındaki adayların yalnızca yaşadıkları şehirleri değil, çalışmayı kabul edebilecekleri diğer illerdeki kontenjanları da incelemeleri faydalı olabilir.\nHangi Hastanelere Tıbbi Sekreter Alınacak?\nÖSYM’nin güncel tercih kılavuzunda yer alan bazı tıbbi sekreter kontenjanları şöyle:\nHastane\nÖğrenim düzeyi\nKontenjan\nİstanbul Şişli Hamidiye Etfal Eğitim ve Araştırma Hastanesi\nÖn lisans\n45\nİstanbul Beylikdüzü Devlet Hastanesi\nÖn lisans\n5\nİstanbul Şile Devlet Hastanesi\nÖn lisans\n3\nTrabzon Şehir Hastanesi\nLise\n2\nMersin Şehir Hastanesi\nLise\n1\nTekirdağ Ergene Devlet Hastanesi\nLise\n1\nAdaylar tüm hastanelerin kontenjanlarına İşin Olsa tarafından hazırlanan ücretsiz tercih robotundan ulaşabilir.\nSağlık Bakanlığı Tıbbi Sekreter Alımı Tercih Robotu\nİşin Olsa KPSS 2026/3 Tercih Robotu üzerinden adaylar;\nLise ve ön lisans kontenjanlarını,\nİl ve hastane bazında açılan pozisyonları,\nTıbbi sekreterlik nitelik kodlarını,\nÖSYM tercih kodlarını\ntek ekran üzerinden inceleyebilir.\nTercih robotunda öğrenim düzeyinizi seçerek 2101 veya 3047 nitelik koduna uygun pozisyonları araştırabilirsiniz.\nSAĞLIK BAKANLIĞI KPSS 2026/3 TERCİH ROBOTUNA GİRİŞ YAPIN\nTıbbi Sekreter Alımı Tercihleri Ne Zaman Yapılacak?\nSağlık Bakanlığı sözleşmeli personel alımı tercihleri 30 Aralık 2026 tarihinde başlayacak.\nİşlem\nTarih ve saat\nTercih başlangıcı\n30 Aralık 2026 – 11.00\nTercih bitişi\n7 Ocak 2027 – 23.59\nTercih ücreti\n170 TL\nElektronik ödeme son günü\n8 Ocak 2027 – 23.59\nTercih hakkı\nEn fazla 30\nAdaylar tercihlerini ÖSYM Aday İşlemleri Sistemi üzerinden gerçekleştirecek.\nÖSYM TERCİH EKRANI\nSağlık Bakanlığı personel alımına ilişkin yeni gelişmeleri, tercih sonuçlarını ve kesin KPSS taban puanlarını İşin Olsa üzerinden takip edebilirsiniz.\nGelişmelerden anında haberdar olmak için\nİşin Olsa mobil uygulamasını indirmeyi\nunutmayın.",
+      "feed_pdf_urls": [],
+      "filter_id": "dabceb2baf083817",
+      "notified_at": "2026-12-30T00:35:24.941665+00:00",
+      "source": "https://www.isinolsa.com/sozlesmeli-personel-alimi/feed/",
+      "status": "notified",
+      "title": "Sağlık Bakanlığı 2 Bin 554 Tıbbi Sekreter Alımı! Taban KPSS Puanları Kaç Olacak?",
+      "url": "https://www.isinolsa.com/saglik-bakanligi-2-bin-554-tibbi-sekreter-alimi-taban-kpss-puanlari-kac-olacak/"
     },
     "https://www.isinolsa.com/saglik-bakanligi-2026-kpss-tercih-kilavuzu-ile-personel-alimi/": {
       "attempted_at": 1793267768.0844884,
